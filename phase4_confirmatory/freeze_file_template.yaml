@@ -1,0 +1,554 @@
+# ==============================================================================
+# AI-NIDS Phase 4 Confirmatory Study — Pre-Registration Freeze Specification
+# Methodology Authority: NIDS_Methodology_Final_v3.2.3.pdf
+# Clarifications & Errata: NIDS_v3.2.3_Final_Clarification_Erratum.pdf (E1–E8)
+# Addendum Corrections: Addendum v2.1 (Corrections 1, 4, 5)
+# Status: FREEZE APPROVED — SUPERVISOR SIGN-OFF 2026-11-24
+# Protocol: B2-4 (Four-Role Within-Day Chronological Window Partitioning)
+# ==============================================================================
+
+metadata:
+  study_title: "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection"
+  phase: "Phase 4 Confirmatory Evaluation"
+  status: "FREEZE APPROVED — SUPERVISOR SIGN-OFF 2026-11-24"
+  protocol_version: "v3.2.3"
+  errata_applied: ["E1", "E2", "E3", "E4", "E5", "E6", "E7", "E8"]
+  addendum_corrections: ["C1_Support_Gated_Channels", "C4_Hulk_Exclusion", "C5_Transfer_Support"]
+  date_frozen: "2026-11-24"
+  execution_mode: "STRICT_CONFORMAL_CONFIRMATORY"
+  random_seed: 42 # Fixture / tooling seed, distinct from detector seeds [2026, 2027, 2028] and bootstrap seeds [2029, 2030, 2031]
+  supervisor_decision_record: "GLM R1 Approval 2026-11-24: Phase 4 Freeze Approved; D12 cT1=0.12 selected; Table 17-1 frozen"
+
+dataset_provenance_and_accounting:
+  provenance_notice: >
+    PHYSICAL ACQUISITION & INTEGRITY AUDIT: Verified against the canonical
+    data/raw/ repository CSV files. All 8 canonical CSV files exist locally
+    and match the frozen Phase A dataset manifest with 100% byte-level SHA-256 fidelity.
+  source_dataset_name: "Official UNB CIC-IDS2017 (GeneratedLabelledFlows / TrafficLabelling)"
+  physical_raw_files_verified: 8
+  physical_bytes_on_disk: 1203105382
+  physical_source_data_manifest: "phase4_confirmatory/deliverables/cic_ids2017_raw_csv_manifest.json"
+  historical_raw_line_count_disk: 3119345
+  historical_null_padding_stripped: 288602
+  historical_valid_flow_records: 2830743
+  historical_exact_duplicate_flows: 203
+  historical_deduplicated_flow_records: 2830540
+  historical_non_finite_feature_records: 2867
+  non_finite_treatment: "RETAIN_AND_MEDIAN_IMPUTE"
+  imputation_reference_partition: "TRAIN"
+
+feature_pipeline:
+  raw_column_count: 78
+  identifier_columns_excluded:
+    - "Flow ID"
+    - "Source IP"
+    - "Source Port"
+    - "Destination IP"
+    - "Destination Port"
+    - "Timestamp"
+    - "Label"
+    - "External IP"
+  canonical_feature_count: 73
+  canonical_features:
+    - "Flow Duration"
+    - "Total Fwd Packets"
+    - "Total Backward Packets"
+    - "Total Length of Fwd Packets"
+    - "Total Length of Bwd Packets"
+    - "Fwd Packet Length Max"
+    - "Fwd Packet Length Min"
+    - "Fwd Packet Length Mean"
+    - "Fwd Packet Length Std"
+    - "Bwd Packet Length Max"
+    - "Bwd Packet Length Min"
+    - "Bwd Packet Length Mean"
+    - "Bwd Packet Length Std"
+    - "Flow Bytes/s"
+    - "Flow Packets/s"
+    - "Flow IAT Mean"
+    - "Flow IAT Std"
+    - "Flow IAT Max"
+    - "Flow IAT Min"
+    - "Fwd IAT Total"
+    - "Fwd IAT Mean"
+    - "Fwd IAT Std"
+    - "Fwd IAT Max"
+    - "Fwd IAT Min"
+    - "Bwd IAT Total"
+    - "Bwd IAT Mean"
+    - "Bwd IAT Std"
+    - "Bwd IAT Max"
+    - "Bwd IAT Min"
+    - "Fwd PSH Flags"
+    - "Bwd PSH Flags"
+    - "Fwd URG Flags"
+    - "Bwd URG Flags"
+    - "Fwd Header Length"
+    - "Bwd Header Length"
+    - "Fwd Packets/s"
+    - "Bwd Packets/s"
+    - "Min Packet Length"
+    - "Max Packet Length"
+    - "Packet Length Mean"
+    - "Packet Length Std"
+    - "Packet Length Variance"
+    - "FIN Flag Count"
+    - "SYN Flag Count"
+    - "RST Flag Count"
+    - "PSH Flag Count"
+    - "ACK Flag Count"
+    - "URG Flag Count"
+    - "CWE Flag Count"
+    - "ECE Flag Count"
+    - "Down/Up Ratio"
+    - "Average Packet Size"
+    - "Avg Fwd Segment Size"
+    - "Avg Bwd Segment Size"
+    - "Fwd Header Length.1"
+    - "Fwd Avg Bytes/Bulk"
+    - "Fwd Avg Packets/Bulk"
+    - "Fwd Avg Bulk Rate"
+    - "Bwd Avg Bytes/Bulk"
+    - "Bwd Avg Packets/Bulk"
+    - "Bwd Avg Bulk Rate"
+    - "Subflow Fwd Packets"
+    - "Subflow Fwd Bytes"
+    - "Subflow Bwd Packets"
+    - "Subflow Bwd Bytes"
+    - "Init_Win_bytes_forward"
+    - "Init_Win_bytes_backward"
+    - "act_data_pkt_fwd"
+    - "min_seg_size_forward"
+    - "Active Mean"
+    - "Active Std"
+    - "Active Max"
+    - "Active Min"
+    - "Idle Mean"
+    - "Idle Std"
+    - "Idle Max"
+    - "Idle Min"
+
+temporal_partitioning_b2_4:
+  protocol_name: "B2-4"
+  description: "Four-Role Within-Day Chronological Window Partitioning"
+  primary_window_length_delta_minutes: 15
+  candidate_window_lengths_minutes: [5, 15, 30, 60]
+  purge_specification_table_16_1:
+    purge_buffer_window_count_per_day: 3
+    window_unit_rule: "Carves exactly three 1-window purge buffers (W' = W - 3) regardless of delta"
+    buffer_locations:
+      - "PURGE_1: 1 window between Train and Validation"
+      - "PURGE_2: 1 window between Validation and Calibration"
+      - "PURGE_3: 1 window between Calibration and Test"
+    physical_duration_by_delta:
+      delta_15min: "3 windows * 15 min = 45 min total (15 min per boundary) [PRIMARY, W'=146, 20 cal windows pooled]"
+      delta_5min: "3 windows * 5 min = 15 min total (5 min per boundary) [SENSITIVITY, W'=473, 69 cal windows pooled]"
+      delta_30min: "3 windows * 30 min = 90 min total (30 min per boundary) [BLOCKED, W=80, W'=65, B=10 pooled]"
+      delta_60min: "3 windows * 60 min = 180 min total (60 min per boundary) [BLOCKED, W=40, W'=25, B=0 pooled, fails role-integrality]"
+  integerisation_rules:
+    total_complete_windows: "floor(day_duration / delta)"
+    effective_role_windows: "W' = W - 3"
+    train_windows: "floor(0.50 * W')"
+    val_windows: "floor(0.10 * W')"
+    cal_windows: "floor(0.15 * W')"
+    test_windows: "W' - (n_train + n_val + n_cal)"
+  session_reassembly:
+    five_tuple: ["Source IP", "Destination IP", "Source Port", "Destination Port", "Protocol"]
+    inactivity_timeout_seconds: 60
+    window_assignment_rule: "Session assigned to the window containing its earliest flow timestamp"
+    cross_window_straddle_permitted: false
+  calibration_purity_rule_d14:
+    decision: "DROP_CONTAMINATED_WINDOWS"
+    policy: >
+      Apply window-level exclusion to define the calibration pool:
+      - Delta = 15 min: Exactly 14 clean windows (B_clean = 14; 6 contaminated windows excluded).
+      - Delta = 5 min: Exactly 50 clean windows (B_clean = 50; 19 contaminated windows excluded).
+      The supplementary flow-level drop in the split module must never be used to rescue or salvage a contaminated calibration window.
+  within_burst_holdout:
+    percentage: 20.0
+    extraction_rule: "Exclude chronological final 20% of attack flows within train-role bursts for optimistic recall evaluation"
+
+canonical_window_schedule_15min_historical_reference:
+  provenance: "Derived from canonical duration census: Mon=485.6m, Tue=487.0m, Wed=508.0m, Thu=485.0m, Fri=483.0m"
+  Monday:
+    duration_minutes: 485.6
+    total_complete_windows_W: 32
+    effective_role_windows_W_prime: 29
+    role_counts:
+      train: 14
+      purge1: 1
+      val: 2
+      purge2: 1
+      cal: 4
+      purge3: 1
+      test: 9
+    tail_remainder_minutes: 5.6
+  Tuesday:
+    duration_minutes: 487.0
+    total_complete_windows_W: 32
+    effective_role_windows_W_prime: 29
+    role_counts:
+      train: 14
+      purge1: 1
+      val: 2
+      purge2: 1
+      cal: 4
+      purge3: 1
+      test: 9
+    tail_remainder_minutes: 7.0
+  Wednesday:
+    duration_minutes: 508.0
+    total_complete_windows_W: 33
+    effective_role_windows_W_prime: 30
+    role_counts:
+      train: 15
+      purge1: 1
+      val: 3
+      purge2: 1
+      cal: 4
+      purge3: 1
+      test: 8
+    tail_remainder_minutes: 13.0
+  Thursday:
+    duration_minutes: 485.0
+    total_complete_windows_W: 32
+    effective_role_windows_W_prime: 29
+    role_counts:
+      train: 14
+      purge1: 1
+      val: 2
+      purge2: 1
+      cal: 4
+      purge3: 1
+      test: 9
+    tail_remainder_minutes: 5.0
+  Friday:
+    duration_minutes: 483.0
+    total_complete_windows_W: 32
+    effective_role_windows_W_prime: 29
+    role_counts:
+      train: 14
+      purge1: 1
+      val: 2
+      purge2: 1
+      cal: 4
+      purge3: 1
+      test: 9
+    tail_remainder_minutes: 3.0
+  corpus_summary:
+    total_complete_windows: 161
+    total_incomplete_tails: 5
+    role_window_totals:
+      train: 71
+      purge_buffers: 15
+      validation: 11
+      calibration: 20
+      test: 44
+
+channel_support_and_label_space:
+  provenance: "Historical reference counts from deliverables/phase_A/support_audit_B2.json"
+  support_thresholds:
+    tier_a_minimum_train_flows: 5000
+    tier_b_minimum_train_flows: 1000
+    tier_c_insufficient_flows: 1000
+  active_model_classes:
+    - "BENIGN"
+    - "FTP-BRUTE"
+    - "DOS-SLOWLORIS"
+    - "DOS-SLOWHTTPTEST"
+    - "DOS-GOLDENEYE"
+    - "WEB"
+    - "BOT"
+  class_tier_designation:
+    FTP-BRUTE:
+      support_tier: "TIER_A"
+      raw_train_flows: 7938
+      holdout_20_pct: 1587
+      effective_train_flows: 6351
+      status: "ACTIVE"
+      treatment: "Full per-channel claims"
+    DOS-GOLDENEYE:
+      support_tier: "TIER_A"
+      raw_train_flows: 10293
+      holdout_20_pct: 2058
+      effective_train_flows: 8235
+      status: "ACTIVE"
+      treatment: "Full per-channel claims"
+    DOS-SLOWLORIS:
+      support_tier: "TIER_B"
+      raw_train_flows: 5791
+      holdout_20_pct: 1158
+      effective_train_flows: 4633
+      status: "ACTIVE"
+      treatment: "Mandatory 95% CIs + small-support stamp"
+    DOS-SLOWHTTPTEST:
+      support_tier: "TIER_B"
+      raw_train_flows: 5499
+      holdout_20_pct: 1099
+      effective_train_flows: 4400
+      status: "ACTIVE"
+      treatment: "Mandatory 95% CIs + small-support stamp"
+    WEB:
+      support_tier: "TIER_B"
+      raw_train_flows: 2180
+      holdout_20_pct: 436
+      effective_train_flows: 1744
+      status: "ACTIVE"
+      treatment: "Mandatory 95% CIs + small-support stamp"
+    BOT:
+      support_tier: "TIER_B"
+      raw_train_flows: 1833
+      holdout_20_pct: 366
+      effective_train_flows: 1467
+      status: "ACTIVE"
+      treatment: "Conditional join verified; mandatory CIs + small-support stamp"
+    DOS-HULK:
+      support_tier: "POLICY_EXCLUDED"
+      raw_train_flows: 231073
+      holdout_20_pct: 46214
+      effective_train_flows: 184859
+      status: "EXCLUDED"
+      treatment: "Excluded by policy (Correction 4 generator defect); sensitivity arm A7-H only"
+    SSH-BRUTE:
+      support_tier: "TIER_C"
+      raw_train_flows: 0
+      effective_train_flows: 0
+      status: "EXCLUDED"
+      treatment: "Alert volume only under B2; excluded from model head and recall claims"
+    DDOS:
+      support_tier: "TIER_C"
+      raw_train_flows: 0
+      effective_train_flows: 0
+      status: "EXCLUDED"
+      treatment: "Unmonitored attack volume; misattribution report"
+    PORTSCAN:
+      support_tier: "TIER_C"
+      raw_train_flows: 0
+      effective_train_flows: 0
+      status: "EXCLUDED"
+      treatment: "Unmonitored attack volume; misattribution report"
+    EXCLUDED-TINY:
+      support_tier: "TIER_C"
+      raw_train_flows: 0
+      effective_train_flows: 0
+      status: "EXCLUDED"
+      treatment: "Excluded everywhere (<100 total rows: Infiltration, Heartbleed)"
+
+conformal_calibration_specification:
+  framework: "Split-Conformal Prediction"
+  budget_allocation_schemes:
+    - "UNIFORM"
+    - "SEVERITY_WEIGHTED"
+  primary_alpha_joint: 0.01
+  sensitivity_alpha_joint: 0.05
+  delta_joint: 0.10
+  calibration_window_counts:
+    nominal_B_delta15: 20
+    clean_M2_B_delta15: 14
+    nominal_B_delta5: 69
+    clean_M2_B_delta5: 50
+  m2_rank_order_statistic_delta15:
+    formula: "j = floor(delta_joint * (B_clean + 1))"
+    b_clean_pool: 14
+    calculated_j: 1
+    tolerated_violations_k: 0
+    rejection_of_legacy_rank: >
+      Under clean calibration pool B=14 and delta=0.10, j = floor(0.10 * 15) = 1 (k=0).
+      The legacy value j=2 belonged strictly to the uncleaned nominal B=20 (floor(0.10 * 21)=2, k=1)
+      and is explicitly rejected and prohibited under clean Method M2.
+  feasibility_floors:
+    resolution_floor: "B + 1 >= 10 at delta_joint = 0.10 (B >= 9 required)"
+    efficiency_floor: "alpha_c * m_b >= 5 on >= 80% calibration windows"
+    role_integrality_floor: "n_cal >= 1 and n_test >= 1 for all capture days"
+  score_definition:
+    non_conformity_score: "s_i = 1 - f_y(x_i) or l2_distance_to_benign_centroid"
+    score_direction: "HIGHER_SCORE_MORE_ANOMALOUS"
+    threshold_quantile_formula: "ceil((n_cal + 1) * (1 - alpha_c)) / n_cal"
+
+empirical_delta5_sensitivity_census:
+  status: "SUPERVISOR_VERIFIED_EMPIRICAL_CENSUS"
+  authority: "Direct empirical scan of all 1,203,105,382 raw capture CSV bytes across 69 calibration windows"
+  nominal_calibration_windows_B_nom: 69
+  contaminated_calibration_windows: 19
+  clean_calibration_windows_B_clean: 50
+  order_statistic_j: 5
+  tolerated_violations_k: 4
+  formula_j: "j = floor(delta_joint * (B_clean + 1)) = floor(0.10 * 51) = 5"
+  formula_k: "k = j - 1 = 4"
+  h4_equal_delta_m1_pooled_feasibility: "FEASIBLE (B_clean = 50 >= 49 required for K=5/6 channels at alpha_joint=0.01)"
+  withdrawn_prior_estimate: 57 # Explicitly withdrawn as unverified uniform scalar
+  census_csv_path: "phase4_confirmatory/deliverables/b2_delta5_cal_window_census.csv"
+  census_csv_sha256: "5cccb78272dd4c2b92d216f837110846954bd8f159eafd848abf0cda3f2512b7"
+
+decision_d9_severity_weights:
+  status: "LOCKED_PRE_REGISTRATION"
+  rational_weights:
+    FTP-BRUTE: "3/9"
+    DOS-SLOWLORIS: "1/9"
+    DOS-SLOWHTTPTEST: "1/9"
+    DOS-GOLDENEYE: "1/9"
+    WEB: "2/9"
+    BOT: "1/9"
+  numerical_weights:
+    FTP-BRUTE: 0.3333333333333333
+    DOS-SLOWLORIS: 0.1111111111111111
+    DOS-SLOWHTTPTEST: 0.1111111111111111
+    DOS-GOLDENEYE: 0.1111111111111111
+    WEB: 0.2222222222222222
+    BOT: 0.1111111111111111
+  sum_check: 1.0
+
+decision_d12_statistical_trigger:
+  parameter_name: "c_T1"
+  selected_value: 0.12
+  formula: "c_T1 = delta_joint + tol = 0.10 + 0.02 = 0.12"
+  tolerance_tol: 0.02
+  delta_joint: 0.10
+  rejected_alternatives:
+    value: 0.20
+    status: "REJECTED_BY_GLM_SUPERVISOR_2026-11-24"
+    reason: "The 2*delta guard band alternative was evaluated and NOT adopted; GLM officially selected the strict tolerance boundary 0.12."
+  decided_by: "GLM Supervisor Formal Decision on 2026-11-24 (Pre-Score)"
+  hypothesis_form:
+    null_H0: "theta_D2 >= c_T1 (Flow-level layer D2 pooled violation rate is at or above 0.12)"
+    alternative_H1: "theta_D2 < c_T1 (Flow-level layer D2 compliance certified below 0.12)"
+    effective_p_value_formula: "p_T1 = #{V*(r) >= c_T1} / R"
+  title_trigger_rule_d7: >
+    A unanimous rejection of T1 across all three primary detectors (LightGBM, XGBoost, Random Forest)
+    under the complete Holm step-down chain fires the H1 title trigger (Decision D7).
+
+table_17_1_model_hyperparameters_and_seeds:
+  governing_authority: "Methodology v3.2.3 Section 17.2 Table 17-1"
+  registered_seeds: [2026, 2027, 2028]
+  feature_count: 73
+  excluded_features: ["Source Port", "Destination Port"]
+  class_imbalance_policy: "none (no class weights, no resampling for any detector; frozen choice applied uniformly)"
+  tuning_policy: "no hyperparameter search; frozen pre-registered configurations fixed before any score exists"
+
+  lightgbm:
+    model_family: "Gradient-boosted decision trees"
+    growth_policy: "leaf-wise"
+    num_leaves: 64
+    learning_rate: 0.10
+    categorical_handling: "native"
+    num_class: 7 # supported classes + BENIGN
+    objective: "multiclass"
+    early_stopping_metric: "Validation macro-F1 (maximised)"
+    early_stopping_patience: 50
+    class_weight: null
+    structural_notes: "Exactly the v3.1.1 primary configuration, unchanged"
+
+  xgboost:
+    model_family: "Gradient-boosted decision trees"
+    tree_method: "hist"
+    max_depth: 10
+    learning_rate: 0.10 # eta = 0.10
+    objective: "multi:softprob"
+    monotone_constraints: null # no monotone constraints
+    early_stopping_metric: "Validation macro-F1 (maximised)"
+    early_stopping_patience: 50
+    sample_weight: null
+    structural_notes: "Depth-wise analogue of the LightGBM leaf cap; values pre-registered, not tuned"
+
+  random_forest:
+    model_family: "Bagged trees"
+    n_estimators: 300
+    criterion: "gini"
+    max_depth: null # None (unpruned trees)
+    min_samples_leaf: 1
+    n_jobs: -1 # pinned and logged
+    early_stopping: null # None exists in the algorithm
+    structural_asymmetry: "Structural asymmetry, disclosed: complexity fixed a priori; reported alongside results"
+    class_weight: null
+
+confirmatory_execution_block:
+  governing_authority: "Methodology v3.2.3 Section 17.4, Table 17-2, Section 8, Section 21"
+  total_model_fits: 11
+  training_runs:
+    primary_c1_lightgbm:
+      configuration: "C1"
+      detector: "LightGBM"
+      seeds: [2026, 2027, 2028]
+      runs: 3
+    primary_c2_xgboost:
+      configuration: "C2"
+      detector: "XGBoost"
+      seeds: [2026, 2027, 2028]
+      runs: 3
+    primary_c3_random_forest:
+      configuration: "C3"
+      detector: "Random Forest"
+      seeds: [2026, 2027, 2028]
+      runs: 3
+    sensitivity_c4_hulk_lightgbm:
+      configuration: "C4 (Arm A7-H)"
+      detector: "LightGBM"
+      seeds: [2026]
+      runs: 1
+      notes: "Quantifies DoS-Hulk contamination effect against C1; single seed 2026"
+    sensitivity_c5_port_lightgbm:
+      configuration: "C5 (Port Sensitivity)"
+      detector: "LightGBM"
+      seeds: [2026]
+      runs: 1
+      notes: "Quantifies Destination Port categorical effect against C1; single seed 2026"
+
+  total_score_matrices: 17
+  score_matrix_breakdown:
+    delta_15min_primary_matrices: 11 # One matrix per training run (9 primary + 2 sensitivity)
+    delta_5min_sensitivity_matrices: 3 # Three primary detectors at seed 2026 (Arm S1)
+    delta_30min_sensitivity_matrices: 3 # Three primary detectors at seed 2026 (Arm S2)
+
+  confirmatory_statistics:
+    hypothesis_testing_family:
+      family_definition: "F(m) = {T1, T2, T4} defined per detector m in {LightGBM, XGBoost, Random Forest}"
+      total_confirmatory_tests: 9 # 3 detectors x 3 tests
+      test_definitions:
+        T1: "H1 primary-regime decision: flow-level compliance against c_T1 = 0.12; effective p_T1 = #{V*(r) >= 0.12} / R"
+        T2: "H2 primary-regime clause: window-level layer pooled violation against 2*delta guard band (0.20); effective p_T2 = #{V*(r) <= 0.20} / R"
+        T4: "H4 paired decision: M2 vs equal-delta M1 macro-recall delta on pooled calibration set; two-sided test against 0"
+    multiplicity_control:
+      procedure: "Holm's step-down procedure applied per detector family F(m)"
+      familywise_error_rate_fwer: 0.05
+      sequential_significance_levels:
+        rank_1_smallest_p: "0.0500 / 3 = 1/60 ≈ 0.016667"
+        rank_2_middle_p: "0.0500 / 2 = 1/40 = 0.025000"
+        rank_3_largest_p: "0.0500 / 1 = 1/20 = 0.050000"
+      stopping_rule: "Stop at first non-rejection; only Holm-adjusted rejections certify confirmatory claims"
+      tie_breaking_rule: "Fixed reporting order (T1, then T2, then T4) for determinism; rejected set is invariant"
+    resampling_methodology:
+      method: "Moving-block bootstrap"
+      block_duration: "1-hour chronological blocks"
+      replicates_R: 10000
+      bootstrap_seeds:
+        lightgbm_family: 2029
+        xgboost_family: 2030
+        random_forest_family: 2031
+      pairing: "Paired block bootstrap on identical windows/flows for all cross-layer and cross-model deltas"
+      zero_tail_floors:
+        zero_tail_fraction: "1 / (R + 1) = 1 / 10001 ≈ 0.00009999"
+        one_tail_fraction: "2 / (R + 1) = 2 / 10001 ≈ 0.00019998"
+    banned_outcomes:
+      - "Accuracy metrics (accuracy, micro-F1) are strictly banned as confirmatory outcomes due to class imbalance."
+      - "Cross-detector ensembling, stacking, or voting classifiers are strictly prohibited."
+      - "Re-tuning of hyperparameters on calibration or test data is strictly prohibited."
+
+loader_safeguards_t15:
+  status: "NON_BLOCKING_SAFEGUARD_RECOMMENDED"
+  description: "Scans for joblib.load, torch.load, and pickle.load patterns across execution scripts"
+  prohibited_patterns:
+    - 'joblib\.load\('
+    - 'torch\.load\('
+    - 'pickle\.load\('
+  allowlist:
+    - "deliverables/phase_B/models/" # Legitimate historical Phase B model inspection
+    - "scripts/reconstruct_phase2_validation_metrics.py"
+  prohibition_enforcement: "Zero unvetted or external pre-trained model weights may be ingested during Phase 4."
+
+reproducibility_and_verification:
+  zero_model_training_prior_to_tag: true
+  zero_synthetic_records_enforced: true
+  phase2_checkpoints_authorized_for_phase4: false # Strictly fresh fits from scratch
+  freeze_commit_tag: "phase4-freeze-v1.0"
+  training_release_status: "RELEASED_AT_APPROVED_FREEZE_TAG"
+  hash_manifest_path: "phase4_confirmatory/freeze_file_hash.txt"
