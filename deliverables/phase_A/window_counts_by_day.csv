@@ -1,0 +1,6 @@
+capture_day,window_length_min,duration_minutes,complete_windows_W,post_purge_W_prime,train_windows,val_windows,cal_windows_nominal,cal_windows_clean_B,cal_windows_excluded,test_windows_n,purge_windows,incomplete_window_flows
+Monday,15,485.6,32,29,14,2,4,4,0,9,3,4324
+Tuesday,15,487.0,32,29,14,2,4,3,1,9,3,6430
+Wednesday,15,508.0,33,30,15,3,4,4,0,8,3,5403
+Thursday,15,485.0,32,29,14,2,4,4,0,9,3,2854
+Friday,15,483.0,32,29,14,2,4,1,3,9,3,2101

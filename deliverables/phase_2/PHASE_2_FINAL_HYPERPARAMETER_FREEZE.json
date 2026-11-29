@@ -1,0 +1,240 @@
+{
+  "dissertation_metadata": {
+    "title": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+    "governing_standard": "NIDS Methodology Final v3.2.3 and Final Clarification Erratum",
+    "phase": "Phase 2: Combined Multi-Dataset (CIC-IDS2017 + CSE-CIC-IDS2018)",
+    "freeze_status": "FROZEN_PRE_TRAINING_READINESS",
+    "training_execution_gate": "STRICTLY_BLOCKED_PENDING_EXPLICIT_USER_AUTHORIZATION"
+  },
+  "dataset_dimensions": {
+    "candidate_physical_training_rows": 4562665,
+    "model_fitting_training_rows": 3466190,
+    "excluded_open_world_candidate_rows": 1096475,
+    "cic_ids_2017_training_rows": 1062665,
+    "cse_cic_ids_2018_candidate_training_rows": 3500000,
+    "cse_cic_ids_2018_fitting_rows": 2403525,
+    "feature_count": 73,
+    "omitted_features": [
+      "Source Port",
+      "Destination Port"
+    ],
+    "feature_storage_precision": "float32",
+    "score_storage_precision": "float64"
+  },
+  "class_taxonomy": {
+    "num_classes": 7,
+    "background_class": {
+      "id": 0,
+      "name": "BENIGN",
+      "combined_train_flows": 3035835
+    },
+    "monitored_attack_channels": [
+      {
+        "id": 1,
+        "name": "FTP-Brute",
+        "cic2017_train": 6351,
+        "cse2018_train": 116016,
+        "combined_train": 122367,
+        "severity_weight": 0.3333333333333333
+      },
+      {
+        "id": 2,
+        "name": "DoS-Slowloris",
+        "cic2017_train": 4633,
+        "cse2018_train": 6594,
+        "combined_train": 11227,
+        "severity_weight": 0.1111111111111111
+      },
+      {
+        "id": 3,
+        "name": "DoS-Slowhttptest",
+        "cic2017_train": 4400,
+        "cse2018_train": 83934,
+        "combined_train": 88334,
+        "severity_weight": 0.1111111111111111
+      },
+      {
+        "id": 4,
+        "name": "DoS-GoldenEye",
+        "cic2017_train": 8235,
+        "cse2018_train": 24905,
+        "combined_train": 33140,
+        "severity_weight": 0.1111111111111111
+      },
+      {
+        "id": 5,
+        "name": "Web",
+        "cic2017_train": 1744,
+        "cse2018_train": 362,
+        "combined_train": 2106,
+        "severity_weight": 0.2222222222222222
+      },
+      {
+        "id": 6,
+        "name": "Bot",
+        "cic2017_train": 1467,
+        "cse2018_train": 171714,
+        "combined_train": 173181,
+        "severity_weight": 0.1111111111111111
+      }
+    ],
+    "total_monitored_attack_training_flows": 430355,
+    "total_seven_class_fitting_flows": 3466190,
+    "excluded_open_world_classes": [
+      "DoS-Hulk",
+      "DDoS-LOIC-HTTP",
+      "DDoS-HOIC",
+      "DDoS-LOIC-UDP",
+      "SSH-Brute",
+      "Infiltration",
+      "Heartbleed",
+      "PortScan"
+    ]
+  },
+  "experimental_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "algorithms": {
+    "lightgbm": {
+      "framework": "LightGBM",
+      "version_pinned": ">=4.0.0",
+      "objective": "multiclass",
+      "num_class": 7,
+      "num_leaves": 64,
+      "learning_rate": 0.1,
+      "max_depth": -1,
+      "min_child_samples": 20,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "early_stopping_metric": "macro_f1",
+      "early_stopping_patience": 50,
+      "metric_parameter": "None",
+      "device_type": "cuda",
+      "hardware_fallback_policy": "EXPLICIT_WARNING_AND_AUDIT_LOGGING_NO_SILENT_SWITCH",
+      "verbose": -1,
+      "boost_from_average": false,
+      "runs": [
+        {
+          "model_id": "LGBM_Seed_2026",
+          "seed": 2026,
+          "device": "cuda"
+        },
+        {
+          "model_id": "LGBM_Seed_2027",
+          "seed": 2027,
+          "device": "cuda"
+        },
+        {
+          "model_id": "LGBM_Seed_2028",
+          "seed": 2028,
+          "device": "cuda"
+        }
+      ]
+    },
+    "xgboost": {
+      "framework": "XGBoost",
+      "version_pinned": ">=2.0.0",
+      "objective": "multi:softprob",
+      "num_class": 7,
+      "tree_method": "hist",
+      "device": "cuda",
+      "max_depth": 10,
+      "eta": 0.1,
+      "learning_rate": 0.1,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "disable_default_eval_metric": 1,
+      "early_stopping_metric": "macro_f1",
+      "early_stopping_rounds": 50,
+      "maximize": true,
+      "eval_metric": "macro_f1_custom",
+      "hardware_fallback_policy": "EXPLICIT_WARNING_AND_AUDIT_LOGGING_NO_SILENT_SWITCH",
+      "runs": [
+        {
+          "model_id": "XGB_Seed_2026",
+          "seed": 2026,
+          "device": "cuda"
+        },
+        {
+          "model_id": "XGB_Seed_2027",
+          "seed": 2027,
+          "device": "cuda"
+        },
+        {
+          "model_id": "XGB_Seed_2028",
+          "seed": 2028,
+          "device": "cuda"
+        }
+      ]
+    },
+    "random_forest": {
+      "framework": "scikit-learn",
+      "version_pinned": "1.4.2",
+      "n_estimators": 300,
+      "criterion": "gini",
+      "max_depth": null,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt",
+      "bootstrap": true,
+      "n_jobs": -1,
+      "early_stopping": "NONE_PRESERVE_300_TREES",
+      "hardware_target": "CPU_MULTICORE_CONSISTENCY",
+      "runs": [
+        {
+          "model_id": "RF_Seed_2026",
+          "seed": 2026,
+          "n_jobs": -1
+        },
+        {
+          "model_id": "RF_Seed_2027",
+          "seed": 2027,
+          "n_jobs": -1
+        },
+        {
+          "model_id": "RF_Seed_2028",
+          "seed": 2028,
+          "n_jobs": -1
+        }
+      ]
+    }
+  },
+  "conformal_calibration_parameters": {
+    "governing_standard": "NIDS Methodology Final v3.2.3 Sections 10-11",
+    "alpha_joint": 0.01,
+    "delta_joint_primary": 0.1,
+    "delta_joint_sensitivity": 0.05,
+    "lambda_max": 3.0,
+    "channel_severity_weights": {
+      "FTP-Brute": 0.3333333333333333,
+      "DoS-Slowloris": 0.1111111111111111,
+      "DoS-Slowhttptest": 0.1111111111111111,
+      "DoS-GoldenEye": 0.1111111111111111,
+      "Web": 0.2222222222222222,
+      "Bot": 0.1111111111111111
+    },
+    "severity_weight_vector": [
+      0.3333333333333333,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.2222222222222222,
+      0.1111111111111111
+    ],
+    "per_channel_alpha_c": 0.00166667,
+    "per_channel_delta_c": 0.01666667,
+    "m2_feasibility_gate": {
+      "min_positive_windows_ratio": 0.8,
+      "lambda_hat_positivity_required": true,
+      "fallback_rule": "M1_UNION_BOUND_PER_CHANNEL"
+    },
+    "quantile_breakpoint_rule": {
+      "quantile_convention": "left_inverse_infimum",
+      "strict_inequality_below_onset": "I(v_i < Omega_{b,c})",
+      "p_star_formula": "(1 / N_val_benign) * sum(I(p_c(x) < Omega_{b,c}))",
+      "lambda_star_formula": "min(3.0, (1 - p_star) / w_c)"
+    }
+  }
+}

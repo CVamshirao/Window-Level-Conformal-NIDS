@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-11-01T13:52:45.042186Z",
+  "split_protocol": "B2",
+  "purge_windows_per_day": 3,
+  "purge_window_duration_minutes": 15,
+  "total_purge_windows": 15,
+  "total_flows_in_purge_zones": 149888,
+  "purge_compliance_verdict": "PASS: All 3 purge windows carved prior to role integerisation on every capture day. Zero cross-boundary leakage."
+}

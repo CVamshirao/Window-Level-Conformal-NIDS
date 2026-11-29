@@ -1,0 +1,112 @@
+# Phase B Methodological Decisions and Parameters
+# Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets
+# Authoritative Document: NIDS_Methodology_Final_v3.2.3.pdf, Erratum E1-E8, Addendum v2.1
+
+phase: "B"
+status: "AUTHORIZED"
+timestamp_utc: "2026-11-02T02:10:00Z"
+
+# -------------------------------------------------------------
+# DECISION D12: T1 Statistical Trigger Parameter
+# -------------------------------------------------------------
+d12_decision:
+  parameter_name: "c_T1"
+  selected_value: 0.20
+  delta_tolerance: 0.10
+  formula: "c_T1 = 2 * delta = 0.20"
+  rejected_alternatives:
+    - 0.12
+  justification: "Selected 0.20 to improve statistical power for detecting meaningful false-alarm budget violations against finite-sample window fluctuations."
+
+# -------------------------------------------------------------
+# DECISION D14: Calibration Contamination Policy for M2
+# -------------------------------------------------------------
+d14_decision:
+  policy_name: "DROP_CONTAMINATED_WINDOWS"
+  m2_eligible_calibration_windows_B: 14
+  total_b2_calibration_windows: 20
+  excluded_contaminated_calibration_windows:
+    - window_id: "Tuesday_W22"
+      capture_day: "Tuesday"
+      time_interval: "14:08 - 14:23"
+      contaminating_attack: "SSH-Patator"
+      attack_flows: 1308
+    - window_id: "Wednesday_W23"
+      capture_day: "Wednesday"
+      time_interval: "14:12 - 14:27"
+      contaminating_attack: "DoS slowloris"
+      attack_flows: 5
+    - window_id: "Thursday_W22"
+      capture_day: "Thursday"
+      time_interval: "14:14 - 14:29"
+      contaminating_attack: "Infiltration"
+      attack_flows: 3
+    - window_id: "Friday_W20"
+      capture_day: "Friday"
+      time_interval: "13:44 - 13:59"
+      contaminating_attack: "PortScan"
+      attack_flows: 116
+    - window_id: "Friday_W21"
+      capture_day: "Friday"
+      time_interval: "13:59 - 14:14"
+      contaminating_attack: "PortScan"
+      attack_flows: 111
+    - window_id: "Friday_W22"
+      capture_day: "Friday"
+      time_interval: "14:14 - 14:29"
+      contaminating_attack: "PortScan"
+      attack_flows: 138
+  clean_m2_calibration_windows:
+    Monday: ["Monday_W20", "Monday_W21", "Monday_W22", "Monday_W23"]
+    Tuesday: ["Tuesday_W20", "Tuesday_W21", "Tuesday_W23"]
+    Wednesday: ["Wednesday_W21", "Wednesday_W22", "Wednesday_W24"]
+    Thursday: ["Thursday_W20", "Thursday_W21", "Thursday_W23"]
+    Friday: ["Friday_W19"]
+
+# -------------------------------------------------------------
+# STATISTICAL EVALUATION PARAMETERS
+# -------------------------------------------------------------
+statistical_parameters:
+  alpha_joint: 0.01
+  delta_joint: 0.10
+  primary_window_length_minutes: 15
+  w7_block_length_windows: 4
+  bootstrap_replications_R: 10000
+
+# -------------------------------------------------------------
+# REGISTERED REPRODUCIBILITY SEEDS
+# -------------------------------------------------------------
+model_training_seeds:
+  primary_seeds:
+    - 2026
+    - 2027
+    - 2028
+  total_primary_runs: 9 # 3 models * 3 seeds
+  sensitivity_runs:
+    - model: "LightGBM"
+      experiment: "Arm A7-H: DoS Hulk Sensitivity"
+      seed: 2026
+    - model: "LightGBM"
+      experiment: "Arm C5: Destination Port Sensitivity"
+      seed: 2026
+  total_registered_runs: 11
+
+# -------------------------------------------------------------
+# PRIMARY MODELS & CLASS HEADS
+# -------------------------------------------------------------
+primary_models:
+  - "lightgbm"
+  - "xgboost"
+  - "random_forest"
+
+class_heads:
+  count: 7
+  labels:
+    - "BENIGN"
+    - "FTP-BRUTE"
+    - "DOS-SLOWLORIS"
+    - "DOS-SLOWHTTPTEST"
+    - "DOS-GOLDENEYE"
+    - "WEB"
+    - "BOT"
+

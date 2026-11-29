@@ -1,0 +1,69 @@
+# =============================================================================
+# DEPRECATION NOTICE: HISTORICAL PHASE 1 CONFIGURATION FILE ONLY
+# =============================================================================
+# This configuration file represents historical Phase 1 baseline settings.
+# It has been SUPERSEDED for Phase 2 Stage 3 primary model training by:
+#   - configs/hyperparameters_phase2_frozen.json
+#   - notebooks/Phase2_Stage3_Primary_Training.ipynb
+# Key superseded parameters:
+#   - Random Forest: updated from 200 trees (max_depth=24) to 300 unpruned trees.
+#   - Loss Weighting: updated from class_weight="balanced" to unweighted loss.
+#   - Early Stopping: updated from multi_logloss to custom validation Macro-F1.
+# HISTORICAL CONTENTS PRESERVED BELOW FOR AUDIT PROVENANCE. DO NOT USE FOR PHASE 2.
+# =============================================================================
+
+# Model Hyperparameters and Architecture Configuration
+# Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets
+# Authoritative Document: NIDS_Methodology_Final_v3.2.3.pdf (Table 17-1)
+# Note: MLP tier-2 removed per methodology restriction (3 independent scratch ML models only: LightGBM, XGBoost, Random Forest)
+
+random_seed: 42
+
+models:
+  lightgbm:
+    family: "boosting"
+    objective: "multiclass"
+    metric: "multi_logloss"
+    num_leaves: 64
+    learning_rate: 0.1
+    min_child_samples: 50
+    feature_fraction: 0.9
+    bagging_fraction: 0.9
+    bagging_freq: 1
+    n_estimators: 1000
+    early_stopping_rounds: 50
+    class_weight: "balanced"
+    destination_port_handling: "categorical"
+    score_interface: "softmax_probabilities"
+    conformal_path: "p_value_and_gated_shortcut"
+
+  xgboost:
+    family: "boosting"
+    objective: "multi:softprob"
+    eval_metric: "mlogloss"
+    tree_method: "hist"
+    max_depth: 8
+    learning_rate: 0.1
+    min_child_weight: 5
+    subsample: 0.9
+    colsample_bytree: 0.9
+    n_estimators: 1000
+    early_stopping_rounds: 50
+    sample_weight_strategy: "balanced"
+    destination_port_handling: "integer"
+    score_interface: "softprob"
+    conformal_path: "p_value_and_gated_shortcut"
+
+  random_forest:
+    family: "bagging"
+    criterion: "gini"
+    n_estimators: 200
+    max_depth: 24
+    min_samples_leaf: 10
+    max_features: "sqrt"
+    class_weight: "balanced_subsample"
+    n_jobs: -1
+    destination_port_handling: "integer"
+    score_interface: "vote_fractions"
+    coarse_grid_step: 0.005 # 1/200
+    conformal_path: "p_value_only" # MANDATORY: RF MUST ALWAYS USE P-VALUE PATH

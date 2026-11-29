@@ -1,0 +1,6 @@
+capture_day,B_cal_windows,n_test_windows,cal_benign_flows,test_total_flows,dropped_attack_flows_in_cal
+Monday,4,9,63160,125816,0
+Tuesday,3,9,33470,129697,1318
+Wednesday,4,8,65572,110947,5
+Thursday,4,9,50305,197102,3
+Friday,1,9,17907,428819,365

@@ -1,0 +1,48 @@
+======================================================================
+AI-NIDS Dissertation Project: Phase A Test Execution Log
+Python: 3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]
+Platform: Windows-10-10.0.26300-SP0
+Command: .venv/Scripts/pytest.exe tests/ -v
+======================================================================
+
+============================= test session starts =============================
+platform win32 -- Python 3.11.0, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\vamshi rao\.gemini\antigravity\scratch\Dissertation_Project\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\vamshi rao\.gemini\antigravity\scratch\Dissertation_Project
+collecting ... collected 33 items
+
+tests/test_budget_allocation.py::test_uniform_allocation_sums_and_floors PASSED
+tests/test_budget_allocation.py::test_s1_severity_weighted_table_a10_1 PASSED
+tests/test_budget_allocation.py::test_worked_example_2_infeasibility_reallocation PASSED
+tests/test_budget_allocation.py::test_t12_union_bound_on_correlated_channels PASSED
+tests/test_conformal.py::test_t1_worked_example_1 PASSED
+tests/test_conformal.py::test_t2_tie_handling_conservative PASSED
+tests/test_conformal.py::test_t3_floor_vs_ceil_trap PASSED
+tests/test_conformal.py::test_t4_rf_always_p_value_path PASSED
+tests/test_conformal.py::test_t5_infeasible_calibration_sizes PASSED
+tests/test_conformal.py::test_v1_v2_continuous_grid_validity PASSED
+tests/test_conformal.py::test_v3_tied_score_inflation_prevention PASSED
+tests/test_conformal.py::test_v7_strictly_monotone_transform_invariance PASSED
+tests/test_labels.py::test_t9_cic_ids2017_labels_totality PASSED
+tests/test_labels.py::test_t9_cse_cic_ids2018_labels_totality PASSED
+tests/test_labels.py::test_t9_unsw_nb15_labels_totality PASSED
+tests/test_labels.py::test_unrecognized_label_raises_key_error PASSED
+tests/test_leakage.py::test_clean_fixtures_pass PASSED
+tests/test_leakage.py::test_t6_planted_duplicate_detection PASSED
+tests/test_leakage.py::test_t7_planted_session_straddling_detection PASSED
+tests/test_leakage.py::test_t8_planted_purge_violation_detection PASSED
+tests/test_leakage.py::test_planted_attack_in_calibration_pool_detection PASSED
+tests/test_leakage.py::test_planted_feature_leakage_detection PASSED
+tests/test_leakage.py::test_planted_excluded_channel_detection PASSED
+tests/test_metrics.py::test_t11_hand_computed_wilson_ci PASSED
+tests/test_metrics.py::test_t11_channel_fpr_hand_computed PASSED
+tests/test_metrics.py::test_staleness_rule_trigger PASSED
+tests/test_metrics.py::test_moving_block_bootstrap PASSED
+tests/test_reproducibility.py::test_t13_bit_identical_calibration_rerun PASSED
+tests/test_reproducibility.py::test_t15_negative_artefact_check PASSED
+tests/test_split.py::test_protocol_a_s1_split_structure PASSED
+tests/test_split.py::test_split_session_start_monotonicity PASSED
+tests/test_split.py::test_b2_split_integerisation_table_16_1 PASSED
+tests/test_split.py::test_b2_split_execution_and_calibration_purity PASSED
+
+============================= 33 passed in 10.51s =============================

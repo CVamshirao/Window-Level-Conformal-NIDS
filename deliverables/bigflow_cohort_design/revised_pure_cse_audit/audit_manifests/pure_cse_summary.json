@@ -1,0 +1,46 @@
+{
+  "cohort_name": "NF-CSE-CIC-IDS2018-v3 Pure Sub-Cohort",
+  "source_dataset": "NF-CSE-CIC-IDS2018-v3",
+  "source_purity": "100.0% (Zero cross-dataset contamination)",
+  "source_partitions_span": "Part 48 (row 327,737) to Part 50 (row 6,781)",
+  "total_flows": 1676328,
+  "benign_flows": 1459389,
+  "attack_flows": 216939,
+  "attack_distribution": {
+    "Benign": 1459389,
+    "DDOS_attack-HOIC": 85797,
+    "FTP-BruteForce": 32136,
+    "DDoS_attacks-LOIC-HTTP": 24232,
+    "Bot": 17454,
+    "Infilteration": 15926,
+    "SSH-Bruteforce": 15544,
+    "DoS_attacks-SlowHTTPTest": 8772,
+    "DoS_attacks-Hulk": 8389,
+    "DoS_attacks-GoldenEye": 5211,
+    "DoS_attacks-Slowloris": 2976,
+    "DDOS_attack-LOIC-UDP": 299,
+    "Brute_Force_-Web": 120,
+    "Brute_Force_-XSS": 56,
+    "SQL_Injection": 27
+  },
+  "timespan": {
+    "start_utc": "2018-02-14 12:28:08.578000",
+    "end_utc": "2018-06-19 04:10:15.538000",
+    "duration_days": 124.65
+  },
+  "sessions_count": 28,
+  "total_15m_windows": 486,
+  "clean_windows_total": 307,
+  "attack_windows_total": 179,
+  "b2_allocation": {
+    "train_windows": 243,
+    "purge_1_windows": 1,
+    "val_windows": 48,
+    "purge_2_windows": 1,
+    "cal_windows": 72,
+    "purge_3_windows": 1,
+    "test_windows": 120,
+    "clean_calibration_pool_B": 53,
+    "m2_order_floor_pass": true
+  }
+}

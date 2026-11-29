@@ -1,0 +1,42 @@
+{
+  "run_id": "xgboost_c2_seed_2026",
+  "architecture": "XGBoost",
+  "configuration": "C2 (Primary)",
+  "seed": 2026,
+  "training_flows": 1062665,
+  "validation_flows": 77429,
+  "num_features": 74,
+  "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+  "hyperparameters": {
+    "objective": "multi:softprob",
+    "num_class": 7,
+    "eval_metric": "mlogloss",
+    "tree_method": "hist",
+    "device": "cpu",
+    "max_depth": 8,
+    "learning_rate": 0.1,
+    "min_child_weight": 5,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "n_jobs": -1,
+    "random_state": 2026
+  },
+  "hyperparameter_hash": "9ef84b1001a516cb8dcf458303bcef1a9e6edcd494761443c875bd560ea6ec46",
+  "best_iteration": 93,
+  "train_wallclock_seconds": 149.814,
+  "model_file": "model.json",
+  "model_sha256": "2ad3e2d64863ea3c54bf8872a0ba8fb60d6b619f51a3e8d2a9b62a155ff1ac91",
+  "validation_metrics": {
+    "logloss": 0.010337415151298046,
+    "macro_f1": 0.19989404041970332,
+    "accuracy": 0.99894096527141
+  },
+  "environment": {
+    "python": "3.11.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6"
+  }
+}

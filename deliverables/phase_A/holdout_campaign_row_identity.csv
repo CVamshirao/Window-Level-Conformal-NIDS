@@ -1,0 +1,8 @@
+attack_channel,capture_day,source_csv,sort_order,campaign_train_start_time,campaign_train_end_time,holdout_start_time,holdout_end_time,first_holdout_csv_row_index,last_holdout_csv_row_index,total_training_rows,campaign_holdout_flows,effective_training_rows
+FTP-Patator,Tuesday,Tuesday-WorkingHours.pcap_ISCX.csv,mergesort(Timestamp) preserving raw row index,2017-07-04 09:17:00,2017-07-04 10:30:00,2017-07-04 10:08:00,2017-07-04 10:30:00,21609,11347,7938,1587,6351
+DoS slowloris,Wednesday,Wednesday-workingHours.pcap_ISCX.csv,mergesort(Timestamp) preserving raw row index,2017-07-05 09:01:00,2017-07-05 10:11:00,2017-07-05 10:06:00,2017-07-05 10:11:00,62020,69273,5791,1158,4633
+DoS Slowhttptest,Wednesday,Wednesday-workingHours.pcap_ISCX.csv,mergesort(Timestamp) preserving raw row index,2017-07-05 10:15:00,2017-07-05 10:37:00,2017-07-05 10:33:00,2017-07-05 10:37:00,73752,74859,5499,1099,4400
+DoS Hulk,Wednesday,Wednesday-workingHours.pcap_ISCX.csv,mergesort(Timestamp) preserving raw row index,2017-07-05 10:43:00,2017-07-05 11:07:00,2017-07-05 10:57:00,2017-07-05 11:07:00,271368,331032,231073,46214,184859
+DoS GoldenEye,Wednesday,Wednesday-workingHours.pcap_ISCX.csv,mergesort(Timestamp) preserving raw row index,2017-07-05 11:10:00,2017-07-05 11:19:00,2017-07-05 11:18:00,2017-07-05 11:19:00,652645,692696,10293,2058,8235
+Web Attack (Combined),Thursday,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,mergesort(Timestamp) preserving raw row index,2017-07-06 09:15:00,2017-07-06 10:42:00,2017-07-06 10:23:00,2017-07-06 10:42:00,77466,93286,2180,436,1744
+Bot,Friday,Friday-WorkingHours-Morning.pcap_ISCX.csv,mergesort(Timestamp) preserving raw row index,2017-07-07 09:34:00,2017-07-07 12:27:00,2017-07-07 11:01:00,2017-07-07 12:27:00,122977,187337,1833,366,1467

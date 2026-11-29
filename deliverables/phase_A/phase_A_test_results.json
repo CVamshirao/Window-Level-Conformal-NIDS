@@ -1,0 +1,241 @@
+{
+  "total_tests": 33,
+  "passed": 33,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "duration_seconds": 4.798,
+  "testcases": [
+    {
+      "classname": "tests.test_budget_allocation",
+      "name": "test_uniform_allocation_sums_and_floors",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_budget_allocation",
+      "name": "test_s1_severity_weighted_table_a10_1",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_budget_allocation",
+      "name": "test_worked_example_2_infeasibility_reallocation",
+      "time_seconds": 0.0,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_budget_allocation",
+      "name": "test_t12_union_bound_on_correlated_channels",
+      "time_seconds": 0.009,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_conformal",
+      "name": "test_t1_worked_example_1",
+      "time_seconds": 0.0,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_conformal",
+      "name": "test_t2_tie_handling_conservative",
+      "time_seconds": 0.0,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_conformal",
+      "name": "test_t3_floor_vs_ceil_trap",
+      "time_seconds": 0.01,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_conformal",
+      "name": "test_t4_rf_always_p_value_path",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_conformal",
+      "name": "test_t5_infeasible_calibration_sizes",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_conformal",
+      "name": "test_v1_v2_continuous_grid_validity",
+      "time_seconds": 0.039,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_conformal",
+      "name": "test_v3_tied_score_inflation_prevention",
+      "time_seconds": 0.002,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_conformal",
+      "name": "test_v7_strictly_monotone_transform_invariance",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_labels",
+      "name": "test_t9_cic_ids2017_labels_totality",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_labels",
+      "name": "test_t9_cse_cic_ids2018_labels_totality",
+      "time_seconds": 0.0,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_labels",
+      "name": "test_t9_unsw_nb15_labels_totality",
+      "time_seconds": 0.0,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_labels",
+      "name": "test_unrecognized_label_raises_key_error",
+      "time_seconds": 0.0,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_leakage",
+      "name": "test_clean_fixtures_pass",
+      "time_seconds": 0.385,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_leakage",
+      "name": "test_t6_planted_duplicate_detection",
+      "time_seconds": 0.201,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_leakage",
+      "name": "test_t7_planted_session_straddling_detection",
+      "time_seconds": 0.17,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_leakage",
+      "name": "test_t8_planted_purge_violation_detection",
+      "time_seconds": 0.21,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_leakage",
+      "name": "test_planted_attack_in_calibration_pool_detection",
+      "time_seconds": 0.208,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_leakage",
+      "name": "test_planted_feature_leakage_detection",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_leakage",
+      "name": "test_planted_excluded_channel_detection",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_metrics",
+      "name": "test_t11_hand_computed_wilson_ci",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_metrics",
+      "name": "test_t11_channel_fpr_hand_computed",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_metrics",
+      "name": "test_staleness_rule_trigger",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_metrics",
+      "name": "test_moving_block_bootstrap",
+      "time_seconds": 0.011,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_reproducibility",
+      "name": "test_t13_bit_identical_calibration_rerun",
+      "time_seconds": 0.001,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_reproducibility",
+      "name": "test_t15_negative_artefact_check",
+      "time_seconds": 0.495,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_split",
+      "name": "test_protocol_a_s1_split_structure",
+      "time_seconds": 0.108,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_split",
+      "name": "test_split_session_start_monotonicity",
+      "time_seconds": 0.102,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_split",
+      "name": "test_b2_split_integerisation_table_16_1",
+      "time_seconds": 0.0,
+      "status": "PASSED",
+      "failure_message": null
+    },
+    {
+      "classname": "tests.test_split",
+      "name": "test_b2_split_execution_and_calibration_purity",
+      "time_seconds": 0.088,
+      "status": "PASSED",
+      "failure_message": null
+    }
+  ]
+}

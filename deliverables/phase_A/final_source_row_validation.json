@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-11-01T19:28:33.109757+00:00",
+  "audit_scope": "NIDS Phase A \u2014 Final Source-Row and Window-Allocation Verification",
+  "verdict": "VERIFIED WITH CORRECTIONS",
+  "reconciliation_summary": {
+    "part_1_friday_portscan": "VERIFIED: Recomputed PortScan burst windows from raw CSV: W17 (VAL: 7), W20-W22 (CAL: 365), W24-W26 (TEST: 158,558). Total = 158,930 flows. Stale preliminary audit values (7,651, 32,593, etc.) formally superseded.",
+    "part_2_window_ids": "VERIFIED: Unified canonical 1-based chronological window IDs established across all days (Tuesday SSH-Patator Cal = W22; Wednesday slowloris Cal = W23; Thursday Infiltration Cal = W22; Friday PortScan Test = W24-W26).",
+    "part_3_60_row_inventory": "VERIFIED: Exactly 60 physical data rows exist in canonical_attack_window_crosstab.csv representing 57 distinct windows and 3 co-occurring attack pairs. The previous Friday_W27 (re-verified) row was an artifact of transcription and has been removed.",
+    "part_4_holdout_reconciliation": "VERIFIED: Campaign-level 20% holdout equals exactly 52,918 flows. Sum of window-level holdouts equals 52,909 flows (9-flow delta due to independent floor rounding). Sub-label Web calculation equals 52,916 flows (2-flow delta). Identity Original = Effective + Holdout holds 100% exactly.",
+    "part_5_nan_inf_features": "VERIFIED: Exactly 2,867 unique rows contain non-finite values (1,358 NaN in Flow Bytes/s; 2,867 Inf in Flow Packets/s). Zero rows excluded; all 2,867 rows retained for training-set median imputation.",
+    "part_6_model_populations": "VERIFIED: Raw B2 training = 1,300,442; Deduplicated B2 training = 1,300,403; Available training excl. DoS Hulk = 1,069,369; Primary effective training records = 1,062,665."
+  },
+  "phase_b_lock": {
+    "status": "ACTIVE_LOCKED",
+    "condition": "No model training, no score generation, and no Phase B entry until explicit user and supervisor sign-off on D12 & D14."
+  }
+}

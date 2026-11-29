@@ -1,0 +1,61 @@
+Attack label,Capture day,Window ID,B2 role,Number of flows
+Bot,Friday,Friday_W02,TRAIN,2
+Bot,Friday,Friday_W04,TRAIN,96
+Bot,Friday,Friday_W05,TRAIN,196
+Bot,Friday,Friday_W06,TRAIN,622
+Bot,Friday,Friday_W07,TRAIN,530
+Bot,Friday,Friday_W08,TRAIN,77
+Bot,Friday,Friday_W09,TRAIN,65
+Bot,Friday,Friday_W10,TRAIN,61
+Bot,Friday,Friday_W11,TRAIN,63
+Bot,Friday,Friday_W12,TRAIN,60
+Bot,Friday,Friday_W13,TRAIN,61
+Bot,Friday,Friday_W14,PURGE1,63
+Bot,Friday,Friday_W15,VAL,63
+Bot,Friday,Friday_W16,VAL,7
+DDoS,Friday,Friday_W27,TEST,17258
+DDoS,Friday,Friday_W28,TEST,96721
+DDoS,Friday,Friday_W29,TEST,14048
+DoS GoldenEye,Wednesday,Wednesday_W09,TRAIN,1854
+DoS GoldenEye,Wednesday,Wednesday_W10,TRAIN,8439
+DoS Hulk,Wednesday,Wednesday_W08,TRAIN,183317
+DoS Hulk,Wednesday,Wednesday_W09,TRAIN,47756
+DoS Slowhttptest,Wednesday,Wednesday_W06,TRAIN,4006
+DoS Slowhttptest,Wednesday,Wednesday_W07,TRAIN,1493
+DoS slowloris,Wednesday,Wednesday_W01,TRAIN,1
+DoS slowloris,Wednesday,Wednesday_W04,TRAIN,2391
+DoS slowloris,Wednesday,Wednesday_W05,TRAIN,3399
+DoS slowloris,Wednesday,Wednesday_W22,CAL,5
+FTP-Patator,Tuesday,Tuesday_W01,TRAIN,455
+FTP-Patator,Tuesday,Tuesday_W02,TRAIN,1939
+FTP-Patator,Tuesday,Tuesday_W03,TRAIN,1977
+FTP-Patator,Tuesday,Tuesday_W04,TRAIN,1949
+FTP-Patator,Tuesday,Tuesday_W05,TRAIN,1617
+FTP-Patator,Tuesday,Tuesday_W06,TRAIN,1
+Heartbleed,Wednesday,Wednesday_W26,TEST,8
+Heartbleed,Wednesday,Wednesday_W27,TEST,3
+Infiltration,Thursday,Thursday_W21,CAL,3
+Infiltration,Thursday,Thursday_W22,PURGE3,15
+Infiltration,Thursday,Thursday_W24,TEST,4
+Infiltration,Thursday,Thursday_W25,TEST,7
+Infiltration,Thursday,Thursday_W26,TEST,5
+Infiltration,Thursday,Thursday_W27,TEST,2
+PortScan,Friday,Friday_W16,VAL,7
+PortScan,Friday,Friday_W19,CAL,116
+PortScan,Friday,Friday_W20,CAL,111
+PortScan,Friday,Friday_W21,CAL,138
+PortScan,Friday,Friday_W23,TEST,138493
+PortScan,Friday,Friday_W24,TEST,11040
+PortScan,Friday,Friday_W25,TEST,9025
+SSH-Patator,Tuesday,Tuesday_W21,CAL,1308
+SSH-Patator,Tuesday,Tuesday_W22,PURGE3,1446
+SSH-Patator,Tuesday,Tuesday_W23,TEST,1469
+SSH-Patator,Tuesday,Tuesday_W24,TEST,1353
+SSH-Patator,Tuesday,Tuesday_W25,TEST,321
+Web Attack - Brute Force,Thursday,Thursday_W01,TRAIN,297
+Web Attack - Brute Force,Thursday,Thursday_W02,TRAIN,577
+Web Attack - Brute Force,Thursday,Thursday_W03,TRAIN,587
+Web Attack - Brute Force,Thursday,Thursday_W04,TRAIN,46
+Web Attack - Sql Injection,Thursday,Thursday_W06,TRAIN,21
+Web Attack - XSS,Thursday,Thursday_W05,TRAIN,434
+Web Attack - XSS,Thursday,Thursday_W06,TRAIN,218

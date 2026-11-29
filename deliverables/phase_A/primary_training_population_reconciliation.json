@@ -1,0 +1,27 @@
+{
+  "pipeline_sequence": [
+    "Raw source records (2,830,743)",
+    "Null padding removal (0 rows dropped -> 2,830,743)",
+    "B2 window assignment (161 complete windows + 5 incomplete windows)",
+    "Partition assignment (Train: 1,300,442; Val: 77,436; Cal: 289,371; Test: 992,327; Purge: 149,914; Incomplete: 21,253)",
+    "Duplicate handling (203 duplicates across corpus: 39 in Train; duplicates retained in raw timeline, removable within-partition for sensitivity checks)",
+    "Feature preprocessing (0 rows excluded; 2,867 non-finite values imputed with train medians)",
+    "Model-specific training eligibility (DoS Hulk excluded by policy: -231,073 flows)",
+    "Campaign holdout on active attacks (-6,704 flows across 6 active attack channels)",
+    "Final primary model training records (1,062,665 flows: 1,035,835 benign + 26,830 active attacks)"
+  ],
+  "population_counts": {
+    "raw_b2_training_total": 1300442,
+    "deduplicated_b2_training_total": 1300403,
+    "training_after_dos_hulk_exclusion_raw": 1069369,
+    "training_after_dos_hulk_exclusion_deduplicated": 1069330,
+    "active_attack_campaign_holdout_flows": 6704,
+    "total_b2_training_holdout_flows_including_hulk": 52918,
+    "final_primary_training_records": 1062665,
+    "final_primary_training_composition": {
+      "benign_flows": 1035835,
+      "active_attack_flows": 26830
+    }
+  },
+  "duplicate_handling_empirical_treatment": "In the primary empirical models (LightGBM, XGBoost, Random Forest under baseline arm S1), all raw chronological flows are retained during B2 splitting to preserve inter-arrival timing and window densities. Deduplication (dropping 39 duplicates in Train) is evaluated under sensitivity arm S1-Dedup."
+}

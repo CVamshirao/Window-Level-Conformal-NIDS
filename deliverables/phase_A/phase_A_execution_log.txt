@@ -1,0 +1,115 @@
+================================================================================
+AI-NIDS DISSERTATION PROJECT: PHASE A EXECUTION LOG & AUDIT TIMELINE
+Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection
+Authoritative Documents: NIDS_Methodology_Final_v3.2.3.pdf, NIDS_v3.2.3_Final_Clarification_Erratum.pdf (E1-E8), NIDS_v3.2.3_Change_Log.pdf
+Date: 2026-11-01
+Environment: Windows 11, Python 3.11.0, pytest 9.2.0, pandas 3.1.0, pyarrow 26.0.0
+================================================================================
+
+[2026-11-01 18:46:00] PHASE A INITIALIZATION
+- Received Phase A implementation instruction.
+- Confirmed Phase A boundary: Repository cleanup, real CIC-IDS2017 acquisition, B2 implementation and complete audit.
+- Confirmed Model Training Lock: NO model training (LightGBM, XGBoost, Random Forest locked).
+- Initialized Git repository in Dissertation_Project workspace.
+- Captured baseline repository status to deliverables/phase_A/git_status_before.txt.
+
+[2026-11-01 18:50:00] STEP 1: FULL REPOSITORY INVENTORY
+- Executed scripts/build_repository_inventory.py.
+- Recursively scanned all workspace directories, files, hidden attributes, and extensions.
+- Total files scanned: 21,042 files.
+- Virtual environment (.venv/): 20,796 library/header files excluded from project classification.
+- Total project files classified: 246 files across 13 directories.
+- Generated deliverables/phase_A/repository_inventory_before_cleanup.csv (168,505 bytes).
+
+[2026-11-01 18:55:00] STEP 2: SIX-CATEGORY CLASSIFICATION
+- Applied frozen taxonomy: KEEP, REUSE, MODIFY, ARCHIVE, SAFE_TO_DELETE, REVIEW_REQUIRED.
+- Results:
+  - KEEP (20 files): Core project configs, dataset archives, test frameworks.
+  - REUSE (21 files): Valid existing preprocessing, conformal math, label mappings.
+  - MODIFY (18 files): Split modules, test files, configs requiring B2 update.
+  - ARCHIVE (37 files): Historical S1 reports, mock fixtures, legacy configs, GLM review zip.
+  - SAFE_TO_DELETE (150 files): Redundant 04_Source_Code duplicate export tree and .pyc caches.
+  - REVIEW_REQUIRED (0 files): All files had unambiguous identity, provenance, and dependencies.
+- Generated deliverables/phase_A/cleanup_candidate_manifest.json (169,961 bytes).
+
+[2026-11-01 18:58:00] STEP 3: THREE-STAGE VERIFICATION & CLEANUP EXECUTION
+- Check 1 (Content & Identity): Inspected sizes, hashes, and AST trees. Verified 04_Source_Code files were byte-for-byte duplicates of root src/ and configs/.
+- Check 2 (Dependency & Reference Check): Grepped entire codebase. Verified root modules do not import from 04_Source_Code/ or temporary caches.
+- Check 3 (Quarantine & Functional Verification):
+  - Moved 37 historical files to archive/legacy_S1_historical_evidence/ and archive/legacy_mock_fixtures/.
+  - Quarantined 150 safe-to-delete files to cleanup_quarantine/.
+  - Generated deliverables/phase_A/cleanup_quarantine_manifest.json (143,985 bytes).
+  - Executed pytest tests/ -v with candidates in quarantine: 31/31 passed in 10.38s.
+  - Safely and permanently deleted the 150 quarantined redundant duplicates.
+  - Generated deliverables/phase_A/cleanup_deletion_manifest.json (105,920 bytes).
+  - Generated deliverables/phase_A/repository_inventory_after_cleanup.csv (24,072 bytes).
+  - Generated deliverables/phase_A/cleanup_execution_report.md (4,024 bytes).
+
+[2026-11-01 19:10:00] PART 3 & PART 7: DATASET ACQUISITION & INTEGRITY AUDIT
+- Inspected existing dataset directory data/.
+- Identified authentic official archive: data/GeneratedLabelledFlows.zip (283,876,488 bytes).
+- Calculated archive checksums:
+  - MD5: 5ca3f8f69e3514950681615824149973 (Exact match to official UNB published hash).
+  - SHA-256: 7bdbef286f8893f31c6db12105fa097fa5c2dcc6733179037a08129d150ea27a.
+- Verified ZIP archive integrity: zipfile.testzip() returned None (0 CRC errors).
+- Audited all 8 extracted CSVs in data/raw/ (1,203,105,382 bytes total):
+  1. Monday-WorkingHours.pcap_ISCX.csv (529,918 rows, 85 cols)
+  2. Tuesday-WorkingHours.pcap_ISCX.csv (445,909 rows, 85 cols)
+  3. Wednesday-workingHours.pcap_ISCX.csv (692,703 rows, 85 cols)
+  4. Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv (458,968 rows, 85 cols, including 288,602 trailing null rows)
+  5. Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv (288,602 rows, 85 cols)
+  6. Friday-WorkingHours-Morning.pcap_ISCX.csv (191,033 rows, 85 cols)
+  7. Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv (286,467 rows, 85 cols)
+  8. Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv (225,745 rows, 85 cols)
+- Raw rows total: 3,119,345. Valid flows after trailing null trim: 2,830,743. Exact duplicate rate: 10.91%.
+- Validated feature schema: 85 columns match across all 8 files.
+- Resolved 12-hour timestamp ambiguity: Applied working-hours prior (hours 1..7 PM).
+- Verified capture-day spans and overnight purge gap: Thursday 17:04 to Friday 08:59 is 955 min; Thursday 17:04 to Friday 13:00 is 1,196 min.
+- Generated deliverables/phase_A/dataset_manifest.json, dataset_file_inventory.csv, dataset_integrity_report.json, timestamp_audit.json, label_day_histogram.csv, preprocessing_audit.json.
+
+[2026-11-01 19:20:00] PART 5 & PART 7: B2 CHRONOLOGICAL SPLIT & LEAKAGE AUDIT
+- Updated src/chronological_split.py to implement full B2 within-day split:
+  - 3 purge windows carved first before integerisation (W' = W - 3).
+  - Deterministic floor integerisation with remainder assigned to Test.
+  - Session assignment by 5-tuple + 60s inactivity timeout using first flow window.
+  - Calibration purity: Benign only (contaminated flows dropped).
+  - Incomplete window exclusion policy: exclude and record.
+  - Within-burst holdout: chronological last 20% of supported campaign training flows (52,918 flows).
+- Verified attack channel support post-holdout:
+  - FTP-BRUTE: 6,351 flows (Tier A)
+  - DOS-GOLDENEYE: 8,235 flows (Tier A)
+  - DOS-SLOWLORIS: 4,633 flows (Tier B)
+  - DOS-SLOWHTTPTEST: 4,400 flows (Tier B)
+  - WEB: 1,744 flows (Tier B)
+  - BOT: 1,467 flows (Tier B conditional)
+  - DOS-HULK: 184,859 flows (Policy excluded; A7-H sensitivity only)
+  - SSH-BRUTE: 0 flows in Train (Tuesday afternoon, Tier C alert-volume only)
+  - PORTSCAN: 0 flows in Train (Friday afternoon, Tier C unmonitored test-only)
+  - DDOS: 0 flows in Train (Friday afternoon, Tier C unmonitored test-only)
+  - EXCLUDED-TINY: 0 flows in Train (Heartbleed / Infiltration)
+- Executed session and leakage audits: 0 cross-role session straddles, 0 cross-partition leakage.
+- Generated deliverables/phase_A/split_manifest_B2.json, split_validation_report_B2.json, support_audit_B2.json, purge_validation_report_B2.json, session_leakage_report_B2.json, leakage_report_B2.json, attack_channel_support.csv, calibration_test_counts.csv, window_counts_by_day.csv, benign_flows_per_window.csv.
+
+[2026-11-01 19:25:00] PART 6: MULTI-RESOLUTION WINDOW FEASIBILITY AUDIT
+- Evaluated candidate window lengths {5, 15, 30, 60} minutes against all 3 feasibility floors:
+  1. Delta = 15 min (Primary): B = 16 (clean) / 20 (total), n = 44, B+n = 60, mean m_b = 15,549.4, 100% efficiency pass rate. FEASIBLE.
+  2. Delta = 5 min (Sensitivity): B = 57, n = 123, B+n = 180, mean m_b = 5,108.2, 91.67% efficiency pass rate. FEASIBLE.
+  3. Delta = 30 min (Sensitivity): B = 4, n = 25, B+1 = 5 < 10. INFEASIBLE (fails Resolution floor).
+  4. Delta = 60 min (Escalation only): B = 0, n = 15, N_cal = 0. INFEASIBLE (fails Role Integrality and Resolution floors).
+- Generated deliverables/phase_A/window_feasibility.json, window_feasibility_comparison.csv.
+
+[2026-11-01 19:30:00] PART 8: CONFIGURATIONS & REPRODUCIBILITY LOCK
+- Updated configs/models.yaml: LightGBM, XGBoost, Random Forest hyperparameters pinned (Table 17-1); removed MLP tier 2.
+- Updated configs/calibration.yaml: alpha_joint = 0.01, delta_joint = 0.10, primary window 15 min; removed legacy S1/S2/CSE-2018/UNSW blocks.
+- Updated configs/dataset_2017.yaml: pinned split_protocol_b2, attack tiers, dropped features.
+- Updated configs/temporal.yaml: pinned window lengths, 3 purge windows, session 5-tuple timeout 60s.
+- Updated Makefile and README.md.
+- Added B2 unit tests to tests/test_split.py.
+- Executed pytest tests/ -v: 33/33 passed in 4.79s.
+- Generated deliverables/phase_A/phase_A_test_report.txt, phase_A_test_results.json, requirements_or_environment_lock.txt, git_status_after.txt, git_diff_phase_A.patch, pytest_execution_log.txt.
+
+[2026-11-01 19:35:00] PHASE A STATUS: ALL AUDITS COMPLETE & GATES READY
+- All 35 deliverables successfully produced and placed in deliverables/phase_A/.
+- Phase A ready for packaging into NIDS_PhaseA_Complete_Evidence_Package.zip.
+================================================================================
+

@@ -1,0 +1,65 @@
+================================================================================
+NIDS PHASE A — FINAL SOURCE-ROW AND WINDOW-ALLOCATION VERIFICATION LOG
+Timestamp (UTC): 2026-11-01T19:28:33.109757+00:00
+Authoritative Reference: NIDS_Methodology_Final_v3.2.3.pdf, Erratum E1-E8, Addendum v2.1
+Final Verdict: VERIFIED WITH CORRECTIONS
+Phase B Lock Status: ACTIVE_LOCKED
+================================================================================
+
+[PART 1] FRIDAY PORTSCAN RECONCILIATION
+- Raw PortScan flows ingested: 158,930 flows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv.
+- Working-hours prior applied to 12-hour timestamps (1..7 PM -> 13..19).
+- Recomputed window allocations from day_start (08:59:00):
+  * Friday_W17 (VAL: 12:59 - 13:14): 7 flows
+  * Friday_W20 (CAL: 13:44 - 13:59): 116 flows
+  * Friday_W21 (CAL: 13:59 - 14:14): 111 flows
+  * Friday_W22 (CAL: 14:14 - 14:29): 138 flows
+  * Friday_W24 (TEST: 14:44 - 14:59): 138,493 flows
+  * Friday_W25 (TEST: 14:59 - 15:14): 11,040 flows
+  * Friday_W26 (TEST: 15:14 - 15:29): 9,025 flows
+  * Friday_W27 to Friday_W32: 0 PortScan flows.
+- Friday test total attack flows: PortScan (158,558) + DDoS (128,027 in W28-W30) = 286,585 flows.
+- Stale smoothed preliminary audit numbers (7,651, 32,593, etc.) formally superseded.
+
+[PART 2 & 3] CANONICAL ATTACK WINDOW CROSSTAB & INVENTORY
+- Canonical 1-based chronological window-ID convention established across all days.
+- Generated canonical_attack_window_crosstab.csv with exactly 60 physical data rows.
+- Unique attack-label/window combinations: 60.
+- Unique window IDs: 57.
+- Duplicate rows in canonical crosstab: 0.
+- Co-occurring attack windows (3): Wednesday_W10 (GoldenEye+Hulk), Thursday_W06 (SQLi+XSS), Friday_W17 (Bot+PortScan).
+- Artifact resolution: Row 60 `(re-verified)` removed from report template.
+
+[PART 4] CAMPAIGN-LEVEL HOLDOUT RECONCILIATION
+- Verified campaign-level chronological 20% tail rule across all 7 supported attack channels:
+  * FTP-Patator: 1,587 holdout / 6,351 effective
+  * DoS slowloris: 1,158 holdout / 4,633 effective
+  * DoS Slowhttptest: 1,099 holdout / 4,400 effective
+  * DoS Hulk: 46,214 holdout / 184,859 effective
+  * DoS GoldenEye: 2,058 holdout / 8,235 effective
+  * Web Attack (Combined): 436 holdout / 1,744 effective
+  * Bot: 366 holdout / 1,467 effective
+- Campaign-level holdout grand total: 52,918 flows.
+- Sum of window-level holdouts: 52,909 flows (delta = 9 flows due to independent floor rounding).
+- Sub-label Web calculation: 52,916 flows (delta = 2 flows due to sub-label floor rounding).
+- Balance identity: Original training flows = Campaign holdout + Effective training flows holds 100% exactly.
+
+[PART 5] MISSING AND INFINITE FEATURE VALUES
+- Total raw rows: 2,830,743.
+- Rows containing NaN: 1,358 (Flow Bytes/s).
+- Rows containing Inf: 2,867 (1,509 in Flow Bytes/s, 2,867 in Flow Packets/s).
+- Unique rows affected: 2,867.
+- Rows excluded: 0 (Zero rows dropped).
+- Rows retained for training-set-median imputation: 2,867 (100% retained).
+
+[PART 6] PRIMARY TRAINING POPULATION
+- Raw B2 training flows: 1,300,442.
+- Deduplicated B2 training flows: 1,300,403.
+- Training flows available excluding DoS Hulk: 1,069,369.
+- Final primary model training set size: 1,062,665 flows (1,035,835 benign + 26,830 active attack flows).
+- Primary model class heads: 7 (BENIGN, FTP-BRUTE, DOS-SLOWLORIS, DOS-SLOWHTTPTEST, DOS-GOLDENEYE, WEB, BOT).
+
+[FINAL LOCK DECLARATION]
+- Phase B remains strictly ACTIVE_LOCKED.
+- Zero model training executed.
+================================================================================

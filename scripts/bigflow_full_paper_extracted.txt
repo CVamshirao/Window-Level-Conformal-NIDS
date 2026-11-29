@@ -1,0 +1,227 @@
+=== ARTICLE TITLE ===
+BigFlow-NIDS: A large-scale dataset for network intrusion detection in big data environment
+
+=== ABSTRACT ===
+BigFlow-NIDS, a large-scale, NetFlow-based dataset for network intrusion detection research in big-data environments. BigFlow-NIDS contains 66,935,021 flows, 55 flow attributes, and 32 fine-grained attack categories, available in both CSV and Parquet formats to support scalable ML and streaming analyses. Compared with CSV, Parquet loading reduced read time dramatically (CSV: 920.82 s vs Parquet: 27.35 s) under the paper’s Colab setup, demonstrating the importance of columnar storage for large NIDS corpora. The dataset contains 36.6 million benign flows and 30.3 million attack flows, indicating a noticeable class imbalance. We release BigFlow-NIDS and provide baseline exploratory analyses and anomaly-detection experiments to support the development and evaluation of scalable, temporally-aware intrusion detection systems.
+
+=== TABLES ===
+
+--- Table: No Caption ---
+Subject | Computer Sciences
+Specific subject area | Big Data for Network Intrusion Detection
+Type of data | Table (CSV and Parquet formats).Raw and processed data
+Data collection | We collected data from publicly available benchmark datasets like NF-UNSW-NB15-v3, NF-ToN-IoT-v3, NF-BoT-IoT-v3, and NF-CSE-CIC-IDS2018-v3.
+Data source location | The datasets were processed and stored at the authors’ affiliated institution. All computations were performed in a local big data processing environment.
+Data accessibility | All data are publicly available.Repository name: Mendeley DataData identification number: https://doi.org/10.17632/nv729tbdgz.2Direct URL to data: https://doi.org/10.17632/nv729tbdgz.2Instructions for accessing these data: The dataset can be accessed directly via the provided repository link without restrictions. Files are available in CSV and Parquet formats.
+Related research article | None
+
+--- Table: BigFlow-NIDS dataset features and data types. ---
+Feature Name
+1. FLOW_START_MILLISECONDS
+2. FLOW_END_MILLISECONDS
+3. IPV4_SRC_ADDR
+4. L4_SRC_PORT
+5. IPV4_DST_ADDR
+6. L4_DST_PORT
+7. PROTOCOL
+8. L7_PROTO
+9. IN_BYTES
+10. IN_PKTS
+11. OUT_BYTES
+12. OUT_PKTS
+13. TCP_FLAGS
+14. CLIENT_TCP_FLAGS
+15. SERVER_TCP_FLAGS
+16. FLOW_DURATION_MILLISECONDS
+17. DURATION_IN
+18. DURATION_OUT
+19. MIN_TTL
+20. MAX_TTL
+21. LONGEST_FLOW_PKT
+22. SHORTEST_FLOW_PKT
+23. MIN_IP_PKT_LEN
+24. MAX_IP_PKT_LEN
+25. SRC_TO_DST_SECOND_BYTES
+26. DST_TO_SRC_SECOND_BYTES
+27. RETRANSMITTED_IN_BYTES
+28. RETRANSMITTED_IN_PKTS
+29. RETRANSMITTED_OUT_BYTES
+30. RETRANSMITTED_OUT_PKTS
+31. SRC_TO_DST_AVG_THROUGHPUT
+32. DST_TO_SRC_AVG_THROUGHPUT
+33. NUM_PKTS_UP_TO_128_BYTES
+34. NUM_PKTS_128_TO_256_BYTES
+35. NUM_PKTS_256_TO_512_BYTES
+36. NUM_PKTS_512_TO_1024_BYTES
+37. NUM_PKTS_1024_TO_1514_BYTES
+38. TCP_WIN_MAX_IN
+39. TCP_WIN_MAX_OUT
+40. ICMP_TYPE
+41. ICMP_IPV4_TYPE
+42. DNS_QUERY_ID
+43. DNS_QUERY_TYPE
+44. DNS_TTL_ANSWER
+45. FTP_COMMAND_RET_CODE
+46. SRC_TO_DST_IAT_MIN
+47. SRC_TO_DST_IAT_MAX
+48. SRC_TO_DST_IAT_AVG
+49. SRC_TO_DST_IAT_STDDEV
+50. DST_TO_SRC_IAT_MIN
+51. DST_TO_SRC_IAT_MAX
+52. DST_TO_SRC_IAT_AVG
+53. DST_TO_SRC_IAT_STDDEV
+54. Label
+55. Attack
+
+--- Table: Detailed distribution of attack categories. ---
+Attack Category | Description | Count
+1. Benign | Normal legitimate network traffic | 36,596,560
+2. DDoS | Distributed flooding attack to exhaust network or server resources | 11,292,138
+3. DoS | Single-source denial-of-service attack | 8243,626
+4. xss | Cross-site scripting injection attack | 2834,435
+5. Reconnaissance | Network probing and information gathering activity | 1712,206
+6. password | Password guessing or credential brute-force attack | 1594,777
+7. scanning | Port and service scanning activity | 1358,977
+8. DDOS_attack-HOIC | High Orbit Ion Cannon flooding attack | 1032,311
+9. FTP-BruteForce | Brute-force attack targeting FTP authentication | 386,720
+10. injection | Code or command injection attack | 381,777
+11. DDoS_attacks-LOIC—HTTP | LOIC-based HTTP flooding attack | 288,589
+12. Backdoor | Unauthorized remote access via hidden backdoor | 208,043
+13. Bot | Malware-controlled botnet traffic | 207,703
+14. SSH-Bruteforce | Brute-force attack targeting SSH login | 188,474
+15. Infilteration | Unauthorized internal network penetration activity | 188,152
+16. DoS_attacks-SlowHTTPTest | Slow HTTP request attack to exhaust connections | 105,550
+17. DoS_attacks-Hulk | High-rate HTTP flooding DoS attack | 100,076
+18. DoS_attacks-GoldenEye | Application-layer DoS flooding attack | 61,300
+19. Exploits | Exploitation of software vulnerabilities | 42,748
+20. DoS_attacks-Slowloris | Low-rate connection exhaustion DoS attack | 36,040
+21. Fuzzers | Randomized input attacks to discover vulnerabilities | 33,816
+22. Generic | Cryptographic or protocol-based generic attack | 19,651
+23. mitm | Man-in-the-middle interception attack | 6013
+24. ransomware | Malware encrypting data for extortion | 3971
+25. DDOS_attack-LOIC-UDP | LOIC-based UDP flooding attack | 3450
+26. Shellcode | Payload delivery exploiting memory vulnerabilities | 2381
+27. Brute_Force_-Web | Web-based login brute-force attack | 1618
+28. Theft | Unauthorized data exfiltration or stealing | 1615
+29. Analysis | Traffic associated with attack reconnaissance analysis | 1226
+30. Brute_Force_-XSS | Automated XSS exploitation attempts | 480
+31. SQL_Injection | Database query injection attack | 440
+32. Worms | Self-propagating malware traffic | 158
+Total |  | 66,935,021
+
+--- Table: Binary Class Distribution (Label vs. Count). ---
+Label | Count
+0 | 36,596,560
+1 | 30,338,461
+
+--- Table: Merging NIDS Datasets. ---
+Require: List of four dataset file paths, Files = {F₁, F₂, F₃, F₄}
+Ensure:NF-Merged-Dataset.csv, a single unified dataset file
+1. Initialization and Pre-Merge Verification
+1. Define Data_Directory  ▹ Path to input CSV files
+2. Define Output_File  ▹ Path for the merged output CSV
+3. Row_Counts ← Empty Dictionary
+4. Total_Expected_Rows ← 0
+5. for eachInput_FileinFilesdo
+6. Open Input_File
+7. Count ← (Total lines in Input_File) − 1  ▹ Subtract header row
+8. Row_Counts[Input_File] ← Count
+9. Total_Expected_Rows ← Total_Expected_Rows + Count
+10. end for
+11. Print “Total Expected Rows:”, Total_Expected_Rows
+2. Chunk-wise Data Merging
+12. Open Output_File in append mode (‘w’)
+13. Header_Saved ← FALSE
+14. Chunk_Size ← 1000,000 rows
+15. for eachInput_FileinFilesdo  ▹ Iterate through all input files
+16. for eachChunkin Read_CSV(Input_File, Chunk_Size) do
+17. ifHeader_Saved = TRUE then
+18. Append Chunk to Output_File (header = FALSE)
+19. else
+20. Append Chunk to Output_File (header = TRUE)  ▹ First chunk keeps header
+21. Header_Saved ← TRUE
+22. end if
+23. end for
+24. end for
+25. Close Output_File
+3. Post-Merge Verification and Reporting
+26. Open Output_File
+27. Merged_Rows ← (Total lines in Output_File) − 1
+28. Print “Total Rows in Merged Dataset:”, Merged_Rows
+29. ifMerged_Rows = Total_Expected_Rowsthen
+30. Print “Verification Passed: Row counts match.”
+31. else
+32. Print “Verification Warning: Row count mismatch detected.”
+33. end if
+34. File_Size_GB ← Get_File_Size(Output_File) / (1024³)
+Print “File Size (GB):”, File_Size_GB
+
+--- Table: CSV to parquet chunk conversion. ---
+1. Function: CONVERT_CSV_TO_PARQUET_CHUNKS(INPUT_CSV_PATH, DATA_DIR)2. Setup and Initialization:3. CHUNK_SIZE ← 1000,0004. OUTPUT_DIR ← DATA_DIR + "NF-Merged-Parquet/"5. file_index ← 06. CREATE_DIRECTORY(OUTPUT_DIR)   ▷ Ensure destination directory exists7. Display "Starting conversion from " + INPUT_CSV_PATH8. Chunking and Conversion Loop:9. chunk_iterator ← PANDAS.READ_CSV(INPUT_CSV_PATH, CHUNK_SIZE)   ▷ Initialize iterator to read CSV in fixed-size chunks10. for each chunk in chunk_iterator do11. file_name ← OUTPUT_DIR + "merged_part." + file_index + ".parquet"   ▷ Construct the output file path12. CHUNK.TO_PARQUET(file_name)   ▷ Convert and write the chunk to Parquet format13. Display "Saved " + file_name14. file_index ← file_index + 115. end for16. Termination:17. Display "Conversion complete. Files saved in: " + OUTPUT_DIR18. return OUTPUT_DIREnd Function
+
+--- Table: Comparative analysis of dataset loading times using apache spark. ---
+Format | Time
+CSV | 920.8169536590576 seconds
+Parquet | 27.34701633453369 seconds
+
+=== SECTIONS ===
+
+--- SECTION: Value of the Data ---
+
+•A large scale NetFlow dataset containing 66,935,021 flows, 55 flow attributes, and 32 fine-grained attack classes.•Can be useful for temporal, statistical, and clustering-based exploratory analyses on Spark-based preprocessing big data environment to characterize traffic behavior and anomalies.•It will be a great dataset for big data-based Network Intrusion Detection System development and research.•The dataset is available in both CSV and Parquet formats to support reproducible big data and NIDS research
+
+A large scale NetFlow dataset containing 66,935,021 flows, 55 flow attributes, and 32 fine-grained attack classes.
+Can be useful for temporal, statistical, and clustering-based exploratory analyses on Spark-based preprocessing big data environment to characterize traffic behavior and anomalies.
+It will be a great dataset for big data-based Network Intrusion Detection System development and research.
+The dataset is available in both CSV and Parquet formats to support reproducible big data and NIDS research
+
+--- SECTION: Background ---
+The increased level of challenges in the security and integrity of today's network infrastructure is a serious concern driven by the mounting nature of cyber-attacks. Another crucial element of the existing network security framework is network monitoring, which provides critical information pertinent to malicious activities, potential attacks, and network vulnerability. Nonetheless, the accelerated growth of network traffics in the present network environment has made it difficult for the traditional packet-level monitoring system. In packet-level network monitoring, a lot of computational capabilities and storage space are needed, coupled with a serious issue of privacy infringement. Due to the aforementioned reasons, the present trend in network monitoring involves the flow-based network monitoring system, which aggregates packet-level network traffics in a flow that defines the communication pattern of the network entities [1]. A major part of the flow monitoring process comprises the Network Intrusion Detection Systems (NIDS). These can be further divided into two broad categories: signature and anomaly detection NIDS [2]. The former relies on the availability of certain attack signatures and performs with utmost precision for known attacks, though they face difficulties in handling Zero-day attacks, Polymorphic malware, and the ever-changing nature of intrusion attacks [3]. Anomaly detection NIDS, on the other hand, relies on statistical and machine learning (ML) algorithms to determine the normal behavior of the network and recognize anomalies for unknown attacks [2,4]. The trend among the latest intrusion detection systems therefore revolves around a hybrid and even fully ML-powered NIDS setup [2,4]. The delay of ML-driven NIDSs relies stronger on datasets used to supervise and verify its effectiveness. Flow datasets have been found to be very appropriate, as they express network transactions in a structured and efficient way that matches ML models and real-time intrusion detection purposes. Despite this, a problem in research on flow data set-driven NIDSs has been a lack of consistency in existing data sets, especially regarding feature definition, labeling, and data characteristics. Existing data sets like UNSW-NB15, BoT-IoT, ToN-IoT, and CSE-CIC-IDS2018 use diverse feature definitions, interpretation, and data models, which act as a barrier to developing a common, general intrusion detection framework [5]. Early benchmarking datasets like DARPA 1998/1999 [8], KDD Cup 99 [9] created the first baselines in intrusion detection research, though they had drawbacks involving the generation of synthetic traffic, the usage of obsolete attack models, as well as the issue of extreme class imbalances. Other more recent benchmarking datasets, such as Kyoto 2006+, ISCX 2012, or the more specific case of the "CTU-13," incorporated more realistic traffic captures, though they were limited by the incompleteness of the captures, privacy concerns, or again, issues involving extreme class imbalances. Other even more recent tools, representing the "Silk" or "ID2T" groups, attempted to provide synthetic attack injections or even the creation of labeled flow files, though the absence of payload data, full sanitization processes, or the inclusion of support for more up-to-date traffic protocols such as IPv6 made them less realistic or more inflexible [7]. These issues have been somewhat alleviated with the more recent models which attempt to combine the benefits of sanitization on actual captures with the usage of realistic malicious traffic samples, bypassing the deficiencies of major "botnet" groups included within the "CTU-13" intrusion detection environment. These benefits have produced tried-and-proven results using machine-based algorithms, yielding macro F1-scores of almost 0.97 or Matthews Correlation Coefficients of almost 0.94 [7]. Despite this, there still exist inconsistencies between benchmark datasets and real-world environments. Research on the statistical properties of datasets generated from NetFlow, as compared to real-world traffic, has found large variations, especially between real-world traffic and synthetic traffic [10]. In this regard, research has not considered malicious traffic patterns, which can help explain behavioral traffic patterns in networks. In addition, research on the complexity gaps between real-world traffic and lab-controlled traffic has not covered sufficient information regarding the dynamics of traffic patterns [11]. In order to efficiently deal with scalability-related issues that arise in high-volume networks, there has been a growing interest among researchers and academicians lately in incorporating Big Data solutions directly into NIDS. Huynh et al. [12], for instance, introduced BigSIDS, a highly efficient SDN-based intrusion detection solution that leverages not only the control features of software-defined networking but also Big Data technologies such as Apache Spark and Apache Kafka. BigSIDS features a detection mechanism comprising two stages. In this approach, a fast filter is performed via LightGBM, and a detailed attack classification is carried out using a CNN-MLP deep learning model. The performance was validated with various large-scale NetFlow traces, and a detection accuracy of up to 99 % with low FRR was reported, along with the capability to analyze over 40,000 flows per second within a Kubernetes setting. Because there are millions of packets passed every second in real-world network infrastructures, there is constant, high-velocity, and highly diverse network traffic. Conventional data processing pipelines are not suited for high-velocity and diverse data streams. Therefore, the latest research in the area of intrusion detection systems with a focus on NetFlow has begun to make more frequent use of the concepts of big data that support distributed storage and computation, and big data analytics. Otherwise, the corresponding intrusion detection models might lack scalability and might not prove to be highly effective in real-world scenarios. Stimulated by these issues, a new large-scale NetFlow-based dataset has been introduced by integrating of the largest public NetFlow intrusion detection datasets like: NF-UNSW-NB15-v3, NetFlow-ToN-IoT-v3, NetFlow-BoT-IoT-v3, and NetFlow-CSE-CIC-IDS2018-v3 [6]. The new BigFlow-NIDS is one of the largest publicly available datasets in network security research. The entire process of cleaning, feature integration, and feature transformation was conducted by the use of Apache Spark to efficiently process the massive volume of data. The resulting new dataset contains about 67 million flow records and can be accessed in both CSV and Parquet file types.
+
+--- SECTION: Data Description ---
+Our dataset BigFlow-NIDS [13] contains 66,935,021 rows and 55 columns. With 32 Attack types/classes. Table 1, describe the features and Table 2, describe the Attack class and their count.Table 1BigFlow-NIDS dataset features and data types.Table 1: dummy alt textFeature Name1. FLOW_START_MILLISECONDS2. FLOW_END_MILLISECONDS3. IPV4_SRC_ADDR4. L4_SRC_PORT5. IPV4_DST_ADDR6. L4_DST_PORT7. PROTOCOL8. L7_PROTO9. IN_BYTES10. IN_PKTS11. OUT_BYTES12. OUT_PKTS13. TCP_FLAGS14. CLIENT_TCP_FLAGS15. SERVER_TCP_FLAGS16. FLOW_DURATION_MILLISECONDS17. DURATION_IN18. DURATION_OUT19. MIN_TTL20. MAX_TTL21. LONGEST_FLOW_PKT22. SHORTEST_FLOW_PKT23. MIN_IP_PKT_LEN24. MAX_IP_PKT_LEN25. SRC_TO_DST_SECOND_BYTES26. DST_TO_SRC_SECOND_BYTES27. RETRANSMITTED_IN_BYTES28. RETRANSMITTED_IN_PKTS29. RETRANSMITTED_OUT_BYTES30. RETRANSMITTED_OUT_PKTS31. SRC_TO_DST_AVG_THROUGHPUT32. DST_TO_SRC_AVG_THROUGHPUT33. NUM_PKTS_UP_TO_128_BYTES34. NUM_PKTS_128_TO_256_BYTES35. NUM_PKTS_256_TO_512_BYTES36. NUM_PKTS_512_TO_1024_BYTES37. NUM_PKTS_1024_TO_1514_BYTES38. TCP_WIN_MAX_IN39. TCP_WIN_MAX_OUT40. ICMP_TYPE41. ICMP_IPV4_TYPE42. DNS_QUERY_ID43. DNS_QUERY_TYPE44. DNS_TTL_ANSWER45. FTP_COMMAND_RET_CODE46. SRC_TO_DST_IAT_MIN47. SRC_TO_DST_IAT_MAX48. SRC_TO_DST_IAT_AVG49. SRC_TO_DST_IAT_STDDEV50. DST_TO_SRC_IAT_MIN51. DST_TO_SRC_IAT_MAX52. DST_TO_SRC_IAT_AVG53. DST_TO_SRC_IAT_STDDEV54. Label55. AttackTable 2Detailed distribution of attack categories.Table 2: dummy alt textAttack CategoryDescriptionCount1. BenignNormal legitimate network traffic36,596,5602. DDoSDistributed flooding attack to exhaust network or server resources11,292,1383. DoSSingle-source denial-of-service attack8243,6264. xssCross-site scripting injection attack2834,4355. ReconnaissanceNetwork probing and information gathering activity1712,2066. passwordPassword guessing or credential brute-force attack1594,7777. scanningPort and service scanning activity1358,9778. DDOS_attack-HOICHigh Orbit Ion Cannon flooding attack1032,3119. FTP-BruteForceBrute-force attack targeting FTP authentication386,72010. injectionCode or command injection attack381,77711. DDoS_attacks-LOIC—HTTPLOIC-based HTTP flooding attack288,58912. BackdoorUnauthorized remote access via hidden backdoor208,04313. BotMalware-controlled botnet traffic207,70314. SSH-BruteforceBrute-force attack targeting SSH login188,47415. InfilterationUnauthorized internal network penetration activity188,15216. DoS_attacks-SlowHTTPTestSlow HTTP request attack to exhaust connections105,55017. DoS_attacks-HulkHigh-rate HTTP flooding DoS attack100,07618. DoS_attacks-GoldenEyeApplication-layer DoS flooding attack61,30019. ExploitsExploitation of software vulnerabilities42,74820. DoS_attacks-SlowlorisLow-rate connection exhaustion DoS attack36,04021. FuzzersRandomized input attacks to discover vulnerabilities33,81622. GenericCryptographic or protocol-based generic attack19,65123. mitmMan-in-the-middle interception attack601324. ransomwareMalware encrypting data for extortion397125. DDOS_attack-LOIC-UDPLOIC-based UDP flooding attack345026. ShellcodePayload delivery exploiting memory vulnerabilities238127. Brute_Force_-WebWeb-based login brute-force attack161828. TheftUnauthorized data exfiltration or stealing161529. AnalysisTraffic associated with attack reconnaissance analysis122630. Brute_Force_-XSSAutomated XSS exploitation attempts48031. SQL_InjectionDatabase query injection attack44032. WormsSelf-propagating malware traffic158Total66,935,021
+BigFlow-NIDS dataset features and data types.
+Detailed distribution of attack categories.
+The feature correlation heatmap at Fig. 1, generated from a sampled portion of the dataset, provides an overview of the linear relationships between all network flow attributes. The matrix reveals several clusters of highly correlated features, particularly among flow duration metrics, packet counts at different byte ranges, and throughput-related variables. Strong positive correlations along the diagonal blocks indicate that many statistical flow features capture similar behavioral patterns, such as packet volume, byte transfer rates, and retransmission characteristics. Conversely, most features exhibit weak or near-zero correlations, shown by the dominant light-blue regions, suggesting that the dataset contains a diverse set of largely independent attributes. Notably, the Label column demonstrates no strong linear correlation with any single feature, highlighting the complexity of distinguishing benign and malicious traffic and emphasizing the need for multi-feature learning approaches rather than relying on isolated indicators. This correlation analysis helps identify potentially redundant features and supports more efficient model design through dimensionality reduction or feature selection.Fig. 1Feature Correlation Matrix of BigFlow-NIDS Dataset.Fig 1: dummy alt text
+Feature Correlation Matrix of BigFlow-NIDS Dataset.
+The merged NIDS dataset (BigFlow-NIDS) used in this study contains 66.93 million network flows, exhibiting a highly imbalanced class distribution across a wide range of attack categories. Benign traffic dominates the dataset with 36.59 million instances, while the remaining 30.33 million records represent diverse malicious activities. Among attacks, DoS and DDoS-related categories form the largest portion individual subtypes such as DoS (8.04 M), DDoS (7.15 M), and additional variants like ddos (4.14 M) and DDOS\_attack-HOIC (1.03 M) collectively contribute to the bulk of harmful traffic. Other significant attack types include XSS (2.83 M), Reconnaissance (1.71 M), Password attacks (1.59 M), and Scanning (1.35 M), while several categories such as Brute Force, Exploits, Fuzzers, Infiltration, and Ransomware appear in relatively smaller proportions.
+If we map the Benign category to label ‘0′ and all attack categories to label ‘1’, the resulting binary class distribution is shown in Table 3. Under this mapping, the benign class contains 36,596,560 records, while the attack class aggregates 30,338,461 instances from all malicious categories. This distribution highlights a mode moderately imbalanced dataset, with benign traffic slightly outweighing attack traffic.Table 3Binary Class Distribution (Label vs. Count).Table 3: dummy alt textLabelCount036,596,560130,338,461
+Binary Class Distribution (Label vs. Count).
+
+--- SECTION: Experimental Design, Materials and Methods ---
+We collected data from publicly available benchmark datasets like NF-UNSW-NB15-v3, NF-ToN-IoT-v3, NF-BoT-IoT-v3, and NF-CSE-CIC-IDS2018-v3. Each dataset contains 55 flow features, with 10, 10, 5, and 7 attack classes, respectively. These datasets were merged to construct a big dataset "BigFlow-NIDS" which contains 66,935,021 flows, 55 flow attributes, and 32 attack classes. We also used Apache Spark for dataset preprocessing and data analysis. Fig. 2, demonstrate the data analysis with big data framework Apache Spark.Fig. 2Workflow diagram of big data creation to data analysis with Apache Spark.Fig 2: dummy alt text
+Workflow diagram of big data creation to data analysis with Apache Spark.
+The study was conducted using Google Colab Free Edition, which provides a cloud-based virtual machine with approximately 2 Intel Xeon vCPUs, 12 GB RAM and 107.7 GB disk storage, with Python 3.10. For big data preprocessing, Apache Spark 3.4 session was used for the experiment. Apache Spark was used for merging, cleaning, encoding, and normalizing the dataset.
+Algorithm 1 shows, how we merged four large-scale NIDS datasets into a single unified CSV file. It first performs a pre-merge verification by counting the number of records in each input dataset to estimate the expected total size. To ensure memory efficiency, the datasets are then combined using chunk-wise processing, where data are appended incrementally while preserving the header only once. Finally, a post-merge verification step compares the expected and actual row counts and reports the final dataset size to ensure the integrity of the merged dataset.Algorithm 1Merging NIDS Datasets.Algorithm 1 dummy alt textRequire: List of four dataset file paths, Files = {F₁, F₂, F₃, F₄}Ensure:NF-Merged-Dataset.csv, a single unified dataset file1. Initialization and Pre-Merge Verification 1. Define Data_Directory  ▹ Path to input CSV files 2. Define Output_File  ▹ Path for the merged output CSV 3. Row_Counts ← Empty Dictionary 4. Total_Expected_Rows ← 0 5. for eachInput_FileinFilesdo 6. Open Input_File 7. Count ← (Total lines in Input_File) − 1  ▹ Subtract header row 8. Row_Counts[Input_File] ← Count 9. Total_Expected_Rows ← Total_Expected_Rows + Count 10. end for 11. Print “Total Expected Rows:”, Total_Expected_Rows2. Chunk-wise Data Merging 12. Open Output_File in append mode (‘w’) 13. Header_Saved ← FALSE 14. Chunk_Size ← 1000,000 rows 15. for eachInput_FileinFilesdo  ▹ Iterate through all input files 16. for eachChunkin Read_CSV(Input_File, Chunk_Size) do 17. ifHeader_Saved = TRUE then 18. Append Chunk to Output_File (header = FALSE) 19. else 20. Append Chunk to Output_File (header = TRUE)  ▹ First chunk keeps header 21. Header_Saved ← TRUE 22. end if 23. end for 24. end for 25. Close Output_File3. Post-Merge Verification and Reporting 26. Open Output_File 27. Merged_Rows ← (Total lines in Output_File) − 1 28. Print “Total Rows in Merged Dataset:”, Merged_Rows 29. ifMerged_Rows = Total_Expected_Rowsthen 30. Print “Verification Passed: Row counts match.” 31. else 32. Print “Verification Warning: Row count mismatch detected.” 33. end if 34. File_Size_GB ← Get_File_Size(Output_File) / (1024³)Print “File Size (GB):”, File_Size_GB
+Merging NIDS Datasets.
+Algorithm 2 explain how we converted the csv file of the dataset into Parquet format, where each CHUNK SIZE = 1000,000 which created 67 files for faster analysis and for future use in machine learning/deep leaning based study.Algorithm 2CSV to parquet chunk conversion.Algorithm 2: dummy alt text1. Function: CONVERT_CSV_TO_PARQUET_CHUNKS(INPUT_CSV_PATH, DATA_DIR)2. Setup and Initialization:3. CHUNK_SIZE ← 1000,0004. OUTPUT_DIR ← DATA_DIR + "NF-Merged-Parquet/"5. file_index ← 06. CREATE_DIRECTORY(OUTPUT_DIR)   ▷ Ensure destination directory exists7. Display "Starting conversion from " + INPUT_CSV_PATH8. Chunking and Conversion Loop:9. chunk_iterator ← PANDAS.READ_CSV(INPUT_CSV_PATH, CHUNK_SIZE)   ▷ Initialize iterator to read CSV in fixed-size chunks10. for each chunk in chunk_iterator do11. file_name ← OUTPUT_DIR + "merged_part." + file_index + ".parquet"   ▷ Construct the output file path12. CHUNK.TO_PARQUET(file_name)   ▷ Convert and write the chunk to Parquet format13. Display "Saved " + file_name14. file_index ← file_index + 115. end for16. Termination:17. Display "Conversion complete. Files saved in: " + OUTPUT_DIR18. return OUTPUT_DIREnd Function
+CSV to parquet chunk conversion.
+Initially, we attempted to load the dataset using traditional data processing libraries such as Pandas and NumPy. However, due to the large size of the dataset and the limited computational resources available in the Google Colab Free environment, these methods were unable to read the data successfully. The runtime repeatedly crashed because the required memory exceeded the available RAM capacity. To overcome these limitations, we used the Big Data processing framework Apache Spark. After installing and importing the required libraries, we initialized a Spark session in local mode. Using this setup, we loaded the dataset in both CSV and Parquet formats to evaluate their relative performance and identify which format offered faster and more efficient processing under constrained hardware conditions (Table 4).Table 4Comparative analysis of dataset loading times using apache spark.Table 4: dummy alt textFormatTimeCSV920.8169536590576 secondsParquet27.34701633453369 seconds
+Comparative analysis of dataset loading times using apache spark.
+
+--- SECTION: Limitations ---
+The size of the dataset is considerably large (approximately 12.9 GB in CSV format and 1.79 GB in Parquet format), which makes it impractical to process using traditional single-machine or in-memory data analysis approaches. As a result, distributed computing frameworks and big data processing techniques are required to efficiently store, manage, and analyze the dataset. This limitation may restrict direct usage by researchers who do not have access to big data infrastructures.
+
+--- SECTION: Ethics Statement ---
+The authors have read and follow the ethical requirements for publication in Data in Brief and confirming that the current work does not involve human subjects, animal experiments, or any data collected from social media platforms.
+
+--- SECTION: CRediT Author Statement ---
+Mohammed Borhan Uddin: Writing – original draft, Data Collection, Data Prepossessing, Data Analysis, Visualization, Validation, Resources, Methodology, Investigation, Formal analysis, Conceptualization. Mohammad Shamsul Arefin: Writing – review & editing, Supervision, Formal analysis. M. M. Musharaf Hussain: Review and Formal analysis
+
+--- SECTION: Data Availability ---
+
+
+Mendeley DataBigFlow-NIDS (Original data)
+
+Mendeley DataBigFlow-NIDS (Original data)
+
+
+
+Mendeley DataBigFlow-NIDS (Original data)
+
+
+Mendeley DataBigFlow-NIDS (Original data)
+
+
+--- SECTION: Declaration of Competing Interest ---
+The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.

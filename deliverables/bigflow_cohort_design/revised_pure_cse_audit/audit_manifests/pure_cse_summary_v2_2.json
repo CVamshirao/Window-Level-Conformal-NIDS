@@ -1,0 +1,46 @@
+{
+  "manifest_version": "v2.2",
+  "cohort_name": "NF-CSE-CIC-IDS2018-v3 Pure Sub-Cohort",
+  "dataset": "BigFlow-NIDS Version 2",
+  "source_dataset": "NF-CSE-CIC-IDS2018-v3",
+  "source_purity": "100.0% pure NF-CSE-CIC-IDS2018-v3 (Zero foreign records)",
+  "exact_selected_rows": {
+    "part_48": 672263,
+    "part_49": 997262,
+    "part_50": 6804,
+    "total_cohort_flows": 1676329
+  },
+  "row_242351_status": "Included. Verified authentic AWS CSE flow (Feb 22 2018, 172.31.67.50:23, benign). Assigned to window session_06_W012 in TRAIN.",
+  "b2_windows": {
+    "train": 243,
+    "purge_1": 1,
+    "validation": 48,
+    "purge_2": 1,
+    "calibration": 72,
+    "purge_3": 1,
+    "test": 120,
+    "total": 486
+  },
+  "b2_flows": {
+    "train": 955686,
+    "purge_1": 4718,
+    "validation": 185717,
+    "purge_2": 4271,
+    "calibration_gross": 115505,
+    "purge_3": 4044,
+    "test": 406388,
+    "excluded": 0,
+    "total": 1676329
+  },
+  "calibration_split": {
+    "clean_retained_pool_B": 53,
+    "clean_retained_flows": 25054,
+    "contaminated_dropped_windows": 19,
+    "contaminated_dropped_flows": 90451
+  },
+  "methodology_scope": {
+    "primary_dissertation_experiment": "CIC-IDS2017 under methodology v3.2.3 (FROZEN AND UNMODIFIED)",
+    "supplementary_study": "BigFlow-NIDS / CSE-CIC-IDS2018 empirical supplementary drift study",
+    "conformal_status": "Exchangeability is not established; finite-sample conformal validity cannot currently be certified."
+  }
+}

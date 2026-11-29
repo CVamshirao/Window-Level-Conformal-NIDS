@@ -1,0 +1,43 @@
+{
+  "run_id": "lightgbm_a7h_seed_2026",
+  "architecture": "LightGBM",
+  "configuration": "C4 (Arm A7-H: DoS Hulk Sensitivity)",
+  "seed": 2026,
+  "training_flows": 1247524,
+  "validation_flows": 77429,
+  "num_features": 74,
+  "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+  "hyperparameters": {
+    "objective": "multiclass",
+    "num_class": 8,
+    "metric": "multi_logloss",
+    "num_leaves": 64,
+    "learning_rate": 0.1,
+    "min_child_samples": 50,
+    "feature_fraction": 0.9,
+    "bagging_fraction": 0.9,
+    "bagging_freq": 1,
+    "class_weight": "balanced",
+    "verbose": -1,
+    "n_jobs": -1,
+    "random_state": 2026
+  },
+  "hyperparameter_hash": "e2c766f181a16b89b7187eee2b53447fba071a4574706d05a068f3369ab58976",
+  "best_iteration": 18,
+  "train_wallclock_seconds": 47.989,
+  "model_file": "model.txt",
+  "model_sha256": "7db4167eb8b0870837b00ee4a991bf7fdc25240a5492d92ca30e6587a585ed79",
+  "validation_metrics": {
+    "logloss": 0.03129339952418941,
+    "macro_f1": 0.14273157201764639,
+    "accuracy": 0.9982435521574604
+  },
+  "environment": {
+    "python": "3.11.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6"
+  }
+}

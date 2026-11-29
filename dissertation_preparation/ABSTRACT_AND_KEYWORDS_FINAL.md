@@ -1,0 +1,11 @@
+# ABSTRACT
+
+In flow-based intrusion detection, classifiers satisfying marginal false-alarm budgets across individual flows often produce severe alert bursts in operational monitoring. Real network traffic exhibits temporal autocorrelation and non-stationarity, violating exchangeability assumptions required by standard conformal prediction. This dissertation investigates whether window-level conformal risk control can enforce verifiable per-attack-type false-alarm budgets at operational time scales.
+
+Confirmatory evaluations use the CIC-IDS2017 benchmark under a chronological split to prevent temporal leakage, while combined experiments incorporating CSE-CIC-IDS2018 provide supplementary exploratory analysis. Three tree ensembles—LightGBM, XGBoost, and Random Forest—are trained on a port-excised 73-dimensional canonical feature schema. Six attack categories are monitored under a 1.0% false-alarm budget per 15-minute window. We contrast a flow-level split-conformal baseline (Layer D2) against per-attack-type window-level conformal risk control (Method M1/D4) and joint-path window calibration (Method M2/D5) across fourteen clean calibration windows. Pre-registered hypotheses were evaluated via 10,000-replicate moving-block bootstrap tests with Holm step-down correction across forty-four operational test windows.
+
+In confirmatory testing, all three detectors satisfied the 12% flow-level tolerance (Test T1, p = 0.000100), verifying marginal compliance. However, window-level guard-band compliance was not statistically established for any detector (Test T2, p >= 0.0825). Test T4 revealed no significant recall difference between calibration regimes (p = 1.000000); lacking monitored attack support in the test partition, this does not establish equivalence. Cross-day transfer and recall price were assessed as descriptive benchmarks. These findings demonstrate that flow-level guarantees do not ensure operational window-level false-alarm control, establishing an empirical baseline for temporal risk calibration in intrusion detection.
+
+# KEYWORDS
+
+Network Intrusion Detection Systems; Conformal Prediction; False-Alarm Budget Control; Window-Level Risk Calibration; Tree Ensemble Classifiers; Temporal Non-Exchangeability

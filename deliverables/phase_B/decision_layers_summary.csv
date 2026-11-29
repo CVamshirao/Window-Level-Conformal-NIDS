@@ -1,0 +1,4 @@
+detector,run_id,d0_argmax_viol,d1_tuned_viol,d2_flow_viol,d3_pooled_viol,d4_m1_viol,d5_m2_viol,m2_gate_pass,m2_lambda_hat,m1_macro_recall,m2_macro_recall,recall_price_pts
+LightGBM,lightgbm_c1_seed_2026,0.0,0.9091,0.5227,0.0,0.1364,0.0,False,0.0,0.674,0.1653,55.62
+XGBoost,xgboost_c2_seed_2026,0.0,0.9091,0.8636,0.0455,0.3409,0.0227,False,0.0,0.8259,0.5988,23.15
+Random Forest,random_forest_c3_seed_2026,0.0,0.9773,0.9545,0.0909,0.3409,0.0,False,0.0,0.8219,0.5865,24.05

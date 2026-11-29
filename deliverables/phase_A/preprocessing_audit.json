@@ -1,0 +1,105 @@
+{
+  "infinite_values": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "pos_inf": {
+        "Flow Bytes/s": 30,
+        "Flow Packets/s": 34
+      },
+      "neg_inf": {}
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "pos_inf": {
+        "Flow Bytes/s": 356,
+        "Flow Packets/s": 371
+      },
+      "neg_inf": {}
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "pos_inf": {
+        "Flow Bytes/s": 94,
+        "Flow Packets/s": 122
+      },
+      "neg_inf": {}
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "pos_inf": {
+        "Flow Bytes/s": 373,
+        "Flow Packets/s": 437
+      },
+      "neg_inf": {}
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "pos_inf": {
+        "Flow Bytes/s": 189,
+        "Flow Packets/s": 207
+      },
+      "neg_inf": {}
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "pos_inf": {
+        "Flow Bytes/s": 115,
+        "Flow Packets/s": 135
+      },
+      "neg_inf": {}
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "pos_inf": {
+        "Flow Bytes/s": 63,
+        "Flow Packets/s": 264
+      },
+      "neg_inf": {}
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "pos_inf": {
+        "Flow Bytes/s": 289,
+        "Flow Packets/s": 1297
+      },
+      "neg_inf": {}
+    }
+  },
+  "nan_values": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "Flow Bytes/s": 4
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "Flow Bytes/s": 15
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "Flow Bytes/s": 28
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "Flow Bytes/s": 64
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "Flow Bytes/s": 18
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "Flow Bytes/s": 20
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "Flow Bytes/s": 201
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "Flow Bytes/s": 1008
+    }
+  },
+  "exact_duplicates": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": 2,
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": 1,
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": 2,
+    "Monday-WorkingHours.pcap_ISCX.csv": 34,
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": 142,
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": 1,
+    "Tuesday-WorkingHours.pcap_ISCX.csv": 4,
+    "Wednesday-workingHours.pcap_ISCX.csv": 17
+  },
+  "total_exact_duplicates": 203,
+  "imputation_policy": "Fitted strictly on TRAIN role; applied to Val/Cal/Test without recalculation",
+  "leakage_columns_dropped": [
+    "Flow ID",
+    "Source IP",
+    "Destination IP",
+    "Timestamp"
+  ],
+  "destination_port_policy": "Excluded from primary models; included in LightGBM sensitivity arm C5"
+}

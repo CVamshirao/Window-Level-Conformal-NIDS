@@ -1,0 +1,38 @@
+{
+  "run_id": "random_forest_c3_seed_2027",
+  "architecture": "Random Forest",
+  "configuration": "C3 (Primary)",
+  "seed": 2027,
+  "training_flows": 1062665,
+  "validation_flows": 77429,
+  "num_features": 74,
+  "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 24,
+    "min_samples_leaf": 10,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample",
+    "random_state": 2027,
+    "coarse_grid_step": 0.005,
+    "conformal_alert_path": "EXACT_P_VALUE_ONLY (Correction 7)"
+  },
+  "hyperparameter_hash": "8fb9f5bbab4b2aa3d4714df65ef5c09048eeb8b47b946b96120dc1a00529c2fe",
+  "best_iteration": 200,
+  "train_wallclock_seconds": 153.382,
+  "model_file": "model.joblib",
+  "model_sha256": "4912816a201763b468760f6aa2fd7875febfc97e1d57ec6a82c0b486c0ce6965",
+  "validation_metrics": {
+    "logloss": 0.041022834405822065,
+    "macro_f1": 0.19987205913710995,
+    "accuracy": 0.9987214092910924
+  },
+  "environment": {
+    "python": "3.11.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.2.0",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6"
+  }
+}

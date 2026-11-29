@@ -1,0 +1,88 @@
+================================================================================
+METHOD M2 MATHEMATICAL AND IMPLEMENTATION AUDIT TEST SUITE (FULLY RECONCILED)
+Governing Specification: NIDS Methodology Final v3.2.3 & Clarification Erratum
+================================================================================
+
+---------------------------------------------------------------------------
+TEST 1: Canonical Left-Inverse Empirical Quantile vs np.percentile(method='higher')
+---------------------------------------------------------------------------
+Sample N = 5, Scores = [10.0, 20.0, 30.0, 40.0, 50.0]
+Grid tested: [0.0, 0.1, 0.2, 0.21, 0.4, 0.5, 0.6, 0.8, 1.0]
+Identified index discrepancies in np.percentile(method='higher'): 5 / 9
+  At p = 0.10: Canonical Left-Inverse Q(p) = 10.0 | np.percentile = 20.0 (MISMATCH due to (N-1)p indexing)
+  At p = 0.20: Canonical Left-Inverse Q(p) = 10.0 | np.percentile = 20.0 (MISMATCH due to (N-1)p indexing)
+  At p = 0.40: Canonical Left-Inverse Q(p) = 20.0 | np.percentile = 30.0 (MISMATCH due to (N-1)p indexing)
+  At p = 0.60: Canonical Left-Inverse Q(p) = 30.0 | np.percentile = 40.0 (MISMATCH due to (N-1)p indexing)
+  At p = 0.80: Canonical Left-Inverse Q(p) = 40.0 | np.percentile = 50.0 (MISMATCH due to (N-1)p indexing)
+[PASS] Canonical left-inverse empirical quantile verified; np.percentile divergence documented.
+
+---------------------------------------------------------------------------
+TEST 2: Mathematical Audit: Boundary Behavior & Irreducible Breaches
+---------------------------------------------------------------------------
+  Subcase 2A (p*=0): lam* = 3.00, theta(lam*) = 0.0000 >= omega (-0.0100) -> COMPLIANT [PASS]
+  Subcase 2B (0 < p* < 1): Interior -> theta=0.0333 >= omega | Boundary -> theta=0.0300 < omega -> BREACH [PASS]
+  Subcase 2C (p*=1.0): lam*=0.0, theta(0) = 1.0000 < omega (1.0500) -> IRREDUCIBLE BREACH [PASS]
+  Subcase 2D (Mixed Channels): Joint window with channel 2 having p*=1.0 breaches at lambda=0 [PASS]
+
+---------------------------------------------------------------------------
+TEST 3: Pinned Governing Parameters & Monitored Attack Channels
+---------------------------------------------------------------------------
+  Monitored Channels (K=6): ['FTP-BRUTE', 'DOS-SLOWLORIS', 'DOS-SLOWHTTPTEST', 'DOS-GOLDENEYE', 'WEB', 'BOT']
+  Severity Weights: [0.3333333333333333, 0.1111111111111111, 0.1111111111111111, 0.1111111111111111, 0.2222222222222222, 0.1111111111111111]
+  Lambda Max: 3.0 | Delta Joint: 0.1
+  [PASS] All governing methodology parameters strictly pinned.
+
+---------------------------------------------------------------------------
+TEST 4: Adversarial Positive-Tie Breakpoint Tests & Conservative Selection
+---------------------------------------------------------------------------
+  Scenario 4A (Normal Ties, B=20): j=2, hat_lambda=1.2030, Breaches=2 <= 2 [PASS]
+  Scenario 4B Classical Rule: hat_lambda=1.5030 -> Breaches=7 (VIOLATES j=2!)
+  Scenario 4B Conservative Rule: Step-down to Rank 1 (hat_lambda=0.3030) -> Breaches=1 <= 2 [PASS]
+  Scenario 4C Classical Rule (B=53): hat_lambda=1.5030 -> Breaches=12 (VIOLATES j=5!)
+  Scenario 4C Conservative Rule (B=53): Step-down to Rank 2 (hat_lambda=0.3030) -> Breaches=2 <= 5 [PASS]
+  Scenario 4D Extreme Degeneration (B=14): hat_lambda=0.0 -> Breaches=0 <= 1 -> Triggers M1 Fallback [PASS]
+
+---------------------------------------------------------------------------
+TEST 5: Explicit Adversarial Tests for Irreducible Zero-Breakpoints (p* = 1)
+---------------------------------------------------------------------------
+  Scenario 5A (Irreducible Infeasibility B=20, j=2):
+    Status: INFEASIBLE | m2_feasible: False
+    Breaches at lambda=0: 3 > budget j=2
+    Operational Response: INVOKE_M1_FALLBACK | M1 Fallback Breaches: 0
+    [PASS] Infeasibility detected cleanly. M2 rejected. Prescribed M1 fallback invoked with 0 breaches.
+  Scenario 5B (Irreducible Infeasibility B=53, j=5):
+    Status: INFEASIBLE | Breaches at lambda=0: 8 > j=5
+    [PASS] Infeasibility detected on B=53. M1 fallback invoked with 0 breaches.
+  Scenario 5C (Tolerable Irreducible Breaches B=20, j=2):
+    Status: FEASIBLE | m2_feasible: True
+    Actual Breaches: 1 <= j=2
+    [PASS] Tolerable irreducible breach (1 <= 2) handled correctly.
+
+---------------------------------------------------------------------------
+TEST 6: Full Production 6-Channel Joint Calibration Test (B=53, K=6)
+---------------------------------------------------------------------------
+  Calibrated Global Penalty: hat_lambda = 0.233100 (Effective Rank 5 / 53)
+  Calibrated Thresholds (6 channels): [0.07616, 0.09504, 0.08107, 0.06847, 0.04751, 0.054]
+  Observed 6-Channel Joint Breaches: 5 / 53 (Permitted Conformal Ceiling: <= 5)
+  [PASS] Production calibration verified: 5 <= 5.
+
+---------------------------------------------------------------------------
+TEST 7: Synchronization Audit with Notebook Cell 4 Pre-Training Tests
+---------------------------------------------------------------------------
+  [PASS] Notebook Cell 4 verified: Canonical left-inverse, 6 monitored channels, irreducible breach check, and M1 fallback synchronized.
+
+================================================================================
+METHOD M2 MATHEMATICAL & IMPLEMENTATION AUDIT VERIFICATION SUMMARY
+================================================================================
+#   | Test Description                         | Status | Details
+--------------------------------------------------------------------------------
+1   | Test 1: Left-Inverse Quantile vs np.percentile | PASS   | Canonical inf{F_N>=p} verified; np.percentile divergence documented
+2   | Test 2: Boundary Behavior & Irreducible Breaches | PASS   | p*=0 compliant; 0<p*<1 breaches at boundary; p*=1 irreducible breach at lambda=0
+3   | Test 3: Pinned Parameters & Channels     | PASS   | FTP-BRUTE, DOS-SLOWLORIS, DOS-SLOWHTTPTEST, DOS-GOLDENEYE, WEB, BOT
+4   | Test 4: Adversarial Positive-Tie Resolution | PASS   | Proven: Conservative rule steps down and guarantees breaches <= j
+5   | Test 5: Irreducible Zero-Breakpoints & Infeasibility | PASS   | Infeasibility detected when V(0)>j; M1 fallback invoked; tolerable V(0)<=j handled
+6   | Test 6: Full Production 6-Channel Calibration | PASS   | B=53, K=6 simultaneous calibration verified; breaches (5) <= j (5)
+7   | Test 7: Notebook Cell 4 Synchronization  | PASS   | Notebook source verified 100% synchronized with reconciled audit
+================================================================================
+ALL AUDIT VERIFICATIONS PASSED SUCCESSFULLY (100% PASS).
+Mathematical formulation, boundary conditions, irreducible breach detection, M1 fallback, and channel mappings are fully reconciled.

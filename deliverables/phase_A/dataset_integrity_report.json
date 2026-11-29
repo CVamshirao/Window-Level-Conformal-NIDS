@@ -1,0 +1,63 @@
+{
+  "timestamp_utc": "2026-11-01T13:50:46.130639Z",
+  "archive_verification": {
+    "path": "C:\\Users\\vamshi rao\\.gemini\\antigravity\\scratch\\Dissertation_Project\\data\\GeneratedLabelledFlows.zip",
+    "expected_md5": "5ca3f8f69e3514950681615824149973",
+    "measured_md5": "5ca3f8f69e3514950681615824149973",
+    "status": "PASS",
+    "sha256": "7bdbef286f8893f31c6db12105fa097fa5c2dcc6733179037a08129d150ea27a"
+  },
+  "all_files_present": true,
+  "schema_uniformity": true,
+  "header_integrity": true,
+  "per_file_integrity": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "header_valid": true,
+      "columns_count": 85,
+      "trailing_null_padding": 0,
+      "sha256_match": true
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "header_valid": true,
+      "columns_count": 85,
+      "trailing_null_padding": 0,
+      "sha256_match": true
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "header_valid": true,
+      "columns_count": 85,
+      "trailing_null_padding": 0,
+      "sha256_match": true
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "header_valid": true,
+      "columns_count": 85,
+      "trailing_null_padding": 0,
+      "sha256_match": true
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "header_valid": true,
+      "columns_count": 85,
+      "trailing_null_padding": 0,
+      "sha256_match": true
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "header_valid": true,
+      "columns_count": 85,
+      "trailing_null_padding": 288602,
+      "sha256_match": true
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "header_valid": true,
+      "columns_count": 85,
+      "trailing_null_padding": 0,
+      "sha256_match": true
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "header_valid": true,
+      "columns_count": 85,
+      "trailing_null_padding": 0,
+      "sha256_match": true
+    }
+  }
+}

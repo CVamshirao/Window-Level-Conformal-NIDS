@@ -1,0 +1,11 @@
+{
+  "validation_status": "PASS",
+  "protocol": "B2",
+  "all_five_days_validated": true,
+  "role_integrality_passed": true,
+  "session_straddles_detected": 0,
+  "cross_partition_leakage": "NONE",
+  "purge_zones_enforced": true,
+  "within_burst_holdout_extracted": true,
+  "total_holdout_flows": 52918
+}

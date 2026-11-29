@@ -1,0 +1,132 @@
+{
+  "timestamp_utc": "2026-11-01T13:52:45.042186Z",
+  "split_protocol": "B2",
+  "active_attack_channels": [
+    "FTP-BRUTE",
+    "DOS-SLOWLORIS",
+    "DOS-SLOWHTTPTEST",
+    "DOS-GOLDENEYE",
+    "WEB",
+    "BOT"
+  ],
+  "tier_a_channels": [
+    "FTP-BRUTE",
+    "DOS-GOLDENEYE"
+  ],
+  "tier_b_channels": [
+    "DOS-SLOWLORIS",
+    "DOS-SLOWHTTPTEST",
+    "WEB",
+    "BOT"
+  ],
+  "tier_c_channels": [
+    "SSH-BRUTE",
+    "DDOS",
+    "PORTSCAN",
+    "EXCLUDED-TINY"
+  ],
+  "policy_excluded_channels": [
+    "DOS-HULK"
+  ],
+  "channels": [
+    {
+      "channel": "FTP-BRUTE",
+      "raw_train_flows": 7938,
+      "within_burst_holdout_flows": 1587,
+      "effective_train_flows": 6351,
+      "support_tier": "TIER_A",
+      "status": "ACTIVE",
+      "treatment": "Active; full per-channel claims"
+    },
+    {
+      "channel": "DOS-SLOWLORIS",
+      "raw_train_flows": 5791,
+      "within_burst_holdout_flows": 1158,
+      "effective_train_flows": 4633,
+      "support_tier": "TIER_B",
+      "status": "ACTIVE",
+      "treatment": "Active; mandatory CIs + small-support stamp"
+    },
+    {
+      "channel": "DOS-SLOWHTTPTEST",
+      "raw_train_flows": 5499,
+      "within_burst_holdout_flows": 1099,
+      "effective_train_flows": 4400,
+      "support_tier": "TIER_B",
+      "status": "ACTIVE",
+      "treatment": "Active; mandatory CIs + small-support stamp"
+    },
+    {
+      "channel": "DOS-HULK",
+      "raw_train_flows": 231073,
+      "within_burst_holdout_flows": 46214,
+      "effective_train_flows": 184859,
+      "support_tier": "POLICY_EXCLUDED",
+      "status": "EXCLUDED",
+      "treatment": "Excluded from primary claims by policy (generator defect); sensitivity A7-H only"
+    },
+    {
+      "channel": "DOS-GOLDENEYE",
+      "raw_train_flows": 10293,
+      "within_burst_holdout_flows": 2058,
+      "effective_train_flows": 8235,
+      "support_tier": "TIER_A",
+      "status": "ACTIVE",
+      "treatment": "Active; full per-channel claims"
+    },
+    {
+      "channel": "WEB",
+      "raw_train_flows": 2180,
+      "within_burst_holdout_flows": 436,
+      "effective_train_flows": 1744,
+      "support_tier": "TIER_B",
+      "status": "ACTIVE",
+      "treatment": "Active under B2; mandatory CIs + small-support stamp"
+    },
+    {
+      "channel": "BOT",
+      "raw_train_flows": 1833,
+      "within_burst_holdout_flows": 366,
+      "effective_train_flows": 1467,
+      "support_tier": "TIER_B",
+      "status": "ACTIVE",
+      "treatment": "Conditional; joins mechanically if audit confirms support"
+    },
+    {
+      "channel": "SSH-BRUTE",
+      "raw_train_flows": 0,
+      "within_burst_holdout_flows": 0,
+      "effective_train_flows": 0,
+      "support_tier": "TIER_C",
+      "status": "EXCLUDED",
+      "treatment": "Alert-volume only under B2 (0 training support)"
+    },
+    {
+      "channel": "DDOS",
+      "raw_train_flows": 0,
+      "within_burst_holdout_flows": 0,
+      "effective_train_flows": 0,
+      "support_tier": "TIER_C",
+      "status": "EXCLUDED",
+      "treatment": "Unmonitored attack volume; misattribution report"
+    },
+    {
+      "channel": "PORTSCAN",
+      "raw_train_flows": 0,
+      "within_burst_holdout_flows": 0,
+      "effective_train_flows": 0,
+      "support_tier": "TIER_C",
+      "status": "EXCLUDED",
+      "treatment": "Unmonitored attack volume; misattribution report"
+    },
+    {
+      "channel": "EXCLUDED-TINY",
+      "raw_train_flows": 0,
+      "within_burst_holdout_flows": 0,
+      "effective_train_flows": 0,
+      "support_tier": "TIER_C",
+      "status": "EXCLUDED",
+      "treatment": "Excluded everywhere; counts reported"
+    }
+  ]
+}

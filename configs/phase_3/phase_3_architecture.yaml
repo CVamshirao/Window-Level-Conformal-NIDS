@@ -1,0 +1,149 @@
+# Phase 3: S-BTW-PCO Architecture and Objective Hyperparameters
+# Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection
+# Framework: Supervised Benign-Tail-Weighted Paired-Consistency Objective (S-BTW-PCO)
+# Implementation: Solution B (73-Dimensional Decoupled Feature Projector)
+# Status: PRE-FLIGHT FROZEN SPECIFICATION — ZERO-RETRAINING GOVERNANCE
+
+framework:
+  name: "Supervised Benign-Tail-Weighted Paired-Consistency Objective"
+  acronym: "S-BTW-PCO"
+  version: "1.1.0-decoupled-73d"
+  governing_boundary: "Strict Zero-Retraining of 18 Frozen Tree Checkpoints"
+  architectural_mode: "Solution B — 73D Feature Decoupling (Immunity to Tree Probability Leakage)"
+
+input_representation:
+  feature_dim_raw: 73
+  feature_scaling: "robust_epsilon_floored_scaler"  # scale = max(IQR, 1e-6), fit strictly on train_p3_subset
+  clip_range: [-5.0, 5.0]
+  input_features: "canonical_73_cicflowmeter_features"
+  include_tree_probabilities: false  # STRICTLY FALSE: Tree probabilities decoupled from projector input
+  total_input_dimension: 73          # Projector input contains ONLY 73 robust-scaled flow features
+
+dual_pathway_operational_engine:
+  description: "Asynchronous Dual-Pathway operational decision engine separating closed-set classification from open-world novelty detection."
+  pathway_1_closed_set:
+    name: "Closed-Set Tree Ensembles"
+    models:
+      primary:
+        xgboost:
+          checkpoints:
+            - "deliverables/phase_2_combined/models/XGB_Combined_Seed_2026.json"
+            - "deliverables/phase_2_combined/models/XGB_Combined_Seed_2027.json"
+            - "deliverables/phase_2_combined/models/XGB_Combined_Seed_2028.json"
+          num_classes: 7
+          aggregation: "mean_simplex"  # \bar{P}_XGB \in \Delta^7
+        random_forest:
+          checkpoints:
+            - "deliverables/phase_2_combined/models/RF_Combined_Seed_2026.joblib"
+            - "deliverables/phase_2_combined/models/RF_Combined_Seed_2027.joblib"
+            - "deliverables/phase_2_combined/models/RF_Combined_Seed_2028.joblib"
+          num_classes: 7
+          aggregation: "mean_simplex"  # \bar{P}_RF \in \Delta^7
+      ablation_only:
+        lightgbm:
+          checkpoints:
+            - "deliverables/phase_2_combined/models/LGBM_Combined_Seed_2026.txt"
+            - "deliverables/phase_2_combined/models/LGBM_Combined_Seed_2027.txt"
+            - "deliverables/phase_2_combined/models/LGBM_Combined_Seed_2028.txt"
+          num_classes: 7
+          status: "EXCLUDED_FROM_PRIMARY_ARCHITECTURE"
+    prediction_rule: "y_hat_tree = argmax_k P_bar_k(x), confidence C_tree = max_k P_bar_k(x)"
+  pathway_2_novelty_gate:
+    name: "S-BTW-PCO Hyperspherical Novelty Projector"
+    embedding_dim: 32
+    hypersphere: "S^31 (Unit L2 Norm)"
+    scoring_function: "s(x) = 1.0 - <h_theta(x), c_train>"
+    decision_threshold: "tau_star_cal"  # Calibrated via cal_clean_m2 at alpha = 0.001
+  fusion_logic:
+    mathematical_rule: |
+      If s(x) > tau_star_cal:
+          Decision: ALARM_NOVEL_ATTACK (Novelty/Out-of-Distribution Anomaly Detected)
+      Else:
+          Decision: y_hat_tree (Dispatch to Closed-Set 7-Class Prediction)
+
+projection_network:
+  architecture_type: "Multi-Layer Perceptron with LayerNorm and Hyperspherical Projection"
+  layer_structure:
+    - type: "Linear"
+      name: "linear_1"
+      in_features: 73
+      out_features: 64
+      bias: true
+      param_count: 4736  # 73 * 64 + 64
+    - type: "Activation"
+      name: "Mish"
+      param_count: 0
+    - type: "LayerNorm"
+      name: "layernorm_1"
+      normalized_shape: 64
+      eps: 1e-5
+      param_count: 128   # 64 weight + 64 bias
+    - type: "Dropout"
+      name: "dropout_1"
+      p: 0.10
+      param_count: 0
+    - type: "Linear"
+      name: "linear_2"
+      in_features: 64
+      out_features: 32
+      bias: true
+      param_count: 2080  # 64 * 32 + 32
+    - type: "HypersphericalNormalization"
+      name: "l2_norm"
+      p: 2
+      dim: 1  # Projects onto unit hypersphere S^31
+      param_count: 0
+  total_trainable_parameters: 6944  # Exactly 4736 + 128 + 2080 = 6,944 parameters
+
+loss_formulation:
+  loss_name: "S-BTW-PCO Total Loss"
+  formula: "L_total = L_pair + beta * L_tail"
+  beta: 0.25  # Weight of benign tail variance regularizer
+  margin_contrast: 1.50  # Separation margin m for disparate pairs
+  pair_symmetry: "W_ij = (w_i + w_j) / 2"
+  loss_target_centroid: "running_ema_centroid"  # c_EMA in S^31 updated with torch.no_grad()
+  ema_momentum: 0.99
+  batch_size: 1024
+
+benign_tail_weighting:
+  computation_scope: "STRICTLY_PHASE3_TRAINING_SET_ONLY"
+  gradient_status: "DETACHED_STOP_GRADIENT"  # \nabla_\theta w(x) \equiv 0
+  core_centroid_method: "geometric_median"
+  tail_quantile_threshold: 0.90  # Q_0.90 of benign training flows
+  tail_stiffness_gamma: 1.25
+  weight_floor: 1.00
+  weight_ceiling: 5.00  # Clips extreme outliers to avoid gradient explosion
+
+calibration_mechanism:
+  dataset: "cal_clean_m2"  # 204,453 clean benign flows from CIC-IDS2017 (14 clean windows)
+  isolation_mandate: "STRICT_POST_TRAINING_CALIBRATION_ONLY"
+  reference_centroid_source: "STRICTLY_TRAINING_SET_POST_TRAINING"  # c_train in S^31
+  non_conformity_score: "s(x) = 1.0 - <h_theta(x), c_train>"  # Hyperspherical chordal/cosine distance
+  nominal_significance_alpha: 0.001  # Target theoretical false alarm rate 0.1%
+  conformal_order_statistic_k: 204250  # ceil(204454 * 0.999) = 204250 (0-based index: 204249)
+  rejection_rule: "strict_inequality"  # s(x) > tau_star
+  empirical_rejection_bound: "at most 203 calibration flows strictly exceed tau_star (<= 203 / 204,453 = 0.099289% <= 0.100%)"
+  freeze_policy: "PERMANENTLY_FROZEN_POST_CALIBRATION"
+
+optimization:
+  optimizer: "AdamW"
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  lr_scheduler: "CosineAnnealingLR"
+  t_max_epochs: 25
+  min_lr: 1e-6
+  max_epochs: 25
+  early_stopping:
+    monitor: "val_loss"
+    patience: 5
+    min_delta: 0.0001
+    mode: "min"
+
+evaluation_firewall:
+  zero_touch_partitions:
+    - "test_2018_afternoon.parquet (319,916 flows)"
+    - "test_benign_2017.parquet (702,570 flows)"
+    - "stress_feb20_loic_http (578,241 flows)"
+    - "stress_feb21_hoic (686,012 flows)"
+    - "stress_feb21_loic_udp (1,730 flows)"
+  rule: "NEVER access, evaluate, or tune against evaluation partitions until training and calibration are complete."

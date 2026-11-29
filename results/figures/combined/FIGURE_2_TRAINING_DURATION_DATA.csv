@@ -1,0 +1,10 @@
+Model,Duration_Seconds,Duration_Minutes,Hardware_Device
+LGBM 2026,313.9,5.23,CPU (2 threads)
+LGBM 2027,346.1,5.77,CPU (2 threads)
+LGBM 2028,307.3,5.12,CPU (2 threads)
+XGB 2026,42.2,0.7,NVIDIA T4 GPU
+XGB 2027,41.6,0.69,NVIDIA T4 GPU
+XGB 2028,40.0,0.67,NVIDIA T4 GPU
+RF 2026,1383.8,23.06,CPU (2 threads)
+RF 2027,1816.3,30.27,CPU (2 threads)
+RF 2028,1812.5,30.21,CPU (2 threads)

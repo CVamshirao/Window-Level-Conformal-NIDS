@@ -1,0 +1,742 @@
+[
+  {
+    "run_id": "lightgbm_c1_seed_2026",
+    "architecture": "LightGBM",
+    "configuration": "C1",
+    "seed": 2026,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/lightgbm_c1_seed_2026/model.txt",
+    "model_bytes": 734431,
+    "sha256": "1113d21a154af60ba69bc5be6a58429c0816fbad5c320ad4b70bc811814ca748",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.015332937240600586,
+    "run_manifest": {
+      "run_id": "lightgbm_c1_seed_2026",
+      "architecture": "LightGBM",
+      "configuration": "C1 (Primary)",
+      "seed": 2026,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "objective": "multiclass",
+        "num_class": 7,
+        "metric": "multi_logloss",
+        "num_leaves": 64,
+        "learning_rate": 0.1,
+        "min_child_samples": 50,
+        "feature_fraction": 0.9,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 1,
+        "class_weight": "balanced",
+        "verbose": -1,
+        "n_jobs": -1,
+        "random_state": 2026
+      },
+      "hyperparameter_hash": "79fb4f9864755439602a63b96d2876a9dabb467fb6ed171a3cc4241a19b71eb0",
+      "best_iteration": 15,
+      "train_wallclock_seconds": 32.274,
+      "model_file": "model.txt",
+      "model_sha256": "1113d21a154af60ba69bc5be6a58429c0816fbad5c320ad4b70bc811814ca748",
+      "validation_metrics": {
+        "logloss": 0.023679459840492332,
+        "macro_f1": 0.1985940714232565,
+        "accuracy": 0.9985147683684408
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/lightgbm_c1_seed_2026_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/lightgbm_c1_seed_2026_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "lightgbm_c1_seed_2027",
+    "architecture": "LightGBM",
+    "configuration": "C1",
+    "seed": 2027,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/lightgbm_c1_seed_2027/model.txt",
+    "model_bytes": 490649,
+    "sha256": "269a257892459809701075819abac2e1f9531c7fde8f2a25bfca0c6326be7716",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.0073506832122802734,
+    "run_manifest": {
+      "run_id": "lightgbm_c1_seed_2027",
+      "architecture": "LightGBM",
+      "configuration": "C1 (Primary)",
+      "seed": 2027,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "objective": "multiclass",
+        "num_class": 7,
+        "metric": "multi_logloss",
+        "num_leaves": 64,
+        "learning_rate": 0.1,
+        "min_child_samples": 50,
+        "feature_fraction": 0.9,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 1,
+        "class_weight": "balanced",
+        "verbose": -1,
+        "n_jobs": -1,
+        "random_state": 2027
+      },
+      "hyperparameter_hash": "0e55e6ac9f886ee301f7fcb019f1b74579646aa05bf3d6c0ba7aa1a6773f0ab2",
+      "best_iteration": 10,
+      "train_wallclock_seconds": 35.058,
+      "model_file": "model.txt",
+      "model_sha256": "269a257892459809701075819abac2e1f9531c7fde8f2a25bfca0c6326be7716",
+      "validation_metrics": {
+        "logloss": 0.026513790198278698,
+        "macro_f1": 0.16653526005583705,
+        "accuracy": 0.9984243629647807
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/lightgbm_c1_seed_2027_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/lightgbm_c1_seed_2027_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "lightgbm_c1_seed_2028",
+    "architecture": "LightGBM",
+    "configuration": "C1",
+    "seed": 2028,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/lightgbm_c1_seed_2028/model.txt",
+    "model_bytes": 491839,
+    "sha256": "a451d673bc1decc95bf7c3ab52d16fe0e00f23899d243eaee7fed5533ff2b2c9",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.012219667434692383,
+    "run_manifest": {
+      "run_id": "lightgbm_c1_seed_2028",
+      "architecture": "LightGBM",
+      "configuration": "C1 (Primary)",
+      "seed": 2028,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "objective": "multiclass",
+        "num_class": 7,
+        "metric": "multi_logloss",
+        "num_leaves": 64,
+        "learning_rate": 0.1,
+        "min_child_samples": 50,
+        "feature_fraction": 0.9,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 1,
+        "class_weight": "balanced",
+        "verbose": -1,
+        "n_jobs": -1,
+        "random_state": 2028
+      },
+      "hyperparameter_hash": "0eb778c7d147089e46c9ce82e21e56ea9571117285ba81470970c428b94d0104",
+      "best_iteration": 10,
+      "train_wallclock_seconds": 40.001,
+      "model_file": "model.txt",
+      "model_sha256": "a451d673bc1decc95bf7c3ab52d16fe0e00f23899d243eaee7fed5533ff2b2c9",
+      "validation_metrics": {
+        "logloss": 0.020041025132051013,
+        "macro_f1": 0.24981420807403243,
+        "accuracy": 0.9985147683684408
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/lightgbm_c1_seed_2028_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/lightgbm_c1_seed_2028_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "xgboost_c2_seed_2026",
+    "architecture": "XGBoost",
+    "configuration": "C2",
+    "seed": 2026,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/xgboost_c2_seed_2026/model.json",
+    "model_bytes": 2691237,
+    "sha256": "2ad3e2d64863ea3c54bf8872a0ba8fb60d6b619f51a3e8d2a9b62a155ff1ac91",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.17409157752990723,
+    "run_manifest": {
+      "run_id": "xgboost_c2_seed_2026",
+      "architecture": "XGBoost",
+      "configuration": "C2 (Primary)",
+      "seed": 2026,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "objective": "multi:softprob",
+        "num_class": 7,
+        "eval_metric": "mlogloss",
+        "tree_method": "hist",
+        "device": "cpu",
+        "max_depth": 8,
+        "learning_rate": 0.1,
+        "min_child_weight": 5,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "n_jobs": -1,
+        "random_state": 2026
+      },
+      "hyperparameter_hash": "9ef84b1001a516cb8dcf458303bcef1a9e6edcd494761443c875bd560ea6ec46",
+      "best_iteration": 93,
+      "train_wallclock_seconds": 149.814,
+      "model_file": "model.json",
+      "model_sha256": "2ad3e2d64863ea3c54bf8872a0ba8fb60d6b619f51a3e8d2a9b62a155ff1ac91",
+      "validation_metrics": {
+        "logloss": 0.010337415151298046,
+        "macro_f1": 0.19989404041970332,
+        "accuracy": 0.99894096527141
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/xgboost_c2_seed_2026_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/xgboost_c2_seed_2026_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "xgboost_c2_seed_2027",
+    "architecture": "XGBoost",
+    "configuration": "C2",
+    "seed": 2027,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/xgboost_c2_seed_2027/model.json",
+    "model_bytes": 2687581,
+    "sha256": "6547876af507db5ac987516890298d55a7f053487fa4fce55265ce6e46badfc5",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.16416478157043457,
+    "run_manifest": {
+      "run_id": "xgboost_c2_seed_2027",
+      "architecture": "XGBoost",
+      "configuration": "C2 (Primary)",
+      "seed": 2027,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "objective": "multi:softprob",
+        "num_class": 7,
+        "eval_metric": "mlogloss",
+        "tree_method": "hist",
+        "device": "cpu",
+        "max_depth": 8,
+        "learning_rate": 0.1,
+        "min_child_weight": 5,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "n_jobs": -1,
+        "random_state": 2027
+      },
+      "hyperparameter_hash": "62a31f4b07db2a964d6d0e02199651928ed6ecbd9e2c77f83950a8045813f370",
+      "best_iteration": 94,
+      "train_wallclock_seconds": 159.186,
+      "model_file": "model.json",
+      "model_sha256": "6547876af507db5ac987516890298d55a7f053487fa4fce55265ce6e46badfc5",
+      "validation_metrics": {
+        "logloss": 0.01039902027696371,
+        "macro_f1": 0.19989274753674688,
+        "accuracy": 0.9989280502137442
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/xgboost_c2_seed_2027_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/xgboost_c2_seed_2027_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "xgboost_c2_seed_2028",
+    "architecture": "XGBoost",
+    "configuration": "C2",
+    "seed": 2028,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/xgboost_c2_seed_2028/model.json",
+    "model_bytes": 2679459,
+    "sha256": "50c3a306f7854d987a6798b1da151e4c591e663d8672b7cfd7c0fb96c2cf4e2f",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.1609630584716797,
+    "run_manifest": {
+      "run_id": "xgboost_c2_seed_2028",
+      "architecture": "XGBoost",
+      "configuration": "C2 (Primary)",
+      "seed": 2028,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "objective": "multi:softprob",
+        "num_class": 7,
+        "eval_metric": "mlogloss",
+        "tree_method": "hist",
+        "device": "cpu",
+        "max_depth": 8,
+        "learning_rate": 0.1,
+        "min_child_weight": 5,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "n_jobs": -1,
+        "random_state": 2028
+      },
+      "hyperparameter_hash": "4ad12c6d8438ff844a4d31348f910d0546a79bbad210ec84089fc24fa34009ce",
+      "best_iteration": 89,
+      "train_wallclock_seconds": 158.564,
+      "model_file": "model.json",
+      "model_sha256": "50c3a306f7854d987a6798b1da151e4c591e663d8672b7cfd7c0fb96c2cf4e2f",
+      "validation_metrics": {
+        "logloss": 0.010341934859752655,
+        "macro_f1": 0.2498659344209336,
+        "accuracy": 0.9989280502137442
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/xgboost_c2_seed_2028_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/xgboost_c2_seed_2028_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "random_forest_c3_seed_2026",
+    "architecture": "Random Forest",
+    "configuration": "C3",
+    "seed": 2026,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/random_forest_c3_seed_2026/model.joblib",
+    "model_bytes": 5890135,
+    "sha256": "f4fcf311351e3a9a3169a7f4a7a6aca3d701d56c3792c5093a1a403d4aac7ad8",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.8643255233764648,
+    "run_manifest": {
+      "run_id": "random_forest_c3_seed_2026",
+      "architecture": "Random Forest",
+      "configuration": "C3 (Primary)",
+      "seed": 2026,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 24,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "class_weight": "balanced_subsample",
+        "random_state": 2026,
+        "coarse_grid_step": 0.005,
+        "conformal_alert_path": "EXACT_P_VALUE_ONLY (Correction 7)"
+      },
+      "hyperparameter_hash": "68c53828893f3b94a9fba645e27e17a09f47c5ffe5d72aa5ba93bbed6254081e",
+      "best_iteration": 200,
+      "train_wallclock_seconds": 168.446,
+      "model_file": "model.joblib",
+      "model_sha256": "f4fcf311351e3a9a3169a7f4a7a6aca3d701d56c3792c5093a1a403d4aac7ad8",
+      "validation_metrics": {
+        "logloss": 0.041182023533265145,
+        "macro_f1": 0.24984977223532454,
+        "accuracy": 0.9987988996370869
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/random_forest_c3_seed_2026_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 2.220446049250313e-16,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/random_forest_c3_seed_2026_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 3.3306690738754696e-16,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "random_forest_c3_seed_2027",
+    "architecture": "Random Forest",
+    "configuration": "C3",
+    "seed": 2027,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/random_forest_c3_seed_2027/model.joblib",
+    "model_bytes": 5922023,
+    "sha256": "4912816a201763b468760f6aa2fd7875febfc97e1d57ec6a82c0b486c0ce6965",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.15074491500854492,
+    "run_manifest": {
+      "run_id": "random_forest_c3_seed_2027",
+      "architecture": "Random Forest",
+      "configuration": "C3 (Primary)",
+      "seed": 2027,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 24,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "class_weight": "balanced_subsample",
+        "random_state": 2027,
+        "coarse_grid_step": 0.005,
+        "conformal_alert_path": "EXACT_P_VALUE_ONLY (Correction 7)"
+      },
+      "hyperparameter_hash": "8fb9f5bbab4b2aa3d4714df65ef5c09048eeb8b47b946b96120dc1a00529c2fe",
+      "best_iteration": 200,
+      "train_wallclock_seconds": 153.382,
+      "model_file": "model.joblib",
+      "model_sha256": "4912816a201763b468760f6aa2fd7875febfc97e1d57ec6a82c0b486c0ce6965",
+      "validation_metrics": {
+        "logloss": 0.041022834405822065,
+        "macro_f1": 0.19987205913710995,
+        "accuracy": 0.9987214092910924
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/random_forest_c3_seed_2027_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 3.3306690738754696e-16,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/random_forest_c3_seed_2027_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 3.3306690738754696e-16,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "random_forest_c3_seed_2028",
+    "architecture": "Random Forest",
+    "configuration": "C3",
+    "seed": 2028,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/random_forest_c3_seed_2028/model.joblib",
+    "model_bytes": 5943312,
+    "sha256": "83bd180c7b40ac1f235850dcdaff00a45824abfb421554e37adbe03e43b11063",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.10391855239868164,
+    "run_manifest": {
+      "run_id": "random_forest_c3_seed_2028",
+      "architecture": "Random Forest",
+      "configuration": "C3 (Primary)",
+      "seed": 2028,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 24,
+        "min_samples_leaf": 10,
+        "max_features": "sqrt",
+        "class_weight": "balanced_subsample",
+        "random_state": 2028,
+        "coarse_grid_step": 0.005,
+        "conformal_alert_path": "EXACT_P_VALUE_ONLY (Correction 7)"
+      },
+      "hyperparameter_hash": "d323bf2389230e687ba89677a4e7acc6f5c3a2fe7098789dbc33104f3da15ff4",
+      "best_iteration": 200,
+      "train_wallclock_seconds": 144.996,
+      "model_file": "model.joblib",
+      "model_sha256": "83bd180c7b40ac1f235850dcdaff00a45824abfb421554e37adbe03e43b11063",
+      "validation_metrics": {
+        "logloss": 0.04178592377767767,
+        "macro_f1": 0.199874645421004,
+        "accuracy": 0.998747239406424
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "holdout": {
+        "saved_file": "deliverables/phase_B/scores/random_forest_c3_seed_2028_holdout_scores.parquet",
+        "rows": 52918,
+        "max_abs_diff": 3.3306690738754696e-16,
+        "exact_match": true
+      },
+      "val": {
+        "saved_file": "deliverables/phase_B/scores/random_forest_c3_seed_2028_val_scores.parquet",
+        "rows": 77436,
+        "max_abs_diff": 2.220446049250313e-16,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "lightgbm_a7h_seed_2026",
+    "architecture": "LightGBM",
+    "configuration": "C4 (Arm A7-H)",
+    "seed": 2026,
+    "features_count": 74,
+    "model_path": "deliverables/phase_B/models/lightgbm_a7h_seed_2026/model.txt",
+    "model_bytes": 1011581,
+    "sha256": "7db4167eb8b0870837b00ee4a991bf7fdc25240a5492d92ca30e6587a585ed79",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.014934778213500977,
+    "run_manifest": {
+      "run_id": "lightgbm_a7h_seed_2026",
+      "architecture": "LightGBM",
+      "configuration": "C4 (Arm A7-H: DoS Hulk Sensitivity)",
+      "seed": 2026,
+      "training_flows": 1247524,
+      "validation_flows": 77429,
+      "num_features": 74,
+      "feature_list_hash": "cedf7122fb6e2748ea2ae3c13500d08101416de3b473d4c99f218ee3dd3cfeb9",
+      "hyperparameters": {
+        "objective": "multiclass",
+        "num_class": 8,
+        "metric": "multi_logloss",
+        "num_leaves": 64,
+        "learning_rate": 0.1,
+        "min_child_samples": 50,
+        "feature_fraction": 0.9,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 1,
+        "class_weight": "balanced",
+        "verbose": -1,
+        "n_jobs": -1,
+        "random_state": 2026
+      },
+      "hyperparameter_hash": "e2c766f181a16b89b7187eee2b53447fba071a4574706d05a068f3369ab58976",
+      "best_iteration": 18,
+      "train_wallclock_seconds": 47.989,
+      "model_file": "model.txt",
+      "model_sha256": "7db4167eb8b0870837b00ee4a991bf7fdc25240a5492d92ca30e6587a585ed79",
+      "validation_metrics": {
+        "logloss": 0.03129339952418941,
+        "macro_f1": 0.14273157201764639,
+        "accuracy": 0.9982435521574604
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "test_sample": {
+        "saved_file": "deliverables/phase_B/scores/lightgbm_a7h_seed_2026_test_scores.parquet",
+        "sample_rows": 1000,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      }
+    }
+  },
+  {
+    "run_id": "lightgbm_c5_seed_2026",
+    "architecture": "LightGBM",
+    "configuration": "C5 (Port Sens)",
+    "seed": 2026,
+    "features_count": 75,
+    "model_path": "deliverables/phase_B/models/lightgbm_c5_seed_2026/model.txt",
+    "model_bytes": 884034,
+    "sha256": "3254de959b50658bab43ea9ea0618274dd71d31fb9ee277ab8481707e0df297d",
+    "sha256_match_manifest": true,
+    "load_success": true,
+    "load_time_sec": 0.008773326873779297,
+    "run_manifest": {
+      "run_id": "lightgbm_c5_seed_2026",
+      "architecture": "LightGBM",
+      "configuration": "C5 (Destination Port Sensitivity)",
+      "seed": 2026,
+      "training_flows": 1062665,
+      "validation_flows": 77429,
+      "num_features": 75,
+      "feature_list_hash": "59c3316b7fb3619f168291bc7b6bb6714fa8448a06f15e5e5d8d7e2c7c691702",
+      "hyperparameters": {
+        "objective": "multiclass",
+        "num_class": 7,
+        "metric": "multi_logloss",
+        "num_leaves": 64,
+        "learning_rate": 0.1,
+        "min_child_samples": 50,
+        "feature_fraction": 0.9,
+        "bagging_fraction": 0.9,
+        "bagging_freq": 1,
+        "class_weight": "balanced",
+        "verbose": -1,
+        "n_jobs": -1,
+        "random_state": 2026
+      },
+      "hyperparameter_hash": "79fb4f9864755439602a63b96d2876a9dabb467fb6ed171a3cc4241a19b71eb0",
+      "best_iteration": 17,
+      "train_wallclock_seconds": 36.611,
+      "model_file": "model.txt",
+      "model_sha256": "3254de959b50658bab43ea9ea0618274dd71d31fb9ee277ab8481707e0df297d",
+      "validation_metrics": {
+        "logloss": 0.024508084568324515,
+        "macro_f1": 0.14274266067666355,
+        "accuracy": 0.9983985328494491
+      },
+      "environment": {
+        "python": "3.11.0",
+        "lightgbm": "4.7.0",
+        "xgboost": "3.2.0",
+        "scikit-learn": "1.9.1",
+        "pandas": "3.1.0",
+        "numpy": "2.4.6"
+      }
+    },
+    "prediction_reproduction": {
+      "test_sample": {
+        "saved_file": "deliverables/phase_B/scores/lightgbm_c5_seed_2026_test_scores.parquet",
+        "sample_rows": 1000,
+        "max_abs_diff": 0.0,
+        "exact_match": true
+      }
+    }
+  }
+]

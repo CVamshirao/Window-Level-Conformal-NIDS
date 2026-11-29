@@ -1,0 +1,60 @@
+# Calibration Configuration
+# Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets
+# Authoritative Document: NIDS_Methodology_Final_v3.2.3.pdf and Erratum E1-E8
+
+title: "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection"
+
+joint_budgets:
+  primary: 0.01   # alpha_joint = 0.01
+  delta_joint: 0.10 # delta_joint = 0.10
+  sensitivity: 0.05
+
+window_lengths_minutes:
+  primary: 15
+  candidates: [5, 15, 30, 60]
+
+calibration_approaches:
+  - "M1" # Flow-level split-conformal thresholding mapped to window false alarm rate
+  - "M2" # Window-level conformal calibration (direct window anomaly count thresholding)
+
+decision_layers:
+  - "D0" # Uncalibrated raw argmax / default score threshold (baseline)
+  - "D1" # Global flow-level conformal threshold (single budget alpha)
+  - "D2" # Per-attack flow-level conformal thresholding (Bonferroni / uniform budget)
+  - "D3" # Severity-weighted flow-level conformal thresholding
+  - "D4" # Window-level aggregation and rate control (M1 window mapping)
+  - "D5" # Direct window-level conformal calibration (M2)
+
+evaluation_protocols:
+  - "R1" # Realised empirical FPR per channel per window
+  - "R2" # Detection delay and window-level recall across attack bursts
+  - "R3" # Coverage and validity guarantee verification
+
+allocation_methods:
+  - "uniform"
+  - "severity_weighted"
+
+severity_weights:
+  WEB: 1.6
+  BOT: 1.4
+  FTP-BRUTE: 1.2
+  SSH-BRUTE: 1.2
+  DOS-GOLDENEYE: 1.0
+  DOS-SLOWLORIS: 1.0
+  DOS-SLOWHTTPTEST: 1.0
+  DOS-HULK: 1.0 # Retained for A7-H sensitivity arm only
+  DDOS: 0.8
+  PORTSCAN: 0.8
+
+calibration_floors:
+  theoretical_multiplier: 1.0 # ceil(1/alpha - 1)
+  practical_multiplier: 10.0   # 10 / alpha
+  n_cal_minimum: 10            # B >= 9 for non-trivial resolution
+
+threshold_shortcut_rules:
+  require_distinct_scores: true
+  min_rank_m: 1
+  boundary_rule: "strict_greater_than" # s(x) > threshold
+  require_runtime_guard: true
+  disallow_for_models:
+    - "random_forest"

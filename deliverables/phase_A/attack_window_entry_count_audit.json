@@ -1,0 +1,74 @@
+{
+  "audit_timestamp_utc": "2026-11-01T19:02:07.011976+00:00",
+  "source_file": "deliverables/phase_A/attack_window_crosstab.csv",
+  "total_physical_data_rows": 60,
+  "distinct_window_ids_count": 57,
+  "distinct_label_window_combinations_count": 60,
+  "distinct_attack_labels_count": 14,
+  "capture_days_represented_count": 4,
+  "capture_days_list": [
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "zero_attack_days": [
+    "Monday"
+  ],
+  "co_occurring_windows": [
+    {
+      "window_id": "Friday_W16",
+      "capture_day": "Friday",
+      "b2_role": "VAL",
+      "attack_labels": [
+        {
+          "label": "Bot",
+          "flows": 7
+        },
+        {
+          "label": "PortScan",
+          "flows": 7
+        }
+      ],
+      "total_window_attack_flows": 14
+    },
+    {
+      "window_id": "Thursday_W06",
+      "capture_day": "Thursday",
+      "b2_role": "TRAIN",
+      "attack_labels": [
+        {
+          "label": "Web Attack - Sql Injection",
+          "flows": 21
+        },
+        {
+          "label": "Web Attack - XSS",
+          "flows": 218
+        }
+      ],
+      "total_window_attack_flows": 239
+    },
+    {
+      "window_id": "Wednesday_W09",
+      "capture_day": "Wednesday",
+      "b2_role": "TRAIN",
+      "attack_labels": [
+        {
+          "label": "DoS GoldenEye",
+          "flows": 1854
+        },
+        {
+          "label": "DoS Hulk",
+          "flows": 47756
+        }
+      ],
+      "total_window_attack_flows": 49610
+    }
+  ],
+  "discrepancy_explanation": {
+    "total_window_instances": 60,
+    "unique_temporal_slots": 57,
+    "co_occurring_excess": 3,
+    "chat_display_note": "The underlying CSV contains exactly 60 physical data rows. In the previous chat display, 59 rows appeared due to markdown table rendering consolidation of consecutive attack entries in Friday_W16. The underlying data file and physical row count have always been exactly 60."
+  }
+}

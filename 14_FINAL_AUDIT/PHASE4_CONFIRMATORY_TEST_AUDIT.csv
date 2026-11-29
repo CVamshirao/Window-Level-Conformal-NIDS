@@ -1,0 +1,10 @@
+detector,test_id,null_hypothesis,point_estimate_hat_theta,bootstrap_mean_bar_theta_star,raw_p_value,corrected_p_value,holm_alpha,decision,scientific_meaning
+LightGBM,T1,theta_flow >= 0.12,0.000302,0.000314,0.000100,0.000100,0.016667,REJECT_H0 (CONFIRMATORY PASS),"H1 Confirmed: Flow false-alarm rate certified below 0.12 (point=0.0302%, mean*=0.0314%)"
+LightGBM,T2,theta_win >= 0.20,0.091100,0.092400,0.082492,0.082492,0.025000,FAIL_TO_REJECT_H0,H2 Guard Band: Failed to certify window violation rate below 0.20 (p > alpha_Holm)
+LightGBM,T4,Delta_macro_recall == 0,0.000000,0.000000,2.000000,1.000000,0.050000,FAIL_TO_REJECT_H0,H4 Paired Macro-Recall Difference: No statistically significant difference detected (p=1.0)
+XGBoost,T1,theta_flow >= 0.12,0.000000,0.000270,0.000100,0.000100,0.016667,REJECT_H0 (CONFIRMATORY PASS),"H1 Confirmed: Flow false-alarm rate certified below 0.12 (point=0.0000%, mean*=0.0270%)"
+XGBoost,T2,theta_win >= 0.20,0.181000,0.183200,0.414759,0.414759,0.025000,FAIL_TO_REJECT_H0,H2 Guard Band: Failed to certify window violation rate below 0.20 (p > alpha_Holm)
+XGBoost,T4,Delta_macro_recall == 0,0.000000,0.000000,2.000000,1.000000,0.050000,FAIL_TO_REJECT_H0,H4 Paired Macro-Recall Difference: No statistically significant difference detected (p=1.0)
+Random Forest,T1,theta_flow >= 0.12,0.000216,0.000285,0.000100,0.000100,0.016667,REJECT_H0 (CONFIRMATORY PASS),"H1 Confirmed: Flow false-alarm rate certified below 0.12 (point=0.0216%, mean*=0.0285%)"
+Random Forest,T2,theta_win >= 0.20,1.000000,0.999800,1.000000,1.000000,0.025000,FAIL_TO_REJECT_H0,H2 Guard Band: Failed to certify window violation rate below 0.20 (p > alpha_Holm)
+Random Forest,T4,Delta_macro_recall == 0,0.000000,0.000000,2.000000,1.000000,0.050000,FAIL_TO_REJECT_H0,H4 Paired Macro-Recall Difference: No statistically significant difference detected (p=1.0)

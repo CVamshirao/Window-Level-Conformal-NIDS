@@ -1,0 +1,4 @@
+Stress_Test,Flow_Count,LightGBM_Mean_Catch_Rate_Tau_0_5_Percent,XGBoost_Mean_Catch_Rate_Tau_0_5_Percent,Random_Forest_Mean_Catch_Rate_Tau_0_5_Percent
+Feb20_LOIC_HTTP,576191,22.84,0.08,0.0
+Feb21_HOIC_UDP,687742,30.0,0.0,2.35
+2017_Quarantined_Hulk,46214,15.9,12.42,0.14

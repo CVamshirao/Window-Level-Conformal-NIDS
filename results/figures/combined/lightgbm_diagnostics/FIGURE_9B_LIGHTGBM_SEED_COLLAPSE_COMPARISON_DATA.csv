@@ -1,0 +1,6 @@
+Model_Family,Algorithm,Seed,Macro_F1,Benign_FAR_Pct,Attack_Catch_LOIC_Pct,Attack_Catch_HOIC_Pct,Recall_BOT_Pct,Recall_FTP_Pct,Recall_Minority_Atk_Pct
+LightGBM Seed 2026,LightGBM,2026,0.197,0.3879,0.0,8.61,0.0,38.12,0.0
+LightGBM Seed 2027,LightGBM,2027,0.1972,0.4278,15.93,0.16,0.0,32.11,0.0
+LightGBM Seed 2028,LightGBM,2028,0.3061,22.3518,52.59,81.46,89.42,48.15,0.0
+XGBoost (Mean 3 Seeds),XGBoost,Mean,0.8741,0.0411,0.08,0.0,99.29,99.46,77.37
+Random Forest (Mean 3 Seeds),Random Forest,Mean,0.8441,0.0599,0.0,2.36,98.68,99.18,72.02

@@ -1,0 +1,82 @@
+{
+  "manifest_version": "3.2.3",
+  "dataset_name": "CIC-IDS2017",
+  "official_source_page": "https://www.unb.ca/cic/datasets/ids-2017.html",
+  "official_variant": "GeneratedLabelledFlows (TrafficLabelling)",
+  "archive_filename": "GeneratedLabelledFlows.zip",
+  "archive_md5_official": "5ca3f8f69e3514950681615824149973",
+  "archive_md5_calculated": "5ca3f8f69e3514950681615824149973",
+  "archive_integrity_verified": true,
+  "archive_sha256": "7bdbef286f8893f31c6db12105fa097fa5c2dcc6733179037a08129d150ea27a",
+  "archive_size_bytes": 283876488,
+  "total_files": 8,
+  "total_raw_bytes": 1203105382,
+  "total_raw_rows": 3119345,
+  "total_valid_rows": 2830743,
+  "files": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": {
+      "filepath": "data/raw/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+      "size_bytes": 96101069,
+      "sha256": "1f779b4f0d78f9225554c4de53b5a2c07912b60dcd136ee4c5c1d0d2496b7cc4",
+      "rows_raw": 225745,
+      "rows_valid": 225745,
+      "size_human": "91.65 MB"
+    },
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": {
+      "filepath": "data/raw/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "size_bytes": 101874777,
+      "sha256": "7e2ddaa80a5849ba629463296b6128436c161b4a32e8034bb5beae06b0c45e08",
+      "rows_raw": 286467,
+      "rows_valid": 286467,
+      "size_human": "97.16 MB"
+    },
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": {
+      "filepath": "data/raw/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "size_bytes": 75386737,
+      "sha256": "c061cd98f39d8054aeaed6244a5129a20b3985983d0d022b860ae8aa07fe8d21",
+      "rows_raw": 191033,
+      "rows_valid": 191033,
+      "size_human": "71.89 MB"
+    },
+    "Monday-WorkingHours.pcap_ISCX.csv": {
+      "filepath": "data/raw/Monday-WorkingHours.pcap_ISCX.csv",
+      "size_bytes": 268649908,
+      "sha256": "96f26aea87d513073769b48ce204c2921791149e1c6225f7db65a3fed7973820",
+      "rows_raw": 529918,
+      "rows_valid": 529918,
+      "size_human": "256.20 MB"
+    },
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": {
+      "filepath": "data/raw/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "size_bytes": 108723183,
+      "sha256": "d74238e054023c8bd4d8056650463cadb25c100fb0e26ebd4272c07b5c022c4b",
+      "rows_raw": 288602,
+      "rows_valid": 288602,
+      "size_human": "103.69 MB"
+    },
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": {
+      "filepath": "data/raw/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "size_bytes": 92030223,
+      "sha256": "e3deaff483d18b53b100a441dff9b8919416df8876b4edcc0f0d1e4bf48397d0",
+      "rows_raw": 458968,
+      "rows_valid": 170366,
+      "size_human": "87.77 MB"
+    },
+    "Tuesday-WorkingHours.pcap_ISCX.csv": {
+      "filepath": "data/raw/Tuesday-WorkingHours.pcap_ISCX.csv",
+      "size_bytes": 174696560,
+      "sha256": "ae9c88e10c41a8eb1ff454ae98bc513454925097d0b0b57180f94e79de445815",
+      "rows_raw": 445909,
+      "rows_valid": 445909,
+      "size_human": "166.60 MB"
+    },
+    "Wednesday-workingHours.pcap_ISCX.csv": {
+      "filepath": "data/raw/Wednesday-workingHours.pcap_ISCX.csv",
+      "size_bytes": 285642925,
+      "sha256": "ed538e85b84181e8897dedb3d37d365982f44b27eccd67c477581a8b65f3d170",
+      "rows_raw": 692703,
+      "rows_valid": 692703,
+      "size_human": "272.41 MB"
+    }
+  }
+}

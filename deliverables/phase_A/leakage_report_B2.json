@@ -1,0 +1,39 @@
+{
+  "timestamp_utc": "2026-11-01T13:52:45.042186Z",
+  "split": "B2",
+  "checks": [
+    {
+      "test": "cross_partition_duplicate_check",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "test": "session_straddle_check",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "test": "purge_zone_isolation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "test": "calibration_benign_purity",
+      "passed": true,
+      "violations": 0,
+      "dropped_attacks": 1691
+    },
+    {
+      "test": "feature_leakage_check",
+      "passed": true,
+      "violations": 0,
+      "dropped_identifiers": [
+        "Flow ID",
+        "Source IP",
+        "Destination IP",
+        "Timestamp"
+      ]
+    }
+  ],
+  "overall_leakage_free": true
+}

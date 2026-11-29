@@ -1,0 +1,15 @@
+directory_path,expected_provenance_files,physical_files_in_historical_zip,integrity_check,status
+00_PREFLIGHT_AND_CONFIG/,4,2,"YAML and JSON syntax validated (2 files in historical ZIP, 2 auxiliary in workspace)",PASS
+01_VERIFIED_DATASETS/,6,8,"Parquet file headers and row counts verified (8 files in historical ZIP)",PASS
+02_SOURCE_CODE_SNAPSHOT/,5,0,"Described in historical provenance manifest; absent from 41-file historical archive (supplied in workspace)",ABSENT_FROM_HISTORICAL_ZIP
+03_EXECUTED_NOTEBOOKS/,1,0,"Described in historical provenance manifest; absent from 41-file historical archive (supplied in workspace)",ABSENT_FROM_HISTORICAL_ZIP
+04_MODEL_CHECKPOINTS/,13,13,"11 checkpoints + medians + manifest verified (13 files in historical ZIP)",PASS
+05_SCORE_MATRICES/,35,0,"Described in historical provenance manifest; absent from 41-file historical archive (supplied separately in PHASE4_SCORE_MATRICES.zip via Option B)",ABSENT_FROM_HISTORICAL_ZIP
+06_CALIBRATION_OUTPUTS/,3,1,"Thresholds JSON verified (1 file in historical ZIP)",PASS
+07_RESULT_FIGURES/,3,3,"300 DPI PNG binaries verified (3 files in historical ZIP)",PASS
+08_RESULT_TABLES/,6,6,"CSV and Markdown tables verified (6 files in historical ZIP)",PASS
+09_LOGS_AND_STREAM_OUTPUTS/,3,3,"Training logs JSON verified (3 files in historical ZIP)",PASS
+10_BOOTSTRAP_EVIDENCE/,3,3,"NPZ compressed arrays verified (3 files in historical ZIP)",PASS
+11_CONFIRMATORY_TEST_RESULTS/,1,1,"JSON results verified (1 file in historical ZIP)",PASS
+12_REPRODUCIBILITY_PROVENANCE/,1,1,"75-file manifest SHA-256 verified (1 file in historical ZIP)",PASS
+13_FINAL_SUBMISSION_PACKAGE/,1,0,"Described in historical provenance manifest; represents archive packaging container",ABSENT_FROM_HISTORICAL_ZIP

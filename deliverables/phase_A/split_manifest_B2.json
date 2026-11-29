@@ -1,0 +1,269 @@
+{
+  "manifest_version": "3.2.3",
+  "split_protocol": "B2 (Within-day 50/10/15/25 with 3 purge windows)",
+  "timestamp_utc": "2026-11-01T13:52:45.025579Z",
+  "primary_window_length_minutes": 15,
+  "partition_totals": {
+    "TRAIN": 1300449,
+    "VALIDATION": 77496,
+    "CALIBRATION": 230414,
+    "TEST": 992381,
+    "PURGE": 149888,
+    "INCOMPLETE": 21112
+  },
+  "total_within_burst_holdout_flows": 52918,
+  "role_boundaries_by_day": {
+    "Monday": {
+      "day_start": "2017-07-03 08:55:58",
+      "train_range": [
+        "2017-07-03 08:55:58",
+        "2017-07-03 12:25:58"
+      ],
+      "purge1_range": [
+        "2017-07-03 12:25:58",
+        "2017-07-03 12:40:58"
+      ],
+      "val_range": [
+        "2017-07-03 12:40:58",
+        "2017-07-03 13:10:58"
+      ],
+      "purge2_range": [
+        "2017-07-03 13:10:58",
+        "2017-07-03 13:25:58"
+      ],
+      "cal_range": [
+        "2017-07-03 13:25:58",
+        "2017-07-03 14:25:58"
+      ],
+      "purge3_range": [
+        "2017-07-03 14:25:58",
+        "2017-07-03 14:40:58"
+      ],
+      "test_range": [
+        "2017-07-03 14:40:58",
+        "2017-07-03 16:55:58"
+      ],
+      "incomplete_range": [
+        "2017-07-03 16:55:58",
+        "2017-07-03 17:01:34"
+      ]
+    },
+    "Tuesday": {
+      "day_start": "2017-07-04 08:53:00",
+      "train_range": [
+        "2017-07-04 08:53:00",
+        "2017-07-04 12:23:00"
+      ],
+      "purge1_range": [
+        "2017-07-04 12:23:00",
+        "2017-07-04 12:38:00"
+      ],
+      "val_range": [
+        "2017-07-04 12:38:00",
+        "2017-07-04 13:08:00"
+      ],
+      "purge2_range": [
+        "2017-07-04 13:08:00",
+        "2017-07-04 13:23:00"
+      ],
+      "cal_range": [
+        "2017-07-04 13:23:00",
+        "2017-07-04 14:23:00"
+      ],
+      "purge3_range": [
+        "2017-07-04 14:23:00",
+        "2017-07-04 14:38:00"
+      ],
+      "test_range": [
+        "2017-07-04 14:38:00",
+        "2017-07-04 16:53:00"
+      ],
+      "incomplete_range": [
+        "2017-07-04 16:53:00",
+        "2017-07-04 17:00:00"
+      ]
+    },
+    "Wednesday": {
+      "day_start": "2017-07-05 08:42:00",
+      "train_range": [
+        "2017-07-05 08:42:00",
+        "2017-07-05 12:27:00"
+      ],
+      "purge1_range": [
+        "2017-07-05 12:27:00",
+        "2017-07-05 12:42:00"
+      ],
+      "val_range": [
+        "2017-07-05 12:42:00",
+        "2017-07-05 13:27:00"
+      ],
+      "purge2_range": [
+        "2017-07-05 13:27:00",
+        "2017-07-05 13:42:00"
+      ],
+      "cal_range": [
+        "2017-07-05 13:42:00",
+        "2017-07-05 14:42:00"
+      ],
+      "purge3_range": [
+        "2017-07-05 14:42:00",
+        "2017-07-05 14:57:00"
+      ],
+      "test_range": [
+        "2017-07-05 14:57:00",
+        "2017-07-05 16:57:00"
+      ],
+      "incomplete_range": [
+        "2017-07-05 16:57:00",
+        "2017-07-05 17:10:00"
+      ]
+    },
+    "Thursday": {
+      "day_start": "2017-07-06 08:59:00",
+      "train_range": [
+        "2017-07-06 08:59:00",
+        "2017-07-06 12:29:00"
+      ],
+      "purge1_range": [
+        "2017-07-06 12:29:00",
+        "2017-07-06 12:44:00"
+      ],
+      "val_range": [
+        "2017-07-06 12:44:00",
+        "2017-07-06 13:14:00"
+      ],
+      "purge2_range": [
+        "2017-07-06 13:14:00",
+        "2017-07-06 13:29:00"
+      ],
+      "cal_range": [
+        "2017-07-06 13:29:00",
+        "2017-07-06 14:29:00"
+      ],
+      "purge3_range": [
+        "2017-07-06 14:29:00",
+        "2017-07-06 14:44:00"
+      ],
+      "test_range": [
+        "2017-07-06 14:44:00",
+        "2017-07-06 16:59:00"
+      ],
+      "incomplete_range": [
+        "2017-07-06 16:59:00",
+        "2017-07-06 17:04:00"
+      ]
+    },
+    "Friday": {
+      "day_start": "2017-07-07 08:59:00",
+      "train_range": [
+        "2017-07-07 08:59:00",
+        "2017-07-07 12:29:00"
+      ],
+      "purge1_range": [
+        "2017-07-07 12:29:00",
+        "2017-07-07 12:44:00"
+      ],
+      "val_range": [
+        "2017-07-07 12:44:00",
+        "2017-07-07 13:14:00"
+      ],
+      "purge2_range": [
+        "2017-07-07 13:14:00",
+        "2017-07-07 13:29:00"
+      ],
+      "cal_range": [
+        "2017-07-07 13:29:00",
+        "2017-07-07 14:29:00"
+      ],
+      "purge3_range": [
+        "2017-07-07 14:29:00",
+        "2017-07-07 14:44:00"
+      ],
+      "test_range": [
+        "2017-07-07 14:44:00",
+        "2017-07-07 16:59:00"
+      ],
+      "incomplete_range": [
+        "2017-07-07 16:59:00",
+        "2017-07-07 17:02:00"
+      ]
+    }
+  },
+  "window_integerisation_table": [
+    {
+      "capture_day": "Monday",
+      "window_length_min": 15,
+      "duration_minutes": 485.6,
+      "complete_windows_W": 32,
+      "post_purge_W_prime": 29,
+      "train_windows": 14,
+      "val_windows": 2,
+      "cal_windows_nominal": 4,
+      "cal_windows_clean_B": 4,
+      "cal_windows_excluded": 0,
+      "test_windows_n": 9,
+      "purge_windows": 3,
+      "incomplete_window_flows": 4324
+    },
+    {
+      "capture_day": "Tuesday",
+      "window_length_min": 15,
+      "duration_minutes": 487.0,
+      "complete_windows_W": 32,
+      "post_purge_W_prime": 29,
+      "train_windows": 14,
+      "val_windows": 2,
+      "cal_windows_nominal": 4,
+      "cal_windows_clean_B": 3,
+      "cal_windows_excluded": 1,
+      "test_windows_n": 9,
+      "purge_windows": 3,
+      "incomplete_window_flows": 6430
+    },
+    {
+      "capture_day": "Wednesday",
+      "window_length_min": 15,
+      "duration_minutes": 508.0,
+      "complete_windows_W": 33,
+      "post_purge_W_prime": 30,
+      "train_windows": 15,
+      "val_windows": 3,
+      "cal_windows_nominal": 4,
+      "cal_windows_clean_B": 4,
+      "cal_windows_excluded": 0,
+      "test_windows_n": 8,
+      "purge_windows": 3,
+      "incomplete_window_flows": 5403
+    },
+    {
+      "capture_day": "Thursday",
+      "window_length_min": 15,
+      "duration_minutes": 485.0,
+      "complete_windows_W": 32,
+      "post_purge_W_prime": 29,
+      "train_windows": 14,
+      "val_windows": 2,
+      "cal_windows_nominal": 4,
+      "cal_windows_clean_B": 4,
+      "cal_windows_excluded": 0,
+      "test_windows_n": 9,
+      "purge_windows": 3,
+      "incomplete_window_flows": 2854
+    },
+    {
+      "capture_day": "Friday",
+      "window_length_min": 15,
+      "duration_minutes": 483.0,
+      "complete_windows_W": 32,
+      "post_purge_W_prime": 29,
+      "train_windows": 14,
+      "val_windows": 2,
+      "cal_windows_nominal": 4,
+      "cal_windows_clean_B": 1,
+      "cal_windows_excluded": 3,
+      "test_windows_n": 9,
+      "purge_windows": 3,
+      "incomplete_window_flows": 2101
+    }
+  ]
+}

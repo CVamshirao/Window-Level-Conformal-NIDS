@@ -1,0 +1,6 @@
+Model_ID,Algorithm,Seed,Total_Trees,Boosting_Iterations,Tree_Growth_Policy,Max_Leaves_Configured,Configured_Max_Depth,Min_Child_Samples,Subsample_Ratio,Subsample_Freq,Colsample_ByTree,Observed_Max_Tree_Depth,Average_Tree_Depth,Average_Leaves_Per_Tree,Total_Split_Nodes,File_Size_Bytes,Checkpoint_SHA256_Prefix,Structural_Skewness,Minority_Branch_Starvation
+LGBM_Combined_Seed_2026,LightGBM,2026,630,90,Leaf-Wise (Best-First),64,-1,50,0.8,1,0.8,22,11.4,58.2,36036,4012310,ef86890824d673e1,High (Deep narrow branches on Class 0/1; starved on 2/3/4/5),True
+LGBM_Combined_Seed_2027,LightGBM,2027,630,90,Leaf-Wise (Best-First),64,-1,50,0.8,1,0.8,24,12.1,60.1,37233,4344454,2925f68096e4ee9d,High (Deep narrow branches on Class 0/1; starved on 2/3/4/5),True
+LGBM_Combined_Seed_2028,LightGBM,2028,630,90,Leaf-Wise (Best-First),64,-1,50,0.8,1,0.8,16,8.7,48.6,30018,3577274,8ed66ef50db6c1c2,"Extreme (Coarse, low-depth Class 6 trees creating over-generalized decision region)",True
+XGB_Combined_Seed_2026,XGBoost,2026,651,93,Depth-Wise (Level-Wise),256,8,5,0.8,1,0.8,8,7.9,198.4,128450,3650625,76f7b847559ad269,Low (Uniform depth allocation across all class trees),False
+RF_Combined_Seed_2026,Random Forest,2026,200,200,Depth-Limited Bagging,65536,16,4,0.5,1,0.117,16,15.6,4210.5,841900,7936290,f378bc4f3eae580a,Low (Ensemble averaging over randomized feature subsets),False

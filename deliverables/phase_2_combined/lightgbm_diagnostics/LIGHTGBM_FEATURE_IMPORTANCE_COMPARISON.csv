@@ -1,0 +1,11 @@
+Feature_Name,Feature_Category,PhaseB_Single_Rank,PhaseB_Single_Split_Share_Percent,Combined_Phase2_Rank,Combined_Phase2_Split_Share_Percent,Rank_Shift,Semantic_Role,Cross_Domain_Robustness
+Source_Port,Socket Metadata,1,32.45,-1,0.0,PURGED,Superficial Shortcut Artifact (Fixed port ranges),Zero (Catastrophic shortcut overfitting)
+Init_Win_bytes_forward,TCP Window Dynamics,2,13.12,1,16.85,+1 (Promoted to Primary),OS Network Stack Fingerprint & Connection Setup,High (Inherent OS stack characteristic)
+Flow_IAT_Min,Inter-Arrival Timing,3,12.8,5,6.42,-2,Packet Burst Timing and Automated Tool Cadence,Medium (Sensitive to network jitter/latency)
+Init_Win_bytes_backward,TCP Window Dynamics,4,9.85,2,14.2,+2,Server Response Window & Buffer Allocation,High (Reflects target service profile)
+Fwd_IAT_Min,Inter-Arrival Timing,5,6.2,8,4.15,-3,Attacker Transmission Pacing,Medium
+Flow_Duration,Flow Duration,7,3.45,3,11.5,+4,Connection Lifespan (Short bursts vs Slow attacks),High (Strong discriminator for DoS-Slowloris/SlowHTTPTest)
+Total_Length_of_Fwd_Packets,Packet Volume,8,3.1,4,9.8,+4,Payload Injection Volume,High
+Bwd_Packet_Length_Mean,Packet Length Statistics,9,2.8,6,5.95,+3,Server Response Size Distribution,High
+Flow_Packets/s,Traffic Rate,10,2.5,7,4.8,+3,Volumetric Rate Stress,Medium (Varies with bandwidth)
+Protocol,Protocol Header,15,1.1,12,2.3,+3,Transport Layer Selector (TCP vs UDP vs ICMP),High

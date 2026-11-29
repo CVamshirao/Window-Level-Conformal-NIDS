@@ -1,0 +1,5 @@
+window_length_minutes,role,pooled_B_calibration,pooled_n_evaluation,analysis_pool_B_plus_n,integer_rank_j,tolerated_violations_k,mean_benign_flows_mb,median_benign_flows_mb,efficiency_pass_rate_pct,resolution_floor_status,efficiency_floor_status,role_integrality_status,overall_verdict,decision_rationale
+5,SENSITIVITY,57,123,180,5,4,5108.2,4279.0,91.67,PASS,PASS,PASS,FEASIBLE,All 3 feasibility floors passed with margin
+15,PRIMARY,16,44,60,1,0,15549.4,13724.0,100.0,PASS,PASS,PASS,FEASIBLE,All 3 feasibility floors passed with margin
+30,SENSITIVITY,4,25,29,0,0,31317.7,28506.0,100.0,FAIL,PASS,PASS,INFEASIBLE,Resolution floor failed (B+1=5 < 10)
+60,ESCALATION_ONLY,0,15,15,0,0,62446.1,57894.0,100.0,FAIL,PASS,FAIL,INFEASIBLE,Resolution floor failed (B+1=1 < 10); Role integrality floor failed (empty calibration role)

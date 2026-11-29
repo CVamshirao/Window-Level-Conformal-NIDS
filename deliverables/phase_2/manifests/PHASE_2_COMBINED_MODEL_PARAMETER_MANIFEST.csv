@@ -1,0 +1,10 @@
+model_id,family,algorithm,random_seed,objective,num_class,num_leaves,learning_rate,n_estimators,subsample,subsample_freq,colsample_bytree,min_child_samples,early_stopping_rounds,validation_mode,n_jobs,hardware,max_depth,min_child_weight,tree_method,min_samples_split
+lgb_c1_s2026,lightgbm,LightGBM,2026,multiclass,7,64.0,0.1,90,0.8,1.0,0.8,50.0,,diagnostic_only,-1,cpu/hist,,,,
+lgb_c1_s2027,lightgbm,LightGBM,2027,multiclass,7,64.0,0.1,90,0.8,1.0,0.8,50.0,,diagnostic_only,-1,cpu/hist,,,,
+lgb_c1_s2028,lightgbm,LightGBM,2028,multiclass,7,64.0,0.1,90,0.8,1.0,0.8,50.0,,diagnostic_only,-1,cpu/hist,,,,
+xgb_c2_s2026,xgboost,XGBoost,2026,multi:softprob,7,,0.1,93,0.8,,0.8,,,diagnostic_only,-1,cpu/hist,8.0,5.0,hist,
+xgb_c2_s2027,xgboost,XGBoost,2027,multi:softprob,7,,0.1,94,0.8,,0.8,,,diagnostic_only,-1,cpu/hist,8.0,5.0,hist,
+xgb_c2_s2028,xgboost,XGBoost,2028,multi:softprob,7,,0.1,89,0.8,,0.8,,,diagnostic_only,-1,cpu/hist,8.0,5.0,hist,
+rf_c3_s2026,random_forest,Random Forest,2026,gini,7,,,200,0.5,,sqrt,4.0,,diagnostic_oob,-1,cpu_sequential_memory_monitored,16.0,,,10.0
+rf_c3_s2027,random_forest,Random Forest,2027,gini,7,,,200,0.5,,sqrt,4.0,,diagnostic_oob,-1,cpu_sequential_memory_monitored,16.0,,,10.0
+rf_c3_s2028,random_forest,Random Forest,2028,gini,7,,,200,0.5,,sqrt,4.0,,diagnostic_oob,-1,cpu_sequential_memory_monitored,16.0,,,10.0

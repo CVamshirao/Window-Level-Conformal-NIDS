@@ -1,0 +1,347 @@
+{
+  "manifest_version": "v2.1",
+  "comparison_1_comparable_clean_benign_windows": {
+    "description": "Strict comparison between certified clean benign calibration windows and clean benign test windows",
+    "calibration_clean_pool_B": {
+      "N": 53,
+      "mean": 472.717,
+      "std": 1309.9638,
+      "min": 1.0,
+      "q1_25": 2.0,
+      "median": 5.0,
+      "q3_75": 14.0,
+      "max": 4662.0,
+      "iqr": 12.0,
+      "sum": 25054
+    },
+    "test_clean_pool": {
+      "N": 41,
+      "mean": 774.3171,
+      "std": 1795.9786,
+      "min": 1.0,
+      "q1_25": 1.0,
+      "median": 23.0,
+      "q3_75": 48.0,
+      "max": 6246.0,
+      "iqr": 47.0,
+      "sum": 31747
+    },
+    "date_distribution": {
+      "calibration_clean": {
+        "2018-02-23": {
+          "windows": 12,
+          "total_flows": 24855,
+          "median_flows": 1833.0
+        },
+        "2018-02-27": {
+          "windows": 18,
+          "total_flows": 74,
+          "median_flows": 2.5
+        },
+        "2018-02-28": {
+          "windows": 23,
+          "total_flows": 125,
+          "median_flows": 4.0
+        }
+      },
+      "test_clean": {
+        "2018-02-28": {
+          "windows": 9,
+          "total_flows": 448,
+          "median_flows": 38.0
+        },
+        "2018-03-01": {
+          "windows": 10,
+          "total_flows": 398,
+          "median_flows": 22.0
+        },
+        "2018-03-02": {
+          "windows": 7,
+          "total_flows": 30883,
+          "median_flows": 4647.0
+        },
+        "2018-05-15": {
+          "windows": 3,
+          "total_flows": 3,
+          "median_flows": 1.0
+        },
+        "2018-05-21": {
+          "windows": 7,
+          "total_flows": 9,
+          "median_flows": 1.0
+        },
+        "2018-05-22": {
+          "windows": 3,
+          "total_flows": 4,
+          "median_flows": 1.0
+        },
+        "2018-06-04": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        },
+        "2018-06-19": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        }
+      }
+    },
+    "session_distribution": {
+      "calibration_clean": {
+        "7": {
+          "windows": 12,
+          "total_flows": 24855,
+          "median_flows": 1833.0
+        },
+        "8": {
+          "windows": 3,
+          "total_flows": 5,
+          "median_flows": 2.0
+        },
+        "9": {
+          "windows": 8,
+          "total_flows": 31,
+          "median_flows": 2.5
+        },
+        "10": {
+          "windows": 2,
+          "total_flows": 23,
+          "median_flows": 11.5
+        },
+        "11": {
+          "windows": 11,
+          "total_flows": 58,
+          "median_flows": 4.0
+        },
+        "12": {
+          "windows": 12,
+          "total_flows": 67,
+          "median_flows": 3.5
+        },
+        "13": {
+          "windows": 5,
+          "total_flows": 15,
+          "median_flows": 2.0
+        }
+      },
+      "test_clean": {
+        "14": {
+          "windows": 11,
+          "total_flows": 476,
+          "median_flows": 34.0
+        },
+        "15": {
+          "windows": 8,
+          "total_flows": 370,
+          "median_flows": 33.5
+        },
+        "16": {
+          "windows": 7,
+          "total_flows": 30883,
+          "median_flows": 4647.0
+        },
+        "17": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        },
+        "18": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        },
+        "19": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        },
+        "20": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        },
+        "21": {
+          "windows": 1,
+          "total_flows": 2,
+          "median_flows": 2.0
+        },
+        "22": {
+          "windows": 3,
+          "total_flows": 3,
+          "median_flows": 1.0
+        },
+        "23": {
+          "windows": 2,
+          "total_flows": 3,
+          "median_flows": 1.5
+        },
+        "24": {
+          "windows": 1,
+          "total_flows": 2,
+          "median_flows": 2.0
+        },
+        "25": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        },
+        "26": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        },
+        "27": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        },
+        "28": {
+          "windows": 1,
+          "total_flows": 1,
+          "median_flows": 1.0
+        }
+      }
+    }
+  },
+  "comparison_2_all_windows_descriptive": {
+    "description": "Descriptive macro-scale comparison across all calibration windows and all test windows",
+    "all_calibration_windows_total_flows": {
+      "N": 72,
+      "mean": 1604.2361,
+      "std": 2259.354,
+      "min": 1.0,
+      "q1_25": 3.0,
+      "median": 11.0,
+      "q3_75": 3997.75,
+      "max": 6355.0,
+      "iqr": 3994.75,
+      "sum": 115505
+    },
+    "all_calibration_windows_benign_flows": {
+      "N": 72,
+      "mean": 1544.3611,
+      "std": 2159.9149,
+      "min": 1.0,
+      "q1_25": 3.0,
+      "median": 11.0,
+      "q3_75": 3976.25,
+      "max": 6215.0,
+      "iqr": 3973.25,
+      "sum": 111194
+    },
+    "all_test_windows_total_flows": {
+      "N": 120,
+      "mean": 3386.5667,
+      "std": 2370.4616,
+      "min": 1.0,
+      "q1_25": 47.75,
+      "median": 4357.0,
+      "q3_75": 5229.25,
+      "max": 7300.0,
+      "iqr": 5181.5,
+      "sum": 406388
+    },
+    "all_test_windows_benign_flows": {
+      "N": 120,
+      "mean": 3144.8583,
+      "std": 2161.7651,
+      "min": 1.0,
+      "q1_25": 47.75,
+      "median": 4277.5,
+      "q3_75": 4783.0,
+      "max": 6447.0,
+      "iqr": 4735.25,
+      "sum": 377383
+    },
+    "date_distribution": {
+      "all_calibration": {
+        "2018-02-23": {
+          "windows": 12,
+          "clean_windows": 12,
+          "total_flows": 24855,
+          "benign_flows": 24855,
+          "attack_flows": 0
+        },
+        "2018-02-27": {
+          "windows": 18,
+          "clean_windows": 18,
+          "total_flows": 74,
+          "benign_flows": 74,
+          "attack_flows": 0
+        },
+        "2018-02-28": {
+          "windows": 42,
+          "clean_windows": 23,
+          "total_flows": 90576,
+          "benign_flows": 86265,
+          "attack_flows": 4311
+        }
+      },
+      "all_test": {
+        "2018-02-28": {
+          "windows": 27,
+          "clean_windows": 9,
+          "total_flows": 75038,
+          "benign_flows": 72140,
+          "attack_flows": 2898
+        },
+        "2018-03-01": {
+          "windows": 48,
+          "clean_windows": 10,
+          "total_flows": 178890,
+          "benign_flows": 170237,
+          "attack_flows": 8653
+        },
+        "2018-03-02": {
+          "windows": 30,
+          "clean_windows": 7,
+          "total_flows": 152442,
+          "benign_flows": 134988,
+          "attack_flows": 17454
+        },
+        "2018-05-15": {
+          "windows": 3,
+          "clean_windows": 3,
+          "total_flows": 3,
+          "benign_flows": 3,
+          "attack_flows": 0
+        },
+        "2018-05-21": {
+          "windows": 7,
+          "clean_windows": 7,
+          "total_flows": 9,
+          "benign_flows": 9,
+          "attack_flows": 0
+        },
+        "2018-05-22": {
+          "windows": 3,
+          "clean_windows": 3,
+          "total_flows": 4,
+          "benign_flows": 4,
+          "attack_flows": 0
+        },
+        "2018-06-04": {
+          "windows": 1,
+          "clean_windows": 1,
+          "total_flows": 1,
+          "benign_flows": 1,
+          "attack_flows": 0
+        },
+        "2018-06-19": {
+          "windows": 1,
+          "clean_windows": 1,
+          "total_flows": 1,
+          "benign_flows": 1,
+          "attack_flows": 0
+        }
+      }
+    }
+  },
+  "interpretation_and_limitations": {
+    "exchangeability_status": "VIOLATED. Extreme operational and diurnal drift between calibration epoch and test epoch.",
+    "conformal_guarantee": "No theoretical finite-sample marginal coverage guarantee holds. Conformal calibration functions as an empirical heuristic threshold.",
+    "held_out_attack_categories": "Bot and Infilteration must be treated methodologically as held-out attack categories resulting from the day-by-day split, not assumed to be natural zero-day exploits.",
+    "role_of_bigflow": "Empirical supplementary drift study. CIC-IDS2017 remains the primary dissertation experiment under methodology v3.2.3."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "validation_timestamp_utc": "2026-11-01T19:02:07.011976+00:00",
+  "audit_scope": "NIDS Phase A \u2014 Final Four-Point Evidence Correction",
+  "status": "VERIFIED WITH CORRECTIONS",
+  "points_reconciled": {
+    "point_1_attack_window_entry_count": {
+      "status": "VERIFIED",
+      "physical_data_rows": 60,
+      "distinct_window_ids": 57,
+      "distinct_label_window_pairs": 60,
+      "distinct_attack_labels": 14,
+      "capture_days_represented": 4,
+      "co_occurring_windows_count": 3,
+      "finding": "Underlying file attack_window_crosstab.csv contains exactly 60 data rows across 57 distinct windows. 3 windows exhibit co-occurring attack channels."
+    },
+    "point_2_holdout_flows_discrepancy": {
+      "status": "VERIFIED",
+      "authoritative_campaign_holdout": 52918,
+      "window_by_window_sum_holdout": 52916,
+      "exact_difference": 2,
+      "root_cause": "Campaign-level chronological 20% tail selection vs window-by-window floor rounding (Bot loses 1 flow: 365 vs 366; Web loses 1 flow: 435 vs 436).",
+      "methodological_standard": "Addendum v2.1 Section A2 mandates campaign-level tail extraction (52,918 flows). Formula Original = Effective + Holdout holds exactly for all channels."
+    },
+    "point_3_raw_vs_deduplicated_population": {
+      "status": "VERIFIED",
+      "raw_population": 2830743,
+      "deduplicated_population": 2830540,
+      "duplicate_count": 203,
+      "benign_duplicates": 202,
+      "attack_duplicates": 1,
+      "attack_duplicate_identity": "Wednesday row 135646 (DoS Hulk, 10:46)",
+      "b2_splitting_basis": "Raw non-null population (2,830,743) used for temporal B2 splitting."
+    },
+    "point_4_dos_hulk_primary_exclusion": {
+      "status": "VERIFIED",
+      "primary_model_exposure": "STRICTLY_PROHIBITED",
+      "active_class_heads": 7,
+      "dos_hulk_head_present": false,
+      "primary_effective_training_set_size": 1062665,
+      "sensitivity_arm": "A7-H only"
+    }
+  },
+  "phase_b_lock": {
+    "status": "ACTIVE_LOCKED",
+    "requirement": "Awaiting explicit user and supervisor sign-off on D12 and D14 before initializing Phase B training."
+  }
+}

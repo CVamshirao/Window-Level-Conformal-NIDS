@@ -1,0 +1,532 @@
+[
+  {
+    "window_id": "session_07_W032",
+    "session_id": 7,
+    "window_idx": 32,
+    "start_time": "2018-02-23 20:00:15.742000",
+    "end_time": "2018-02-23 20:15:15.742000",
+    "total_flows": 3972,
+    "benign_flows": 3972,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W033",
+    "session_id": 7,
+    "window_idx": 33,
+    "start_time": "2018-02-23 20:15:15.742000",
+    "end_time": "2018-02-23 20:30:15.742000",
+    "total_flows": 4662,
+    "benign_flows": 4662,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W034",
+    "session_id": 7,
+    "window_idx": 34,
+    "start_time": "2018-02-23 20:30:15.742000",
+    "end_time": "2018-02-23 20:45:15.742000",
+    "total_flows": 4541,
+    "benign_flows": 4541,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W035",
+    "session_id": 7,
+    "window_idx": 35,
+    "start_time": "2018-02-23 20:45:15.742000",
+    "end_time": "2018-02-23 21:00:15.742000",
+    "total_flows": 4359,
+    "benign_flows": 4359,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W036",
+    "session_id": 7,
+    "window_idx": 36,
+    "start_time": "2018-02-23 21:00:15.742000",
+    "end_time": "2018-02-23 21:15:15.742000",
+    "total_flows": 3503,
+    "benign_flows": 3503,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W037",
+    "session_id": 7,
+    "window_idx": 37,
+    "start_time": "2018-02-23 21:15:15.742000",
+    "end_time": "2018-02-23 21:30:15.742000",
+    "total_flows": 3405,
+    "benign_flows": 3405,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W038",
+    "session_id": 7,
+    "window_idx": 38,
+    "start_time": "2018-02-23 21:30:15.742000",
+    "end_time": "2018-02-23 21:45:15.742000",
+    "total_flows": 261,
+    "benign_flows": 261,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W039",
+    "session_id": 7,
+    "window_idx": 39,
+    "start_time": "2018-02-23 21:45:15.742000",
+    "end_time": "2018-02-23 22:00:15.742000",
+    "total_flows": 84,
+    "benign_flows": 84,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W040",
+    "session_id": 7,
+    "window_idx": 40,
+    "start_time": "2018-02-23 22:00:15.742000",
+    "end_time": "2018-02-23 22:15:15.742000",
+    "total_flows": 20,
+    "benign_flows": 20,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W041",
+    "session_id": 7,
+    "window_idx": 41,
+    "start_time": "2018-02-23 22:15:15.742000",
+    "end_time": "2018-02-23 22:30:15.742000",
+    "total_flows": 16,
+    "benign_flows": 16,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W042",
+    "session_id": 7,
+    "window_idx": 42,
+    "start_time": "2018-02-23 22:30:15.742000",
+    "end_time": "2018-02-23 22:45:15.742000",
+    "total_flows": 18,
+    "benign_flows": 18,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_07_W043",
+    "session_id": 7,
+    "window_idx": 43,
+    "start_time": "2018-02-23 22:45:15.742000",
+    "end_time": "2018-02-23 23:00:15.742000",
+    "total_flows": 14,
+    "benign_flows": 14,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_08_W001",
+    "session_id": 8,
+    "window_idx": 1,
+    "start_time": "2018-02-27 12:25:43.459000",
+    "end_time": "2018-02-27 12:40:43.459000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_08_W004",
+    "session_id": 8,
+    "window_idx": 4,
+    "start_time": "2018-02-27 13:10:43.459000",
+    "end_time": "2018-02-27 13:25:43.459000",
+    "total_flows": 1,
+    "benign_flows": 1,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_08_W007",
+    "session_id": 8,
+    "window_idx": 7,
+    "start_time": "2018-02-27 13:55:43.459000",
+    "end_time": "2018-02-27 14:10:43.459000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_09_W001",
+    "session_id": 9,
+    "window_idx": 1,
+    "start_time": "2018-02-27 15:35:29.976000",
+    "end_time": "2018-02-27 15:50:29.976000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_09_W002",
+    "session_id": 9,
+    "window_idx": 2,
+    "start_time": "2018-02-27 15:50:29.976000",
+    "end_time": "2018-02-27 16:05:29.976000",
+    "total_flows": 3,
+    "benign_flows": 3,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_09_W003",
+    "session_id": 9,
+    "window_idx": 3,
+    "start_time": "2018-02-27 16:05:29.976000",
+    "end_time": "2018-02-27 16:20:29.976000",
+    "total_flows": 5,
+    "benign_flows": 5,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_09_W006",
+    "session_id": 9,
+    "window_idx": 6,
+    "start_time": "2018-02-27 16:50:29.976000",
+    "end_time": "2018-02-27 17:05:29.976000",
+    "total_flows": 5,
+    "benign_flows": 5,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_09_W007",
+    "session_id": 9,
+    "window_idx": 7,
+    "start_time": "2018-02-27 17:05:29.976000",
+    "end_time": "2018-02-27 17:20:29.976000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_09_W008",
+    "session_id": 9,
+    "window_idx": 8,
+    "start_time": "2018-02-27 17:20:29.976000",
+    "end_time": "2018-02-27 17:35:29.976000",
+    "total_flows": 10,
+    "benign_flows": 10,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_09_W009",
+    "session_id": 9,
+    "window_idx": 9,
+    "start_time": "2018-02-27 17:35:29.976000",
+    "end_time": "2018-02-27 17:50:29.976000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_09_W011",
+    "session_id": 9,
+    "window_idx": 11,
+    "start_time": "2018-02-27 18:05:29.976000",
+    "end_time": "2018-02-27 18:20:29.976000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_10_W001",
+    "session_id": 10,
+    "window_idx": 1,
+    "start_time": "2018-02-27 20:00:14.650000",
+    "end_time": "2018-02-27 20:15:14.650000",
+    "total_flows": 20,
+    "benign_flows": 20,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_10_W002",
+    "session_id": 10,
+    "window_idx": 2,
+    "start_time": "2018-02-27 20:15:14.650000",
+    "end_time": "2018-02-27 20:30:14.650000",
+    "total_flows": 3,
+    "benign_flows": 3,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W001",
+    "session_id": 11,
+    "window_idx": 1,
+    "start_time": "2018-02-27 22:34:12.953000",
+    "end_time": "2018-02-27 22:49:12.953000",
+    "total_flows": 1,
+    "benign_flows": 1,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W002",
+    "session_id": 11,
+    "window_idx": 2,
+    "start_time": "2018-02-27 22:49:12.953000",
+    "end_time": "2018-02-27 23:04:12.953000",
+    "total_flows": 1,
+    "benign_flows": 1,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W004",
+    "session_id": 11,
+    "window_idx": 4,
+    "start_time": "2018-02-27 23:19:12.953000",
+    "end_time": "2018-02-27 23:34:12.953000",
+    "total_flows": 3,
+    "benign_flows": 3,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W005",
+    "session_id": 11,
+    "window_idx": 5,
+    "start_time": "2018-02-27 23:34:12.953000",
+    "end_time": "2018-02-27 23:49:12.953000",
+    "total_flows": 4,
+    "benign_flows": 4,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W006",
+    "session_id": 11,
+    "window_idx": 6,
+    "start_time": "2018-02-27 23:49:12.953000",
+    "end_time": "2018-02-28 00:04:12.953000",
+    "total_flows": 6,
+    "benign_flows": 6,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W007",
+    "session_id": 11,
+    "window_idx": 7,
+    "start_time": "2018-02-28 00:04:12.953000",
+    "end_time": "2018-02-28 00:19:12.953000",
+    "total_flows": 3,
+    "benign_flows": 3,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W008",
+    "session_id": 11,
+    "window_idx": 8,
+    "start_time": "2018-02-28 00:19:12.953000",
+    "end_time": "2018-02-28 00:34:12.953000",
+    "total_flows": 10,
+    "benign_flows": 10,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W010",
+    "session_id": 11,
+    "window_idx": 10,
+    "start_time": "2018-02-28 00:49:12.953000",
+    "end_time": "2018-02-28 01:04:12.953000",
+    "total_flows": 5,
+    "benign_flows": 5,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W011",
+    "session_id": 11,
+    "window_idx": 11,
+    "start_time": "2018-02-28 01:04:12.953000",
+    "end_time": "2018-02-28 01:19:12.953000",
+    "total_flows": 4,
+    "benign_flows": 4,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W013",
+    "session_id": 11,
+    "window_idx": 13,
+    "start_time": "2018-02-28 01:34:12.953000",
+    "end_time": "2018-02-28 01:49:12.953000",
+    "total_flows": 13,
+    "benign_flows": 13,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_11_W014",
+    "session_id": 11,
+    "window_idx": 14,
+    "start_time": "2018-02-28 01:49:12.953000",
+    "end_time": "2018-02-28 02:04:12.953000",
+    "total_flows": 8,
+    "benign_flows": 8,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W001",
+    "session_id": 12,
+    "window_idx": 1,
+    "start_time": "2018-02-28 03:17:30.637000",
+    "end_time": "2018-02-28 03:32:30.637000",
+    "total_flows": 1,
+    "benign_flows": 1,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W002",
+    "session_id": 12,
+    "window_idx": 2,
+    "start_time": "2018-02-28 03:32:30.637000",
+    "end_time": "2018-02-28 03:47:30.637000",
+    "total_flows": 1,
+    "benign_flows": 1,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W003",
+    "session_id": 12,
+    "window_idx": 3,
+    "start_time": "2018-02-28 03:47:30.637000",
+    "end_time": "2018-02-28 04:02:30.637000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W005",
+    "session_id": 12,
+    "window_idx": 5,
+    "start_time": "2018-02-28 04:17:30.637000",
+    "end_time": "2018-02-28 04:32:30.637000",
+    "total_flows": 4,
+    "benign_flows": 4,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W006",
+    "session_id": 12,
+    "window_idx": 6,
+    "start_time": "2018-02-28 04:32:30.637000",
+    "end_time": "2018-02-28 04:47:30.637000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W010",
+    "session_id": 12,
+    "window_idx": 10,
+    "start_time": "2018-02-28 05:32:30.637000",
+    "end_time": "2018-02-28 05:47:30.637000",
+    "total_flows": 3,
+    "benign_flows": 3,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W013",
+    "session_id": 12,
+    "window_idx": 13,
+    "start_time": "2018-02-28 06:17:30.637000",
+    "end_time": "2018-02-28 06:32:30.637000",
+    "total_flows": 12,
+    "benign_flows": 12,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W014",
+    "session_id": 12,
+    "window_idx": 14,
+    "start_time": "2018-02-28 06:32:30.637000",
+    "end_time": "2018-02-28 06:47:30.637000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W015",
+    "session_id": 12,
+    "window_idx": 15,
+    "start_time": "2018-02-28 06:47:30.637000",
+    "end_time": "2018-02-28 07:02:30.637000",
+    "total_flows": 13,
+    "benign_flows": 13,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W016",
+    "session_id": 12,
+    "window_idx": 16,
+    "start_time": "2018-02-28 07:02:30.637000",
+    "end_time": "2018-02-28 07:17:30.637000",
+    "total_flows": 14,
+    "benign_flows": 14,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W017",
+    "session_id": 12,
+    "window_idx": 17,
+    "start_time": "2018-02-28 07:17:30.637000",
+    "end_time": "2018-02-28 07:32:30.637000",
+    "total_flows": 5,
+    "benign_flows": 5,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_12_W018",
+    "session_id": 12,
+    "window_idx": 18,
+    "start_time": "2018-02-28 07:32:30.637000",
+    "end_time": "2018-02-28 07:47:30.637000",
+    "total_flows": 8,
+    "benign_flows": 8,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_13_W001",
+    "session_id": 13,
+    "window_idx": 1,
+    "start_time": "2018-02-28 09:01:32.793000",
+    "end_time": "2018-02-28 09:16:32.793000",
+    "total_flows": 6,
+    "benign_flows": 6,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_13_W002",
+    "session_id": 13,
+    "window_idx": 2,
+    "start_time": "2018-02-28 09:16:32.793000",
+    "end_time": "2018-02-28 09:31:32.793000",
+    "total_flows": 2,
+    "benign_flows": 2,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_13_W003",
+    "session_id": 13,
+    "window_idx": 3,
+    "start_time": "2018-02-28 09:31:32.793000",
+    "end_time": "2018-02-28 09:46:32.793000",
+    "total_flows": 5,
+    "benign_flows": 5,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_13_W004",
+    "session_id": 13,
+    "window_idx": 4,
+    "start_time": "2018-02-28 09:46:32.793000",
+    "end_time": "2018-02-28 10:01:32.793000",
+    "total_flows": 1,
+    "benign_flows": 1,
+    "attack_flows": 0
+  },
+  {
+    "window_id": "session_13_W007",
+    "session_id": 13,
+    "window_idx": 7,
+    "start_time": "2018-02-28 10:31:32.793000",
+    "end_time": "2018-02-28 10:46:32.793000",
+    "total_flows": 1,
+    "benign_flows": 1,
+    "attack_flows": 0
+  }
+]

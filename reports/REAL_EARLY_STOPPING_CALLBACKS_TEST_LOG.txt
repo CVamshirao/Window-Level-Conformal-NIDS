@@ -1,0 +1,26 @@
+===========================================================================
+=== TESTING REAL EARLY STOPPING CALLBACKS (LIGHTGBM & XGBOOST) ===
+===========================================================================
+
+--- TEST 1: Class 5 (WEB) Absence Analysis ---
+When Class 5 is absent and predictions on classes [0,1,2,3,4,6] are 100% correct:
+  F1 evaluated over present classes only (6 classes): 1.0000
+  F1 evaluated explicitly over labels [0,1,2,3,4,5,6] (7 classes): 0.8571
+  Ratio (6/7): 0.8571
+[PASS] Confirmed mathematical behavior: explicit 7-class evaluation penalizes missing class by 6/7.
+
+--- TEST 2: Real LightGBM Early Stopping Callback (Patience 50) ---
+LightGBM best iteration: 18
+LightGBM best score: 0.5185
+Total boosting rounds executed: 68 (Best: 18, Stopped at 68)
+[PASS] LightGBM custom Macro-F1 early stopping verified with patience 50.
+
+--- TEST 3: Real XGBoost Early Stopping Callback (Patience 50) ---
+XGBoost best iteration: 23
+XGBoost best score: 0.4922
+[PASS] XGBoost custom Macro-F1 early stopping verified with patience 50 and maximize=True.
+
+===========================================================================
+=== ALL EARLY STOPPING CALLBACK TESTS PASSED SUCCESSFULLY ===
+===========================================================================
+

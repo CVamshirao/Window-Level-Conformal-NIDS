@@ -1,0 +1,74 @@
+feature_index,canonical_feature_name,cic_ids2017_column_name,cse_cic_ids2018_column_name,feature_category,data_type,measurement_unit,preprocessing_rule,semantic_definition
+0,Protocol,Protocol,Protocol,Header/Protocol,int64,IANA Protocol Number,None,"IP protocol identifier (e.g. 6=TCP, 17=UDP)"
+1,Flow Duration,Flow Duration,Flow Duration,Duration,float64,microseconds,None,Total elapsed duration of the flow
+2,Total Fwd Packets,Total Fwd Packets,Tot Fwd Pkts,Packet Count,float64,count,None,Total packets transmitted in forward direction
+3,Total Backward Packets,Total Backward Packets,Tot Bwd Pkts,Packet Count,float64,count,None,Total packets transmitted in backward direction
+4,Total Length of Fwd Packets,Total Length of Fwd Packets,TotLen Fwd Pkts,Byte Volume,float64,bytes,None,Total payload/packet bytes in forward direction
+5,Total Length of Bwd Packets,Total Length of Bwd Packets,TotLen Bwd Pkts,Byte Volume,float64,bytes,None,Total payload/packet bytes in backward direction
+6,Fwd Packet Length Max,Fwd Packet Length Max,Fwd Pkt Len Max,Packet Length,float64,bytes,None,Maximum forward packet length observed
+7,Fwd Packet Length Min,Fwd Packet Length Min,Fwd Pkt Len Min,Packet Length,float64,bytes,None,Minimum forward packet length observed
+8,Fwd Packet Length Mean,Fwd Packet Length Mean,Fwd Pkt Len Mean,Packet Length,float64,bytes,None,Mean forward packet length
+9,Fwd Packet Length Std,Fwd Packet Length Std,Fwd Pkt Len Std,Packet Length,float64,bytes,None,Standard deviation of forward packet length
+10,Bwd Packet Length Max,Bwd Packet Length Max,Bwd Pkt Len Max,Packet Length,float64,bytes,None,Maximum backward packet length observed
+11,Bwd Packet Length Min,Bwd Packet Length Min,Bwd Pkt Len Min,Packet Length,float64,bytes,None,Minimum backward packet length observed
+12,Bwd Packet Length Mean,Bwd Packet Length Mean,Bwd Pkt Len Mean,Packet Length,float64,bytes,None,Mean backward packet length
+13,Bwd Packet Length Std,Bwd Packet Length Std,Bwd Pkt Len Std,Packet Length,float64,bytes,None,Standard deviation of backward packet length
+14,Flow Bytes/s,Flow Bytes/s,Flow Byts/s,Throughput,float64,bytes/s,Median Imputation & 99.9th % Clip,Flow throughput in bytes per second
+15,Flow Packets/s,Flow Packets/s,Flow Pkts/s,Throughput,float64,packets/s,Median Imputation & 99.9th % Clip,Flow throughput in packets per second
+16,Flow IAT Mean,Flow IAT Mean,Flow IAT Mean,Inter-Arrival Time,float64,microseconds,None,Mean inter-arrival time between packets
+17,Flow IAT Std,Flow IAT Std,Flow IAT Std,Inter-Arrival Time,float64,microseconds,None,Standard deviation of flow inter-arrival time
+18,Flow IAT Max,Flow IAT Max,Flow IAT Max,Inter-Arrival Time,float64,microseconds,None,Maximum flow inter-arrival time
+19,Flow IAT Min,Flow IAT Min,Flow IAT Min,Inter-Arrival Time,float64,microseconds,None,Minimum flow inter-arrival time
+20,Fwd IAT Total,Fwd IAT Total,Fwd IAT Tot,Inter-Arrival Time,float64,microseconds,None,Total inter-arrival time in forward direction
+21,Fwd IAT Mean,Fwd IAT Mean,Fwd IAT Mean,Inter-Arrival Time,float64,microseconds,None,Mean inter-arrival time in forward direction
+22,Fwd IAT Std,Fwd IAT Std,Fwd IAT Std,Inter-Arrival Time,float64,microseconds,None,Standard deviation of forward IAT
+23,Fwd IAT Max,Fwd IAT Max,Fwd IAT Max,Inter-Arrival Time,float64,microseconds,None,Maximum forward IAT
+24,Fwd IAT Min,Fwd IAT Min,Fwd IAT Min,Inter-Arrival Time,float64,microseconds,None,Minimum forward IAT
+25,Bwd IAT Total,Bwd IAT Total,Bwd IAT Tot,Inter-Arrival Time,float64,microseconds,None,Total inter-arrival time in backward direction
+26,Bwd IAT Mean,Bwd IAT Mean,Bwd IAT Mean,Inter-Arrival Time,float64,microseconds,None,Mean inter-arrival time in backward direction
+27,Bwd IAT Std,Bwd IAT Std,Bwd IAT Std,Inter-Arrival Time,float64,microseconds,None,Standard deviation of backward IAT
+28,Bwd IAT Max,Bwd IAT Max,Bwd IAT Max,Inter-Arrival Time,float64,microseconds,None,Maximum backward IAT
+29,Bwd IAT Min,Bwd IAT Min,Bwd IAT Min,Inter-Arrival Time,float64,microseconds,None,Minimum backward IAT
+30,Fwd PSH Flags,Fwd PSH Flags,Fwd PSH Flags,TCP Flags,float64,count,None,Number of forward packets with PSH flag set
+31,Fwd Header Length,Fwd Header Length,Fwd Header Len,Header Length,float64,bytes,None,Total forward header length in bytes
+32,Bwd Header Length,Bwd Header Length,Bwd Header Len,Header Length,float64,bytes,None,Total backward header length in bytes
+33,Fwd Packets/s,Fwd Packets/s,Fwd Pkts/s,Throughput,float64,packets/s,None,Forward packets transmitted per second
+34,Bwd Packets/s,Bwd Packets/s,Bwd Pkts/s,Throughput,float64,packets/s,None,Backward packets transmitted per second
+35,Min Packet Length,Min Packet Length,Pkt Len Min,Packet Length,float64,bytes,None,Minimum packet length across entire flow
+36,Max Packet Length,Max Packet Length,Pkt Len Max,Packet Length,float64,bytes,None,Maximum packet length across entire flow
+37,Packet Length Mean,Packet Length Mean,Pkt Len Mean,Packet Length,float64,bytes,None,Mean packet length across entire flow
+38,Packet Length Std,Packet Length Std,Pkt Len Std,Packet Length,float64,bytes,None,Standard deviation of packet length
+39,Packet Length Variance,Packet Length Variance,Pkt Len Var,Packet Length,float64,bytes^2,None,Variance of packet length
+40,FIN Flag Count,FIN Flag Count,FIN Flag Cnt,TCP Flags,float64,count,None,Number of packets with FIN flag set
+41,SYN Flag Count,SYN Flag Count,SYN Flag Cnt,TCP Flags,float64,count,None,Number of packets with SYN flag set
+42,RST Flag Count,RST Flag Count,RST Flag Cnt,TCP Flags,float64,count,None,Number of packets with RST flag set
+43,PSH Flag Count,PSH Flag Count,PSH Flag Cnt,TCP Flags,float64,count,None,Number of packets with PSH flag set
+44,ACK Flag Count,ACK Flag Count,ACK Flag Cnt,TCP Flags,float64,count,None,Number of packets with ACK flag set
+45,URG Flag Count,URG Flag Count,URG Flag Cnt,TCP Flags,float64,count,None,Number of packets with URG flag set
+46,ECE Flag Count,ECE Flag Count,ECE Flag Cnt,TCP Flags,float64,count,None,Number of packets with ECE flag set
+47,Down/Up Ratio,Down/Up Ratio,Down/Up Ratio,Ratio,float64,ratio,None,Download to upload packet count ratio
+48,Average Packet Size,Average Packet Size,Pkt Size Avg,Packet Length,float64,bytes,None,Average packet size across flow
+49,Avg Fwd Segment Size,Avg Fwd Segment Size,Fwd Seg Size Avg,Segment Size,float64,bytes,None,Average forward segment size
+50,Avg Bwd Segment Size,Avg Bwd Segment Size,Bwd Seg Size Avg,Segment Size,float64,bytes,None,Average backward segment size
+51,Fwd Avg Bytes/Bulk,Fwd Avg Bytes/Bulk,Fwd Byts/b Avg,Bulk Statistics,float64,bytes,None,Average bytes per bulk forward
+52,Fwd Avg Packets/Bulk,Fwd Avg Packets/Bulk,Fwd Pkts/b Avg,Bulk Statistics,float64,count,None,Average packets per bulk forward
+53,Fwd Avg Bulk Rate,Fwd Avg Bulk Rate,Fwd Blk Rate Avg,Bulk Statistics,float64,rate,None,Average bulk rate forward
+54,Bwd Avg Bytes/Bulk,Bwd Avg Bytes/Bulk,Bwd Byts/b Avg,Bulk Statistics,float64,bytes,None,Average bytes per bulk backward
+55,Bwd Avg Packets/Bulk,Bwd Avg Packets/Bulk,Bwd Pkts/b Avg,Bulk Statistics,float64,count,None,Average packets per bulk backward
+56,Bwd Avg Bulk Rate,Bwd Avg Bulk Rate,Bwd Blk Rate Avg,Bulk Statistics,float64,rate,None,Average bulk rate backward
+57,Subflow Fwd Packets,Subflow Fwd Packets,Subflow Fwd Pkts,Subflow,float64,count,None,Forward subflow packet count
+58,Subflow Fwd Bytes,Subflow Fwd Bytes,Subflow Fwd Byts,Subflow,float64,bytes,None,Forward subflow byte count
+59,Subflow Bwd Packets,Subflow Bwd Packets,Subflow Bwd Pkts,Subflow,float64,count,None,Backward subflow packet count
+60,Subflow Bwd Bytes,Subflow Bwd Bytes,Subflow Bwd Byts,Subflow,float64,bytes,None,Backward subflow byte count
+61,Init_Win_bytes_forward,Init_Win_bytes_forward,Init Fwd Win Byts,TCP Window,float64,bytes,None,Initial TCP window bytes forward
+62,Init_Win_bytes_backward,Init_Win_bytes_backward,Init Bwd Win Byts,TCP Window,float64,bytes,None,Initial TCP window bytes backward
+63,act_data_pkt_fwd,act_data_pkt_fwd,Fwd Act Data Pkts,Packet Count,float64,count,None,Forward packets carrying payload data
+64,min_seg_size_forward,min_seg_size_forward,Fwd Seg Size Min,Segment Size,float64,bytes,None,Minimum segment size observed forward
+65,Active Mean,Active Mean,Active Mean,Active/Idle Time,float64,microseconds,None,Mean time flow remained active before idle
+66,Active Std,Active Std,Active Std,Active/Idle Time,float64,microseconds,None,Standard deviation of flow active time
+67,Active Max,Active Max,Active Max,Active/Idle Time,float64,microseconds,None,Maximum time flow remained active
+68,Active Min,Active Min,Active Min,Active/Idle Time,float64,microseconds,None,Minimum time flow remained active
+69,Idle Mean,Idle Mean,Idle Mean,Active/Idle Time,float64,microseconds,None,Mean idle time between bursts
+70,Idle Std,Idle Std,Idle Std,Active/Idle Time,float64,microseconds,None,Standard deviation of flow idle time
+71,Idle Max,Idle Max,Idle Max,Active/Idle Time,float64,microseconds,None,Maximum idle time between bursts
+72,Idle Min,Idle Min,Idle Min,Active/Idle Time,float64,microseconds,None,Minimum idle time between bursts

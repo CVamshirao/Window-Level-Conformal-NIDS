@@ -1,0 +1,77 @@
+{
+  "reconciliation_timestamp_utc": "2026-11-01T19:02:07.011976+00:00",
+  "dataset": "CIC-IDS2017",
+  "pipeline_stages": {
+    "stage_1_raw_source_rows": 2830743,
+    "stage_2_null_nan_inf_rows_dropped": 0,
+    "stage_3_exact_byte_duplicates_identified": 203,
+    "stage_4_deduplicated_corpus_rows": 2830540
+  },
+  "duplicate_characteristics": {
+    "total_duplicates": 203,
+    "benign_duplicates": 202,
+    "attack_duplicates": 1,
+    "attack_duplicate_detail": {
+      "file": "Wednesday-workingHours.pcap_ISCX.csv",
+      "row_index": 135646,
+      "timestamp": "5/7/2017 10:46",
+      "label": "DoS Hulk",
+      "b2_role": "TRAIN"
+    }
+  },
+  "partition_distribution_comparison": {
+    "TRAIN": {
+      "raw_flows": 1300442,
+      "duplicate_count": 39,
+      "deduplicated_flows": 1300403,
+      "benign_duplicates": 38,
+      "attack_duplicates": 1
+    },
+    "VALIDATION": {
+      "raw_flows": 77436,
+      "duplicate_count": 0,
+      "deduplicated_flows": 77436,
+      "benign_duplicates": 0,
+      "attack_duplicates": 0
+    },
+    "CALIBRATION": {
+      "raw_flows": 289371,
+      "duplicate_count": 2,
+      "deduplicated_flows": 289369,
+      "benign_duplicates": 2,
+      "attack_duplicates": 0
+    },
+    "TEST": {
+      "raw_flows": 992327,
+      "duplicate_count": 143,
+      "deduplicated_flows": 992184,
+      "benign_duplicates": 143,
+      "attack_duplicates": 0
+    },
+    "PURGE": {
+      "raw_flows": 149914,
+      "duplicate_count": 7,
+      "deduplicated_flows": 149907,
+      "benign_duplicates": 7,
+      "attack_duplicates": 0
+    },
+    "INCOMPLETE": {
+      "raw_flows": 21253,
+      "duplicate_count": 12,
+      "deduplicated_flows": 21241,
+      "benign_duplicates": 12,
+      "attack_duplicates": 0
+    },
+    "TOTAL": {
+      "raw_flows": 2830743,
+      "duplicate_count": 203,
+      "deduplicated_flows": 2830540,
+      "benign_duplicates": 202,
+      "attack_duplicates": 1
+    }
+  },
+  "b2_splitting_policy_clarification": {
+    "splitting_population": "Raw non-null population (2,830,743 flows)",
+    "methodological_justification": "B2 within-day chronological boundaries (50/10/15/25 with 3 purge windows) are established strictly in the temporal domain on the contiguous flow sequence to preserve session duration, inter-arrival times, and burst structures. Deduplication, when activated by specific model arms, operates within-partition to guarantee no temporal boundary distortion."
+  }
+}

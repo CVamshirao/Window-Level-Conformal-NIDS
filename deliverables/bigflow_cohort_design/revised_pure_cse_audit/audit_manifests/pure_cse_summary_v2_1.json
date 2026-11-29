@@ -1,0 +1,61 @@
+{
+  "manifest_version": "v2.1",
+  "cohort_name": "NF-CSE-CIC-IDS2018-v3 Pure Sub-Cohort",
+  "dataset": "BigFlow-NIDS Version 2",
+  "source_dataset": "NF-CSE-CIC-IDS2018-v3",
+  "source_purity": "100.0% pure NF-CSE-CIC-IDS2018-v3 (Zero foreign records)",
+  "discrepancy_reconciliations": {
+    "partition_50_interval_reconciliation": {
+      "interval_row_bounds": "0 to 7209",
+      "total_rows_in_interval": 7210,
+      "selected_cse_rows": 6804,
+      "foreign_unsw_nb15_rows": 406,
+      "arithmetic_identity": "6804 CSE + 406 NB15 = 7210 total rows",
+      "note_on_405": "405 was an off-by-one fencepost error (7209 - 6804 = 405 instead of 7209 - 0 + 1 - 6804 = 406)."
+    },
+    "partition_49_exact_segmentation": {
+      "total_rows": 1000000,
+      "pure_cse_prefix": "Rows 0 to 954,340 (954,341 rows, 100.0% pure CSE)",
+      "interleaved_tail": "Rows 954,341 to 999,999 (45,659 rows: 42,921 CSE, 2,738 UNSW-NB15)",
+      "total_foreign_rows_2015": 2738,
+      "total_cse_rows_strict": 997262,
+      "row_242351_status": "Row 242351 (Feb 22 2018, destination 172.31.67.50) is an authentic CSE flow. Excluded under old prefix heuristic (yielding 997,261 CSE); included under strict ground truth (yielding 997,262 CSE)."
+    },
+    "exact_integer_segment_sums": {
+      "heuristic_v2_0": {
+        "part_48": 672263,
+        "part_49_internal": 991848,
+        "part_50_internal": 6781,
+        "internal_sum": 1670892,
+        "part_49_external": 5413,
+        "part_50_external": 23,
+        "external_sum": 5436,
+        "cohort_total": 1676328,
+        "exact_difference": 5436
+      },
+      "reported_in_prompt_explanation": {
+        "preliminary_part_49_internal_reported": 991849,
+        "preliminary_sum": 1670893,
+        "preliminary_total": 1676328,
+        "difference": 5435,
+        "explanation": "1676328 - 1670893 = 5435. The 1-flow discrepancy (5435 vs 5436) arose from mixing the strict internal count for Part 49 (991,849, containing row 242351) with the heuristic cohort total (1676328, lacking row 242351)."
+      }
+    }
+  },
+  "cohort_flow_accounting": {
+    "cohort_total_flows_v2_0": 1676328,
+    "cohort_total_flows_v2_1_strict": 1676329,
+    "total_benign_flows": 1459389,
+    "total_attack_flows": 216939,
+    "total_15m_windows": 486,
+    "clean_windows_total": 307,
+    "attack_windows_total": 179,
+    "clean_calibration_pool_B": 53,
+    "order_statistic_rank_floor_met": true
+  },
+  "methodology_status": {
+    "primary_dissertation_experiment": "CIC-IDS2017 under methodology v3.2.3 (FROZEN AND UNMODIFIED)",
+    "bigflow_experiment_scope": "Empirical supplementary domain-shift study (ZERO MODEL TRAINING)",
+    "conformal_validity_qualification": "Empirical heuristic thresholding; finite-sample coverage guarantee not claimed due to demonstrated exchangeability violation."
+  }
+}

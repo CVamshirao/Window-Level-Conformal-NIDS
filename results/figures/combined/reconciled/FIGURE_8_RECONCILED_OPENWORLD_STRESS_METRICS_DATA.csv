@@ -1,0 +1,5 @@
+Stress_Campaign,Flow_Count,LightGBM_Mean_Catch_Rate_Tau_0_5,XGBoost_Mean_Catch_Rate_Tau_0_5,Random_Forest_Mean_Catch_Rate_Tau_0_5,LightGBM_Percent_Routed_BENIGN,XGBoost_Percent_Routed_BENIGN,Random_Forest_Percent_Routed_BENIGN
+Feb 20 LOIC-HTTP,576191,22.84,0.08,0.0,77.16,99.92,100.0
+Feb 21 HOIC,686012,30.08,0.0,2.36,69.92,100.0,97.64
+Feb 21 LOIC-UDP,1730,0.62,0.0,0.0,99.38,100.0,100.0
+2017 Quarantined DoS-Hulk,46214,18.05,12.72,0.1,81.95,87.28,99.9

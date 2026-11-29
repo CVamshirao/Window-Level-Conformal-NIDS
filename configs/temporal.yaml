@@ -1,0 +1,33 @@
+# Temporal Evaluation and Window Configuration
+# Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets
+# Authoritative Document: NIDS_Methodology_Final_v3.2.3.pdf
+
+temporal_evaluation:
+  window_lengths_minutes:
+    primary: 15
+    candidates: [5, 15, 30, 60]
+
+  session_reassembly:
+    key_fields: ["Source IP", "Destination IP", "Source Port", "Destination Port", "Protocol"]
+    inactivity_timeout_seconds: 60
+    assignment_rule: "first_flow_window"
+
+  purge_windows:
+    count_per_day: 3
+    positions: ["between_train_and_val", "between_val_and_cal", "between_cal_and_test"]
+    carve_policy: "carved_before_remainder_integerisation"
+
+  within_burst_holdout:
+    ratio: 0.20
+    policy: "chronological_last_20_percent_of_each_supported_training_attack_campaign"
+
+  protocols:
+    r1:
+      name: "Per-channel realised false-positive rate per window"
+      formula: "FPR_c(w) = FP_c(w) / N_benign(w)"
+    r2:
+      name: "Per-attack detection delay and window-level recall across attack bursts"
+      formula: "Recall_c = TP_windows / Total_attack_windows"
+    r3:
+      name: "Window false alarm budget coverage"
+      formula: "P(FA_w <= budget) >= 1 - delta"

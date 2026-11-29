@@ -1,0 +1,61 @@
+entry_id,attack_label,capture_day,canonical_window_id,time_interval,b2_role,number_of_flows,min_timestamp,max_timestamp,source_file
+1,FTP-Patator,Tuesday,Tuesday_W02,09:08 - 09:23,TRAIN,455,09:17:00,09:22:00,Tuesday-WorkingHours.pcap_ISCX.csv
+2,FTP-Patator,Tuesday,Tuesday_W03,09:23 - 09:38,TRAIN,1939,09:23:00,09:37:00,Tuesday-WorkingHours.pcap_ISCX.csv
+3,FTP-Patator,Tuesday,Tuesday_W04,09:38 - 09:53,TRAIN,1977,09:38:00,09:52:00,Tuesday-WorkingHours.pcap_ISCX.csv
+4,FTP-Patator,Tuesday,Tuesday_W05,09:53 - 10:08,TRAIN,1949,09:53:00,10:07:00,Tuesday-WorkingHours.pcap_ISCX.csv
+5,FTP-Patator,Tuesday,Tuesday_W06,10:08 - 10:23,TRAIN,1617,10:08:00,10:20:00,Tuesday-WorkingHours.pcap_ISCX.csv
+6,FTP-Patator,Tuesday,Tuesday_W07,10:23 - 10:38,TRAIN,1,10:30:00,10:30:00,Tuesday-WorkingHours.pcap_ISCX.csv
+7,SSH-Patator,Tuesday,Tuesday_W22,14:08 - 14:23,CAL,1308,14:09:00,14:22:00,Tuesday-WorkingHours.pcap_ISCX.csv
+8,SSH-Patator,Tuesday,Tuesday_W23,14:23 - 14:38,PURGE3,1446,14:23:00,14:37:00,Tuesday-WorkingHours.pcap_ISCX.csv
+9,SSH-Patator,Tuesday,Tuesday_W24,14:38 - 14:53,TEST,1469,14:38:00,14:52:00,Tuesday-WorkingHours.pcap_ISCX.csv
+10,SSH-Patator,Tuesday,Tuesday_W25,14:53 - 15:08,TEST,1353,14:53:00,15:07:00,Tuesday-WorkingHours.pcap_ISCX.csv
+11,SSH-Patator,Tuesday,Tuesday_W26,15:08 - 15:23,TEST,321,15:08:00,15:11:00,Tuesday-WorkingHours.pcap_ISCX.csv
+12,DoS slowloris,Wednesday,Wednesday_W02,08:57 - 09:12,TRAIN,1,09:01:00,09:01:00,Wednesday-workingHours.pcap_ISCX.csv
+13,DoS slowloris,Wednesday,Wednesday_W05,09:42 - 09:57,TRAIN,2391,09:48:00,09:56:00,Wednesday-workingHours.pcap_ISCX.csv
+14,DoS slowloris,Wednesday,Wednesday_W06,09:57 - 10:12,TRAIN,3399,09:57:00,10:11:00,Wednesday-workingHours.pcap_ISCX.csv
+15,DoS Slowhttptest,Wednesday,Wednesday_W07,10:12 - 10:27,TRAIN,4006,10:15:00,10:26:00,Wednesday-workingHours.pcap_ISCX.csv
+16,DoS Slowhttptest,Wednesday,Wednesday_W08,10:27 - 10:42,TRAIN,1493,10:27:00,10:37:00,Wednesday-workingHours.pcap_ISCX.csv
+17,DoS Hulk,Wednesday,Wednesday_W09,10:42 - 10:57,TRAIN,183317,10:43:00,10:56:00,Wednesday-workingHours.pcap_ISCX.csv
+18,DoS GoldenEye,Wednesday,Wednesday_W10,10:57 - 11:12,TRAIN,1854,11:10:00,11:11:00,Wednesday-workingHours.pcap_ISCX.csv
+19,DoS Hulk,Wednesday,Wednesday_W10,10:57 - 11:12,TRAIN,47756,10:57:00,11:07:00,Wednesday-workingHours.pcap_ISCX.csv
+20,DoS GoldenEye,Wednesday,Wednesday_W11,11:12 - 11:27,TRAIN,8439,11:12:00,11:19:00,Wednesday-workingHours.pcap_ISCX.csv
+21,DoS slowloris,Wednesday,Wednesday_W23,14:12 - 14:27,CAL,5,14:24:00,14:25:00,Wednesday-workingHours.pcap_ISCX.csv
+22,Heartbleed,Wednesday,Wednesday_W27,15:12 - 15:27,TEST,8,15:12:00,15:26:00,Wednesday-workingHours.pcap_ISCX.csv
+23,Heartbleed,Wednesday,Wednesday_W28,15:27 - 15:42,TEST,3,15:28:00,15:32:00,Wednesday-workingHours.pcap_ISCX.csv
+24,Web Attack – Brute Force,Thursday,Thursday_W02,09:14 - 09:29,TRAIN,297,09:15:00,09:28:00,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+25,Web Attack – Brute Force,Thursday,Thursday_W03,09:29 - 09:44,TRAIN,577,09:29:00,09:43:00,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+26,Web Attack – Brute Force,Thursday,Thursday_W04,09:44 - 09:59,TRAIN,587,09:44:00,09:58:00,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+27,Web Attack – Brute Force,Thursday,Thursday_W05,09:59 - 10:14,TRAIN,46,09:59:00,10:00:00,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+28,Web Attack – XSS,Thursday,Thursday_W06,10:14 - 10:29,TRAIN,434,10:15:00,10:28:00,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+29,Web Attack – Sql Injection,Thursday,Thursday_W07,10:29 - 10:44,TRAIN,21,10:40:00,10:42:00,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+30,Web Attack – XSS,Thursday,Thursday_W07,10:29 - 10:44,TRAIN,218,10:29:00,10:35:00,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+31,Infiltration,Thursday,Thursday_W22,14:14 - 14:29,CAL,3,14:19:00,14:28:00,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+32,Infiltration,Thursday,Thursday_W23,14:29 - 14:44,PURGE3,15,14:30:00,14:42:00,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+33,Infiltration,Thursday,Thursday_W25,14:59 - 15:14,TEST,4,15:04:00,15:12:00,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+34,Infiltration,Thursday,Thursday_W26,15:14 - 15:29,TEST,7,15:14:00,15:28:00,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+35,Infiltration,Thursday,Thursday_W27,15:29 - 15:44,TEST,5,15:31:00,15:41:00,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+36,Infiltration,Thursday,Thursday_W28,15:44 - 15:59,TEST,2,15:44:00,15:45:00,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+37,Bot,Friday,Friday_W03,09:29 - 09:44,TRAIN,2,09:34:00,09:35:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+38,Bot,Friday,Friday_W05,09:59 - 10:14,TRAIN,96,10:04:00,10:13:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+39,Bot,Friday,Friday_W06,10:14 - 10:29,TRAIN,196,10:14:00,10:28:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+40,Bot,Friday,Friday_W07,10:29 - 10:44,TRAIN,622,10:29:00,10:43:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+41,Bot,Friday,Friday_W08,10:44 - 10:59,TRAIN,530,10:44:00,10:58:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+42,Bot,Friday,Friday_W09,10:59 - 11:14,TRAIN,77,10:59:00,11:13:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+43,Bot,Friday,Friday_W10,11:14 - 11:29,TRAIN,65,11:15:00,11:28:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+44,Bot,Friday,Friday_W11,11:29 - 11:44,TRAIN,61,11:30:00,11:43:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+45,Bot,Friday,Friday_W12,11:44 - 11:59,TRAIN,63,11:44:00,11:58:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+46,Bot,Friday,Friday_W13,11:59 - 12:14,TRAIN,60,11:59:00,12:13:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+47,Bot,Friday,Friday_W14,12:14 - 12:29,TRAIN,61,12:14:00,12:27:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+48,Bot,Friday,Friday_W15,12:29 - 12:44,PURGE1,63,12:29:00,12:43:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+49,Bot,Friday,Friday_W16,12:44 - 12:59,VAL,63,12:44:00,12:58:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+50,Bot,Friday,Friday_W17,12:59 - 13:14,VAL,7,12:59:00,12:59:00,Friday-WorkingHours-Morning.pcap_ISCX.csv
+51,PortScan,Friday,Friday_W17,12:59 - 13:14,VAL,7,13:05:00,13:06:00,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+52,PortScan,Friday,Friday_W20,13:44 - 13:59,CAL,116,13:52:00,13:58:00,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+53,PortScan,Friday,Friday_W21,13:59 - 14:14,CAL,111,13:59:00,14:00:00,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+54,PortScan,Friday,Friday_W22,14:14 - 14:29,CAL,138,14:14:00,14:16:00,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+55,PortScan,Friday,Friday_W24,14:44 - 14:59,TEST,138493,14:51:00,14:56:00,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+56,PortScan,Friday,Friday_W25,14:59 - 15:14,TEST,11040,15:03:00,15:13:00,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+57,PortScan,Friday,Friday_W26,15:14 - 15:29,TEST,9025,15:21:00,15:23:00,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+58,DDoS,Friday,Friday_W28,15:44 - 15:59,TEST,17258,15:56:00,15:58:00,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+59,DDoS,Friday,Friday_W29,15:59 - 16:14,TEST,96721,15:59:00,16:13:00,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+60,DDoS,Friday,Friday_W30,16:14 - 16:29,TEST,14048,16:14:00,16:16:00,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv

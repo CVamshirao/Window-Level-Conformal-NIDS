@@ -1,0 +1,10 @@
+canonical_window_id,time_interval,recomputed_portscan,recomputed_ddos,other_attacks,recomputed_total_attack_flows,stale_preliminary_audit_count,delta_new_minus_stale
+Friday_W24,14:44 - 14:59,138493,0,0,138493,7651,130842
+Friday_W25,14:59 - 15:14,11040,0,0,11040,32593,-21553
+Friday_W26,15:14 - 15:29,9025,0,0,9025,34705,-25680
+Friday_W27,15:29 - 15:44,0,0,0,0,34818,-34818
+Friday_W28,15:44 - 15:59,0,17258,0,17258,25934,-8676
+Friday_W29,15:59 - 16:14,0,96721,0,96721,2,96719
+Friday_W30,16:14 - 16:29,0,14048,0,14048,0,14048
+Friday_W31,16:29 - 16:44,0,0,0,0,0,0
+Friday_W32,16:44 - 16:59,0,0,0,0,0,0

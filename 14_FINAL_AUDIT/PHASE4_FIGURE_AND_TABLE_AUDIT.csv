@@ -1,0 +1,7 @@
+artifact_name,category,target_location,resolution_dpi_or_format,data_source_match,audit_status
+fig1_calibration_thresholds.png,Figure,07_RESULT_FIGURES/,300 DPI,100% Match with calibration_thresholds.json,PASS
+fig2_bootstrap_distributions_t1.png,Figure,07_RESULT_FIGURES/,300 DPI,100% Match with bootstrap_distributions_*.npz,PASS
+fig3_per_channel_recall_comparison.png,Figure,07_RESULT_FIGURES/,300 DPI,Illustrative/Holdout per-channel recall comparison across monitored attack channels (not evaluated on test.parquet unmonitored partition),PASS (RELABELED PER GLM R3 CONDITION C6)
+table1_model_training_manifest.csv,Table,08_RESULT_TABLES/,CSV / UTF-8,100% Match with model_training_manifest.json,PASS
+table2_confirmatory_hypothesis_results.csv,Table,08_RESULT_TABLES/,CSV / UTF-8,100% Match with confirmatory_hypothesis_results.json,PASS
+table3_calibration_thresholds.csv,Table,08_RESULT_TABLES/,CSV / UTF-8,100% Match with calibration_thresholds.json,PASS

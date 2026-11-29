@@ -1,0 +1,66 @@
+================================================================================
+NIDS PHASE A — FINAL FOUR-POINT EVIDENCE CORRECTION EXECUTION LOG
+Timestamp (UTC): 2026-11-01T19:02:07.011976+00:00
+Audit Framework: NIDS_Methodology_Final_v3.2.3.pdf, Erratum E1-E8, Addendum v2.1
+Status: VERIFIED WITH CORRECTIONS
+================================================================================
+
+[POINT 1] ATTACK-WINDOW ENTRY COUNT AUDIT
+- Inspected physical file: deliverables/phase_A/attack_window_crosstab.csv
+- Physical data rows: 60 (excluding header)
+- Distinct window IDs: 57
+- Distinct attack labels: 14
+- Distinct (attack_label, window_id) combinations: 60
+- Capture days represented: 4 (Tuesday, Wednesday, Thursday, Friday)
+- Multi-attack co-occurring windows confirmed (3 instances):
+  1. Friday_W16 (VAL): Bot (7) + PortScan (7) = 14 flows
+  2. Thursday_W06 (TRAIN): Web Attack - Sql Injection (21) + Web Attack - XSS (218) = 239 flows
+  3. Wednesday_W09 (TRAIN): DoS GoldenEye (1,854) + DoS Hulk (47,756) = 49,610 flows
+- Finding: Underlying data file is exactly 60 rows. Chat transcript previously consolidated 1 row in rendering.
+
+[POINT 2] 52,918 VS 52,916 HOLDOUT DISCREPANCY RECONCILIATION
+- Recomputed within-burst 20% holdout directly from row identities across all training windows.
+- Campaign-level calculation: floor(0.20 * N_train_channel) = 52,918 flows.
+  * DoS Hulk: 46,214
+  * DoS GoldenEye: 2,058
+  * FTP-Patator: 1,587
+  * DoS slowloris: 1,158
+  * DoS Slowhttptest: 1,099
+  * Web Attacks (combined): 436
+  * Bot: 366
+- Window-by-window sum calculation: 52,916 flows.
+  * Bot lost 1 flow due to floor integerisation across 11 windows (365 vs 366).
+  * Web Attack lost 1 flow due to floor integerisation across separate sub-labels/windows (435 vs 436).
+  * Difference: 52,918 - 52,916 = 2 flows.
+- Methodological Alignment: Addendum v2.1 mandates campaign-level contiguous tail extraction.
+- Balance verification: Original training flows = Effective training flows + Holdout flows holds 100% exactly.
+
+[POINT 3] RAW VS DEDUPLICATED POPULATION RECONCILIATION
+- Raw source flows: 2,830,743
+- Exact byte duplicates identified: 203
+- Deduplicated corpus: 2,830,540
+- Duplicate composition: 202 Benign flows, 1 Attack flow (Wednesday DoS Hulk, row 135646, 10:46).
+- Partition distribution:
+  * TRAIN: 1,300,442 raw -> 39 dups (38 benign, 1 attack) -> 1,300,403 dedup
+  * VALIDATION: 77,436 raw -> 0 dups -> 77,436 dedup
+  * CALIBRATION: 289,371 raw -> 2 dups (benign) -> 289,369 dedup
+  * TEST: 992,327 raw -> 143 dups (benign) -> 992,184 dedup
+  * PURGE: 149,914 raw -> 7 dups (benign) -> 149,907 dedup
+  * INCOMPLETE: 21,253 raw -> 12 dups (benign) -> 21,241 dedup
+- Splitting Policy: B2 temporal splitting is strictly performed on the raw non-null population (2,830,743).
+
+[POINT 4] DOS HULK PRIMARY MODEL EXCLUSION VALIDATION
+- Verified configs/dataset_2017.yaml: b2_excluded_channels explicitly designates DOS-HULK as POLICY_EXCLUDED.
+- Verified src/attack_channel_support.py: EXCLUDED_BY_POLICY blocks model head and recall reporting.
+- Verified deliverables/phase_A/support_audit_B2.json: DOS-HULK status = EXCLUDED, treatment = Sensitivity A7-H only.
+- Confirmed Primary Model Class Heads (7): ['BENIGN', 'FTP-BRUTE', 'DOS-SLOWLORIS', 'DOS-SLOWHTTPTEST', 'DOS-GOLDENEYE', 'WEB', 'BOT'].
+- Zero exposure for LightGBM, XGBoost, and Random Forest in primary training.
+- Training set size quantification:
+  * With DoS Hulk (raw training partition): 1,300,442 flows (1,247,524 effective after holdout)
+  * Without DoS Hulk (primary model training): 1,069,369 raw available -> 1,062,665 effective primary training flows.
+
+[SUMMARY & LOCK VERIFICATION]
+- All four points completely resolved with mathematical precision.
+- Overall Phase A Status: VERIFIED WITH CORRECTIONS.
+- Phase B Lock: ACTIVE_LOCKED. Zero model training initiated.
+================================================================================

@@ -1,0 +1,59 @@
+{
+  "validation_timestamp_utc": "2026-11-01T19:02:07.011976+00:00",
+  "channel_name": "DOS-HULK",
+  "b2_training_partition_flows": {
+    "raw_training_flows": 231073,
+    "effective_training_flows": 184859,
+    "within_burst_holdout_flows": 46214
+  },
+  "policy_status": "EXCLUDED_BY_POLICY",
+  "primary_model_inclusion": false,
+  "registered_arm_assignment": "Sensitivity Arm A7-H only",
+  "methodological_basis": "CIC-IDS2017 DoS Hulk traffic was generated via an automated script that exhausted source ports, producing distinctive artifacts that artificially inflate classifier performance. As mandated by NIDS_Methodology_Final_v3.2.3.pdf and Addendum v2.1 (Correction 4, Section A5), DoS Hulk is excluded from all primary model training and claims.",
+  "code_and_config_evidence": [
+    {
+      "file": "configs/dataset_2017.yaml",
+      "lines": "55-57",
+      "excerpt": "b2_excluded_channels:\n  - channel: \"DOS-HULK\"\n    reason: \"Implementation defect / saturation artifact in CIC-IDS2017; excluded from primary claims; retained in A7-H sensitivity arm only\""
+    },
+    {
+      "file": "src/attack_channel_support.py",
+      "lines": "86-93, 150-165",
+      "excerpt": "if policy_exclusions and ch in policy_exclusions:\n    tier = \"EXCLUDED_BY_POLICY\"\n    head_ok = False\n    recall_ok = False\n    lim = policy_exclusions[ch]"
+    },
+    {
+      "file": "deliverables/phase_A/support_audit_B2.json",
+      "lines": "policy_excluded_channels: [\"DOS-HULK\"]",
+      "excerpt": "channel: \"DOS-HULK\", support_tier: \"POLICY_EXCLUDED\", status: \"EXCLUDED\", treatment: \"Excluded from primary claims by policy (generator defect); sensitivity A7-H only\""
+    }
+  ],
+  "primary_models_architecture": {
+    "models_evaluated": [
+      "LightGBM",
+      "XGBoost",
+      "Random Forest"
+    ],
+    "class_head_count": 7,
+    "active_class_heads": [
+      "BENIGN",
+      "FTP-BRUTE",
+      "DOS-SLOWLORIS",
+      "DOS-SLOWHTTPTEST",
+      "DOS-GOLDENEYE",
+      "WEB",
+      "BOT"
+    ],
+    "hulk_class_head_present": false
+  },
+  "training_set_size_impact": {
+    "total_b2_training_flows_raw": 1300442,
+    "benign_training_flows": 1035835,
+    "total_attack_training_flows": 264607,
+    "dos_hulk_flows": 231073,
+    "non_hulk_active_attack_flows": 33534,
+    "training_size_with_dos_hulk_raw": 1300442,
+    "training_size_with_dos_hulk_effective": 1247524,
+    "training_size_without_dos_hulk_raw_available": 1069369,
+    "training_size_without_dos_hulk_effective_primary": 1062665
+  }
+}

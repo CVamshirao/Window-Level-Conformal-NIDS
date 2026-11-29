@@ -1,0 +1,82 @@
+# Dataset Specification: CIC-IDS2017 (GeneratedLabelledFlows / TrafficLabelling)
+# Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets
+# Authoritative Document: NIDS_Methodology_Final_v3.2.3.pdf and Erratum E1-E8
+
+dataset_name: "CIC-IDS2017"
+official_url: "https://www.unb.ca/cic/datasets/ids-2017.html"
+citation: "Sharafaldin, I., Lashkari, A.H. and Ghorbani, A.A. (2018). Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization. ICISSP 2018."
+
+artefacts:
+  primary_archive: "GeneratedLabelledFlows.zip"
+  schema_crosscheck_archive: "MachineLearningCSV.zip"
+  pcap_permitted: false
+
+files:
+  - "GeneratedLabelledFlows/TrafficLabelling/Monday-WorkingHours.pcap_ISCX.csv"
+  - "GeneratedLabelledFlows/TrafficLabelling/Tuesday-WorkingHours.pcap_ISCX.csv"
+  - "GeneratedLabelledFlows/TrafficLabelling/Wednesday-workingHours.pcap_ISCX.csv"
+  - "GeneratedLabelledFlows/TrafficLabelling/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv"
+  - "GeneratedLabelledFlows/TrafficLabelling/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv"
+  - "GeneratedLabelledFlows/TrafficLabelling/Friday-WorkingHours-Morning.pcap_ISCX.csv"
+  - "GeneratedLabelledFlows/TrafficLabelling/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv"
+  - "GeneratedLabelledFlows/TrafficLabelling/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv"
+
+timestamp_column: "Timestamp"
+label_column: "Label"
+
+split_protocol_b2:
+  description: "Within-day chronological split applied independently to each of the 5 capture days"
+  train_ratio: 0.50
+  validation_ratio: 0.10
+  calibration_ratio: 0.15
+  test_ratio: 0.25 # remainder
+  purge_windows_count: 3 # carved first before integerisation
+  purge_duration_minutes: 15
+  session_timeout_seconds: 60
+  within_burst_holdout_ratio: 0.20
+  calibration_benign_only: true
+  incomplete_window_policy: "exclude_and_record"
+
+support_tiers:
+  tier_a_min: 5000
+  tier_b_min: 1000
+  tier_c_max: 999
+
+b2_primary_channels:
+  tier_a:
+    - "FTP-BRUTE"
+    - "DOS-GOLDENEYE"
+  tier_b:
+    - "DOS-SLOWLORIS"
+    - "DOS-SLOWHTTPTEST"
+    - "WEB"
+    - "BOT"
+
+b2_excluded_channels:
+  - channel: "DOS-HULK"
+    reason: "Implementation defect / saturation artifact in CIC-IDS2017; excluded from primary claims; retained in A7-H sensitivity arm only"
+  - channel: "SSH-BRUTE"
+    reason: "Zero training flows in B2 Train partition (occurs Tuesday afternoon in Cal/Test windows); Tier C alert-volume only"
+  - channel: "PORTSCAN"
+    reason: "Zero training flows in B2 Train partition (occurs Friday afternoon in Test windows); Tier C unmonitored test-only"
+  - channel: "DDOS"
+    reason: "Zero training flows in B2 Train partition (occurs Friday afternoon in Test windows); Tier C unmonitored test-only"
+  - channel: "INFILTRATION"
+    reason: "Tiny class (<100 flows), excluded everywhere"
+  - channel: "HEARTBLEED"
+    reason: "Tiny class (<100 flows), excluded everywhere"
+
+feature_handling:
+  drop_features:
+    - "Fwd Header Length.1" # duplicate column in 2017
+    - "Bwd PSH Flags"       # stuck TCP flag
+    - "Bwd URG Flags"       # stuck TCP flag
+    - "Fwd URG Flags"       # stuck TCP flag
+    - "CWE Flag Count"      # stuck TCP flag
+  identifier_columns:
+    - "Flow ID"
+    - "Source IP"
+    - "Destination IP"
+    - "Timestamp"
+  categorical_columns:
+    - "Destination Port"

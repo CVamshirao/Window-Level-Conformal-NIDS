@@ -1,0 +1,19 @@
+detector,regime,violation_rate,gate_line,status
+LightGBM,R1 (Random-Window),0.0,0.2,PASS
+LightGBM,R3 (LODO - Held Out Monday),0.0,0.1,MEASURED_AUDIT
+LightGBM,R3 (LODO - Held Out Tuesday),0.0,0.1,MEASURED_AUDIT
+LightGBM,R3 (LODO - Held Out Wednesday),0.0,0.1,MEASURED_AUDIT
+LightGBM,R3 (LODO - Held Out Thursday),0.0,0.1,MEASURED_AUDIT
+LightGBM,R3 (LODO - Held Out Friday),0.0,0.1,MEASURED_AUDIT
+XGBoost,R1 (Random-Window),0.0,0.2,PASS
+XGBoost,R3 (LODO - Held Out Monday),0.0,0.1,MEASURED_AUDIT
+XGBoost,R3 (LODO - Held Out Tuesday),0.0,0.1,MEASURED_AUDIT
+XGBoost,R3 (LODO - Held Out Wednesday),0.0,0.1,MEASURED_AUDIT
+XGBoost,R3 (LODO - Held Out Thursday),0.0,0.1,MEASURED_AUDIT
+XGBoost,R3 (LODO - Held Out Friday),0.1111,0.1,MEASURED_AUDIT
+Random Forest,R1 (Random-Window),0.0,0.2,PASS
+Random Forest,R3 (LODO - Held Out Monday),0.0,0.1,MEASURED_AUDIT
+Random Forest,R3 (LODO - Held Out Tuesday),0.0,0.1,MEASURED_AUDIT
+Random Forest,R3 (LODO - Held Out Wednesday),0.0,0.1,MEASURED_AUDIT
+Random Forest,R3 (LODO - Held Out Thursday),0.0,0.1,MEASURED_AUDIT
+Random Forest,R3 (LODO - Held Out Friday),0.0,0.1,MEASURED_AUDIT

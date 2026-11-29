@@ -1,0 +1,4 @@
+Algorithm,Six_Class_Attack_Holdout_Macro_F1_Mean,Six_Class_Attack_Holdout_Macro_F1_Std,Validation_Accuracy_Mean,Validation_Accuracy_Std
+LightGBM (CPU),0.2009,0.0556,0.9936,0.001
+XGBoost (GPU CUDA),0.7702,0.0063,0.9994,0.0
+Random Forest (CPU),0.7583,0.0014,0.9994,0.0

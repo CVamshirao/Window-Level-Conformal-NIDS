@@ -1,0 +1,29 @@
+{
+  "audit_timestamp_utc": "2026-11-01T19:28:33.109757+00:00",
+  "dataset": "CIC-IDS2017",
+  "raw_non_null_rows": 2830743,
+  "rows_containing_nan": 1358,
+  "rows_containing_inf": 2867,
+  "unique_rows_affected_by_nan_or_inf": 2867,
+  "affected_columns": [
+    "Flow Bytes/s",
+    "Flow Packets/s"
+  ],
+  "affected_column_details": {
+    "Flow Bytes/s": {
+      "nan_count": 1358,
+      "inf_count": 1509,
+      "total_non_finite": 2867
+    },
+    "Flow Packets/s": {
+      "nan_count": 0,
+      "inf_count": 2867,
+      "total_non_finite": 2867
+    }
+  },
+  "rows_excluded_due_to_nan_or_inf": 0,
+  "rows_retained_for_median_imputation": 2867,
+  "retention_percentage": 100.0,
+  "imputation_protocol": "Missing and infinite values replaced strictly by medians fitted on the TRAINING partition only (Methodology Report v2 Section 10; src/preprocessing.py lines 74-82). Zero rows excluded.",
+  "reconciliation_of_previous_statement": "The previous report statement that no null or infinite values exist in the raw non-null dataset was an imprecise reference to the exclusion of blank/corrupted flow rows (0 dropped). The numerical columns Flow Bytes/s and Flow Packets/s contain exactly 2,867 non-finite values which are retained and median-imputed without dropping any records."
+}

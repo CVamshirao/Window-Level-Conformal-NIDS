@@ -1,0 +1,10 @@
+model,configuration,seed,val_macro_f1,val_logloss,train_time_sec,best_iteration
+LightGBM,C1,2026,0.1986,0.02368,32.27,15
+LightGBM,C1,2027,0.1665,0.02651,35.06,10
+LightGBM,C1,2028,0.2498,0.02004,40.0,10
+XGBoost,C2,2026,0.1999,0.01034,149.81,93
+XGBoost,C2,2027,0.1999,0.0104,159.19,94
+XGBoost,C2,2028,0.2499,0.01034,158.56,89
+Random Forest,C3,2026,0.2498,0.04118,168.45,200
+Random Forest,C3,2027,0.1999,0.04102,153.38,200
+Random Forest,C3,2028,0.1999,0.04179,145.0,200

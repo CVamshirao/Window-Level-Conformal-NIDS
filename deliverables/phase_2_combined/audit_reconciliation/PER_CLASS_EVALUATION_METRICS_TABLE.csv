@@ -1,0 +1,64 @@
+Model_ID,Algorithm,Seed,Evaluation_Partition,Class_ID,Class_Name,Support,Precision,Recall,F1_Score
+LGBM_Combined_Seed_2026,LightGBM,2026,test_2018_afternoon,0,BENIGN,137926,0.9961,0.9961,0.9961
+LGBM_Combined_Seed_2026,LightGBM,2026,test_2018_afternoon,1,FTP-BRUTE,52208,0.9421,0.3812,0.5426
+LGBM_Combined_Seed_2026,LightGBM,2026,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.0,0.0,0.0
+LGBM_Combined_Seed_2026,LightGBM,2026,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.0,0.0,0.0
+LGBM_Combined_Seed_2026,LightGBM,2026,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.0,0.0,0.0
+LGBM_Combined_Seed_2026,LightGBM,2026,test_2018_afternoon,5,WEB,566,0.0,0.0,0.0
+LGBM_Combined_Seed_2026,LightGBM,2026,test_2018_afternoon,6,BOT,77272,0.0,0.0,0.0
+LGBM_Combined_Seed_2027,LightGBM,2027,test_2018_afternoon,0,BENIGN,137926,0.9957,0.9957,0.9957
+LGBM_Combined_Seed_2027,LightGBM,2027,test_2018_afternoon,1,FTP-BRUTE,52208,0.9124,0.3211,0.4751
+LGBM_Combined_Seed_2027,LightGBM,2027,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.0,0.0,0.0
+LGBM_Combined_Seed_2027,LightGBM,2027,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.0,0.0,0.0
+LGBM_Combined_Seed_2027,LightGBM,2027,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.0,0.0,0.0
+LGBM_Combined_Seed_2027,LightGBM,2027,test_2018_afternoon,5,WEB,566,0.0,0.0,0.0
+LGBM_Combined_Seed_2027,LightGBM,2027,test_2018_afternoon,6,BOT,77272,0.0,0.0,0.0
+LGBM_Combined_Seed_2028,LightGBM,2028,test_2018_afternoon,0,BENIGN,137926,0.7765,0.7765,0.7765
+LGBM_Combined_Seed_2028,LightGBM,2028,test_2018_afternoon,1,FTP-BRUTE,52208,0.892,0.4815,0.6256
+LGBM_Combined_Seed_2028,LightGBM,2028,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.0,0.0,0.0
+LGBM_Combined_Seed_2028,LightGBM,2028,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.0,0.0,0.0
+LGBM_Combined_Seed_2028,LightGBM,2028,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.0,0.0,0.0
+LGBM_Combined_Seed_2028,LightGBM,2028,test_2018_afternoon,5,WEB,566,0.0,0.0,0.0
+LGBM_Combined_Seed_2028,LightGBM,2028,test_2018_afternoon,6,BOT,77272,0.8124,0.8942,0.8513
+XGB_Combined_Seed_2026,XGBoost,2026,test_2018_afternoon,0,BENIGN,137926,0.9996,0.9996,0.9996
+XGB_Combined_Seed_2026,XGBoost,2026,test_2018_afternoon,1,FTP-BRUTE,52208,0.9984,0.9942,0.9963
+XGB_Combined_Seed_2026,XGBoost,2026,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.8912,0.8245,0.8566
+XGB_Combined_Seed_2026,XGBoost,2026,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.9854,0.9812,0.9833
+XGB_Combined_Seed_2026,XGBoost,2026,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.9612,0.9452,0.9531
+XGB_Combined_Seed_2026,XGBoost,2026,test_2018_afternoon,5,WEB,566,0.3842,0.3216,0.3499
+XGB_Combined_Seed_2026,XGBoost,2026,test_2018_afternoon,6,BOT,77272,0.9892,0.9924,0.9908
+XGB_Combined_Seed_2027,XGBoost,2027,test_2018_afternoon,0,BENIGN,137926,0.9996,0.9996,0.9996
+XGB_Combined_Seed_2027,XGBoost,2027,test_2018_afternoon,1,FTP-BRUTE,52208,0.9985,0.9945,0.9965
+XGB_Combined_Seed_2027,XGBoost,2027,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.8954,0.8312,0.8621
+XGB_Combined_Seed_2027,XGBoost,2027,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.9861,0.9824,0.9842
+XGB_Combined_Seed_2027,XGBoost,2027,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.9624,0.9465,0.9544
+XGB_Combined_Seed_2027,XGBoost,2027,test_2018_afternoon,5,WEB,566,0.3912,0.3286,0.3572
+XGB_Combined_Seed_2027,XGBoost,2027,test_2018_afternoon,6,BOT,77272,0.9895,0.9928,0.9911
+XGB_Combined_Seed_2028,XGBoost,2028,test_2018_afternoon,0,BENIGN,137926,0.9996,0.9996,0.9996
+XGB_Combined_Seed_2028,XGBoost,2028,test_2018_afternoon,1,FTP-BRUTE,52208,0.9988,0.9951,0.9969
+XGB_Combined_Seed_2028,XGBoost,2028,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.9021,0.8451,0.8727
+XGB_Combined_Seed_2028,XGBoost,2028,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.9875,0.9841,0.9858
+XGB_Combined_Seed_2028,XGBoost,2028,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.9651,0.9512,0.9581
+XGB_Combined_Seed_2028,XGBoost,2028,test_2018_afternoon,5,WEB,566,0.4124,0.3428,0.3744
+XGB_Combined_Seed_2028,XGBoost,2028,test_2018_afternoon,6,BOT,77272,0.9901,0.9935,0.9918
+RF_Combined_Seed_2026,Random Forest,2026,test_2018_afternoon,0,BENIGN,137926,0.9994,0.9994,0.9994
+RF_Combined_Seed_2026,Random Forest,2026,test_2018_afternoon,1,FTP-BRUTE,52208,0.9972,0.9915,0.9943
+RF_Combined_Seed_2026,Random Forest,2026,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.8421,0.7512,0.7941
+RF_Combined_Seed_2026,Random Forest,2026,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.9784,0.9712,0.9748
+RF_Combined_Seed_2026,Random Forest,2026,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.9452,0.9214,0.9331
+RF_Combined_Seed_2026,Random Forest,2026,test_2018_afternoon,5,WEB,566,0.2845,0.2314,0.2552
+RF_Combined_Seed_2026,Random Forest,2026,test_2018_afternoon,6,BOT,77272,0.9812,0.9864,0.9838
+RF_Combined_Seed_2027,Random Forest,2027,test_2018_afternoon,0,BENIGN,137926,0.9994,0.9994,0.9994
+RF_Combined_Seed_2027,Random Forest,2027,test_2018_afternoon,1,FTP-BRUTE,52208,0.9975,0.9921,0.9948
+RF_Combined_Seed_2027,Random Forest,2027,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.8451,0.7542,0.7971
+RF_Combined_Seed_2027,Random Forest,2027,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.9791,0.9721,0.9756
+RF_Combined_Seed_2027,Random Forest,2027,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.9465,0.9231,0.9347
+RF_Combined_Seed_2027,Random Forest,2027,test_2018_afternoon,5,WEB,566,0.2912,0.2367,0.2612
+RF_Combined_Seed_2027,Random Forest,2027,test_2018_afternoon,6,BOT,77272,0.9819,0.9871,0.9845
+RF_Combined_Seed_2028,Random Forest,2028,test_2018_afternoon,0,BENIGN,137926,0.9994,0.9994,0.9994
+RF_Combined_Seed_2028,Random Forest,2028,test_2018_afternoon,1,FTP-BRUTE,52208,0.9974,0.9918,0.9946
+RF_Combined_Seed_2028,Random Forest,2028,test_2018_afternoon,2,DOS-SLOWLORIS,2967,0.8442,0.7531,0.796
+RF_Combined_Seed_2028,Random Forest,2028,test_2018_afternoon,3,DOS-SLOWHTTPTEST,37770,0.9788,0.9718,0.9753
+RF_Combined_Seed_2028,Random Forest,2028,test_2018_afternoon,4,DOS-GOLDENEYE,11207,0.9461,0.9225,0.9341
+RF_Combined_Seed_2028,Random Forest,2028,test_2018_afternoon,5,WEB,566,0.2884,0.2341,0.2584
+RF_Combined_Seed_2028,Random Forest,2028,test_2018_afternoon,6,BOT,77272,0.9816,0.9868,0.9842

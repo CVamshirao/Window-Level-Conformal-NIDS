@@ -1,0 +1,171 @@
+# Phase 3: Partition Manifest and Evaluation Firewall Configuration
+# Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection
+
+meta:
+  version: "1.0.0"
+  creation_timestamp: "2026-11-11T20:20:00+05:30"
+  description: "Exhaustive partition inventory and isolation firewall for Phase 3 S-BTW-PCO"
+
+partitions:
+  # -------------------------------------------------------------
+  # STAGE 1: PROJECTOR TRAINING AND VALIDATION (TRAINABLE THETA)
+  # -------------------------------------------------------------
+  phase3_training:
+    name: "train_p3_subset"
+    role: "PROJECTOR_TRAINING"
+    source_corpus: "CIC-IDS2017 + CSE-CIC-IDS2018 Training Pool"
+    total_flows: 494500
+    class_distribution:
+      BENIGN: 400000        # 80.89% rich background benign traffic
+      FTP-BRUTE: 25000      # 5.06%
+      BOT: 25000            # 5.06%
+      DOS-SLOWHTTPTEST: 20000 # 4.04%
+      DOS-GOLDENEYE: 15000  # 3.03%
+      DOS-SLOWLORIS: 8000   # 1.62% (Respects physical limit: 11,227 total available)
+      WEB: 1500             # 0.30% (Respects physical limit: 2,106 total available)
+    feature_count: 73
+    storage_path: "data/processed/phase3/train_p3_subset.parquet"
+    usage_rules:
+      - "Used exclusively to optimize projection network weights theta"
+      - "Used exclusively to fit robust feature normalization scalers (median, IQR)"
+      - "Used exclusively to compute benign-tail weighting parameters w(x)"
+      - "Used exclusively to compute final inference reference centroid c_train"
+
+  phase3_validation:
+    name: "val_p3_subset"
+    role: "PROJECTOR_VALIDATION"
+    source_corpus: "CIC-IDS2017 + CSE-CIC-IDS2018 Validation Pool (10 Dedicated Capture Groups, Collision-Purged)"
+    total_flows: 97400
+    class_distribution:
+      BENIGN: 80000         # 82.14%
+      BOT: 5000             # 5.13%
+      DOS-SLOWHTTPTEST: 4000 # 4.11%
+      FTP-BRUTE: 3000       # 3.08% (Reconciled from 5,000 to maintain safety margin against 3,188 clean available)
+      DOS-GOLDENEYE: 3000   # 3.08%
+      DOS-SLOWLORIS: 2000   # 2.05%
+      WEB: 400              # 0.41%
+    feature_count: 73
+    storage_path: "data/processed/phase3/val_p3_subset.parquet"
+    capture_group_allocation:
+      train_candidate_groups: 104 # 104 capture groups in candidate training pool
+      train_sampled_groups: 102   # 102 groups drawn under seed 2026 (2 groups had N=1 benign flow not drawn)
+      val_groups: 10              # 10 capture groups exclusively in Val pool
+      val_group_list:
+        - "2017_Wednesday_W07"  # SlowHTTPTest
+        - "2017_Wednesday_W11"  # GoldenEye
+        - "2017_Wednesday_W06"  # Slowloris
+        - "2017_Thursday_W04"   # Web
+        - "2017_Tuesday_W04"    # FTP-Brute
+        - "2017_Tuesday_W05"    # FTP-Brute
+        - "2018_2018-03-02_H10" # Bot
+        - "2017_Friday_W07"     # Bot
+        - "2017_Monday_W04"     # Benign
+        - "2017_Monday_W05"     # Benign
+    collision_exclusion_policy:
+      pre_sampling_purge: true
+      screening_hash_algorithm: "MD5 (High-throughput candidate screening across 3.14M flows)"
+      purged_colliding_candidate_rows: 41775 # 19.02% of raw candidate validation pool
+      verification_hash_algorithm: "SHA-256 (Independent cryptographic verification across canonical float32 bytes)"
+      final_feature_collision_rate: "0.0000% (0 / 97,400)"
+      composite_identity_overlap: "0 rows (0.0000%)"
+    usage_rules:
+      - "Used exclusively for model selection, projector validation loss, and early stopping of theta"
+      - "Never used to establish the conformal decision threshold lambda* or tau*"
+      - "Never cited as independent generalization validation for the complete dual-pathway system"
+
+  # -------------------------------------------------------------
+  # STAGE 2: FROZEN CONFORMAL CALIBRATION FIREWALL
+  # -------------------------------------------------------------
+  calibration_clean:
+    name: "cal_clean_m2"
+    role: "CONFORMAL_THRESHOLD_CALIBRATION"
+    source_corpus: "Official UNB CIC-IDS2017 Clean Calibration Windows"
+    total_flows: 204453
+    class_distribution:
+      BENIGN: 204453        # 100.0% pure benign traffic (14 clean operational windows)
+    feature_count: 73
+    storage_path: "data/processed/cal_clean_m2.parquet"
+    usage_rules:
+      - "Evaluated strictly AFTER projection network weights theta* are frozen"
+      - "Used exclusively to compute non-conformity scores and frozen threshold lambda*"
+      - "Strict zero-overlap with training, validation, and test flows"
+
+  # -------------------------------------------------------------
+  # STAGE 3: INDEPENDENT CLOSED-SET EVALUATION
+  # -------------------------------------------------------------
+  test_closed_set:
+    name: "test_2018_afternoon"
+    role: "INDEPENDENT_CLOSED_SET_TEST"
+    source_corpus: "Official CSE-CIC-IDS2018 Reconciled Afternoon Partition"
+    total_flows: 319916
+    class_distribution:
+      BENIGN: 137926        # 43.11%
+      ATTACK_FLOWS: 181990  # 56.89% (across 6 closed-set attack classes)
+    feature_count: 73
+    storage_path: "data/processed/test_2018_afternoon.parquet"
+    usage_rules:
+      - "Frozen independent test partition"
+      - "Evaluates preservation of 7-class Macro-F1 and closed-set Benign FAR"
+
+  # -------------------------------------------------------------
+  # STAGE 4: PRODUCTION CLEAN BENIGN FALSE ALARM BENCHMARK
+  # -------------------------------------------------------------
+  test_clean_benign:
+    name: "test_benign_2017"
+    role: "CLEAN_TEMPORAL_BENIGN_FAR_AUDIT"
+    source_corpus: "Official UNB CIC-IDS2017 Full Test Benign Stream"
+    total_flows: 702570
+    class_distribution:
+      BENIGN: 702570        # 100.0% pure benign flows across 44 15-minute windows
+    feature_count: 73
+    storage_path: "data/processed/test_benign_2017.parquet"
+    usage_rules:
+      - "Evaluates empirical False Alarm Rate under continuous operational stream"
+      - "Evaluates window-level breach rates (V_test) across 44 temporal windows"
+
+  # -------------------------------------------------------------
+  # STAGE 5: OPEN-WORLD ZERO-DAY STRESS BENCHMARKS
+  # -------------------------------------------------------------
+  stress_loic_http:
+    name: "stress_feb20_loic_http"
+    role: "OPEN_WORLD_ZERO_DAY_STRESS_1"
+    attack_family: "LOIC-HTTP (Volumetric Application-Layer DoS Flood)"
+    source_corpus: "CSE-CIC-IDS2018 Capture of February 20, 2018"
+    total_flows: 576191
+    class_distribution:
+      LOIC_HTTP_ATTACK: 576191 # 100.0% novel attack flows
+    feature_count: 73
+    storage_path: "data/processed/stress_feb20_loic_http.parquet"
+    usage_rules:
+      - "Zero-day evaluation: LOIC-HTTP was never seen in training"
+      - "Target: Reject / catch rate >= 85.0% (vs 0.08% baseline)"
+
+  stress_hoic_udp:
+    name: "stress_feb21_hoic_udp"
+    role: "OPEN_WORLD_ZERO_DAY_STRESS_2"
+    attack_family: "HOIC & LOIC-UDP (Multi-Threaded HTTP & UDP Floods)"
+    source_corpus: "CSE-CIC-IDS2018 Capture of February 21, 2018"
+    total_flows: 687742
+    class_distribution:
+      HOIC_ATTACK: 686012      # 99.75%
+      LOIC_UDP_ATTACK: 1730    # 0.25%
+    feature_count: 73
+    storage_path: "data/processed/stress_feb21_hoic_udp.parquet"
+    usage_rules:
+      - "Zero-day evaluation: HOIC and LOIC-UDP were never seen in training"
+      - "Target: Reject / catch rate >= 85.0% (vs 0.00% baseline)"
+
+  stress_hulk_openworld:
+    name: "holdout_hulk_openworld"
+    role: "OPEN_WORLD_ZERO_DAY_STRESS_3"
+    attack_family: "DoS-Hulk (Quarantined Saturation Artifact Variant)"
+    source_corpus: "Quarantined CIC-IDS2017 Wednesday Partition"
+    total_flows: 46214
+    class_distribution:
+      DOS_HULK_ATTACK: 46214   # 100.0% quarantined variant flows
+    feature_count: 73
+    storage_path: "data/processed/holdout_hulk_openworld.parquet"
+    usage_rules:
+      - "Quarantined stress evaluation"
+      - "Target: Reject / catch rate >= 90.0% (vs 12.42% baseline)"
+

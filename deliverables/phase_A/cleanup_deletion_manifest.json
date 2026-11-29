@@ -1,0 +1,1358 @@
+{
+  "manifest_version": "1.0",
+  "timestamp_utc": "2026-11-01T13:28:51.412394Z",
+  "total_deleted_files": 150,
+  "total_deleted_bytes": 56076983,
+  "deleted_files": [
+    {
+      "deleted_file": ".pytest_cache/.gitignore",
+      "size_bytes": 37,
+      "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.332309Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/pytest_cache/.gitignore or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": ".pytest_cache/CACHEDIR.TAG",
+      "size_bytes": 191,
+      "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.332840Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/pytest_cache/CACHEDIR.TAG or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": ".pytest_cache/README.md",
+      "size_bytes": 302,
+      "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.333370Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/pytest_cache/README.md or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": ".pytest_cache/v/cache/lastfailed",
+      "size_bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.333893Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/pytest_cache/v/cache/lastfailed or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": ".pytest_cache/v/cache/nodeids",
+      "size_bytes": 4740,
+      "sha256": "bec7046a281d54a18704d32cd79ad60f152108137772ff761659fa2e1661b9c7",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.334416Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of  or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "03_Dataset_Manifests/actual_data/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv",
+      "size_bytes": 3862272,
+      "sha256": "5bbbdff534d7e0ab278697550ad938619e5becbac7d7ffdf02266d5667b22611",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.335543Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'configs/dataset_2017.yaml', 'data/manifests/dataset_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/audit_inf_nan_destport.py', 'scripts/check_file_timestamps.py', 'scripts/inspect_real_data.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of data/raw_mock_backup/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "03_Dataset_Manifests/actual_data/Friday-WorkingHours-Morning.pcap_ISCX.csv",
+      "size_bytes": 4396999,
+      "sha256": "dbb5e46bc12e1412b70a2d427b47b3ef78fd66460bedb822090297eb00fba775",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.336624Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'configs/dataset_2017.yaml', 'data/manifests/dataset_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/audit_inf_nan_destport.py', 'scripts/check_file_timestamps.py', 'scripts/inspect_real_data.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of data/raw_mock_backup/Friday-WorkingHours-Morning.pcap_ISCX.csv or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "03_Dataset_Manifests/actual_data/Monday-WorkingHours.pcap_ISCX.csv",
+      "size_bytes": 11601866,
+      "sha256": "3e8c9681ccefd56db685a0e8e355e4f1413e35d4cf51f5aa88f88a087c16c951",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.337163Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'configs/dataset_2017.yaml', 'data/audit/feature_compatibility_report.json', 'data/manifests/dataset_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/audit_inf_nan_destport.py', 'scripts/check_file_timestamps.py', 'scripts/inspect_real_data.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of data/raw_mock_backup/Monday-WorkingHours.pcap_ISCX.csv or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "03_Dataset_Manifests/actual_data/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv",
+      "size_bytes": 4910956,
+      "sha256": "77216c9f6423e61f4ceb76d17693a369f01fd37a4e1f6928e793bf180d95f2e0",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.338242Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'configs/dataset_2017.yaml', 'data/manifests/dataset_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/audit_inf_nan_destport.py', 'scripts/check_file_timestamps.py', 'scripts/inspect_real_data.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of data/raw_mock_backup/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "03_Dataset_Manifests/actual_data/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv",
+      "size_bytes": 5382267,
+      "sha256": "541ff72a89ed285b7a9210cd00fb5519c7b78d672beda7382c5d06e2c575e7e3",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.338766Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'configs/dataset_2017.yaml', 'data/manifests/dataset_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/audit_inf_nan_destport.py', 'scripts/check_file_timestamps.py', 'scripts/inspect_real_data.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of data/raw_mock_backup/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "03_Dataset_Manifests/actual_data/Tuesday-WorkingHours.pcap_ISCX.csv",
+      "size_bytes": 12670063,
+      "sha256": "42a553aefef169bb75c85fdab841128f0151b90ff868939c1c1b91dbde0c2a75",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.339831Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'configs/dataset_2017.yaml', 'data/manifests/dataset_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/audit_inf_nan_destport.py', 'scripts/check_file_timestamps.py', 'scripts/inspect_real_data.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of data/raw_mock_backup/Tuesday-WorkingHours.pcap_ISCX.csv or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "03_Dataset_Manifests/actual_data/Wednesday-workingHours.pcap_ISCX.csv",
+      "size_bytes": 12135159,
+      "sha256": "689f243ca79c3d6ef14f380c4970b934d281132a39c51c04fdd6b622cc492d38",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.340349Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'configs/dataset_2017.yaml', 'data/manifests/dataset_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/audit_inf_nan_destport.py', 'scripts/check_file_timestamps.py', 'scripts/inspect_real_data.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of data/raw_mock_backup/Wednesday-workingHours.pcap_ISCX.csv or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "03_Dataset_Manifests/dataset_manifest.json",
+      "size_bytes": 2930,
+      "sha256": "b7a10e849f36acb041f07b4dc35f7e15daa4b603aeab0cd77062bd28b09482c5",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.340873Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'PILOT_READYNESS_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/update_provenance.py', 'src/dataset_download.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of data/manifests/dataset_manifest.json or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/AI_NIDS_Training_pilot.ipynb",
+      "size_bytes": 7069,
+      "sha256": "1bc6284075cba1d3757d02aab576c43b6b8e9d73d1efdec5f549acca965b32e5",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.341789Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 06_Colab_and_Configurations/AI_NIDS_Training.ipynb or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/configs/calibration.yaml",
+      "size_bytes": 1351,
+      "sha256": "55699530c31dc30538906c69db4ddf97c4e279a96f909358f33b1b754d2083f7",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.342469Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of configs/calibration.yaml or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/configs/crossdataset.yaml",
+      "size_bytes": 1126,
+      "sha256": "0960bacd11715d9b3a9deead7166b429727f4b2b4f9077307942e645c1bfc697",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.343056Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of configs/crossdataset.yaml or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/configs/dataset_2017.yaml",
+      "size_bytes": 3435,
+      "sha256": "13020bb2a204766ad1bb8dd509a79c344bc4cc44b9422a43898bbdc8f20dba74",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.343586Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of configs/dataset_2017.yaml or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/configs/dataset_2018.yaml",
+      "size_bytes": 1117,
+      "sha256": "a6858500b94dee8c0c9a0f8a6ba0ade8e1fb905828a61d4e48d87a1e3fbc081e",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of configs/dataset_2018.yaml or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/configs/dataset_unsw.yaml",
+      "size_bytes": 1414,
+      "sha256": "2033fafe9bacece59a0a7302b4d433a977f8142566f225deea8f2c1972f53ff7",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of configs/dataset_unsw.yaml or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/configs/experiment_tier1.yaml",
+      "size_bytes": 1223,
+      "sha256": "341c656e7276339172071c8cb0de667187a83df58272c6381ce9ce0667e1c5f2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'PILOT_READYNESS_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'colab/colab_execution_guide.md', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of configs/experiment_tier1.yaml or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/configs/models.yaml",
+      "size_bytes": 1618,
+      "sha256": "4a23705f13eb2865be271bdfdc7b7d46dc03ed08e37c261744f30f22ab9636bd",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of configs/models.yaml or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/configs/temporal.yaml",
+      "size_bytes": 706,
+      "sha256": "ab33c20aebe30f8fdf941c14cde2b6271c3347c8673e623a79110c150eb7ce22",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of configs/temporal.yaml or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/pytest_cache/.gitignore",
+      "size_bytes": 37,
+      "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of .pytest_cache/.gitignore or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/pytest_cache/CACHEDIR.TAG",
+      "size_bytes": 191,
+      "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of .pytest_cache/CACHEDIR.TAG or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/pytest_cache/README.md",
+      "size_bytes": 302,
+      "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of .pytest_cache/README.md or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/pytest_cache/v/cache/lastfailed",
+      "size_bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of .pytest_cache/v/cache/lastfailed or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/pytest_cache/v/cache/nodeids",
+      "size_bytes": 2113,
+      "sha256": "a5fd4c5e662e8810d32dfbcb34e98ebf58cf2280e651de89f80d28cbb16ff853",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of  or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/requirements.txt",
+      "size_bytes": 1454,
+      "sha256": "cbb7686f43b5b5f50e020d12ccd6cc864f3b618f170dde43261cef5a5271a2ad",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'colab/colab_execution_guide.md', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of requirements.txt or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/scripts/run_phase1_feature_audit.py",
+      "size_bytes": 1998,
+      "sha256": "839093460be53165a861034c35dddfc056a355877e73b692df48054338371b21",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of scripts/run_phase1_feature_audit.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/scripts/run_phase1_resource_audit.py",
+      "size_bytes": 1915,
+      "sha256": "8a0d5879824cf73cbf3478b9ba90ea0e758a51dbbaa0b741856191ca9f6e2557",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of scripts/run_phase1_resource_audit.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/scripts/run_phase1_support_audit.py",
+      "size_bytes": 4082,
+      "sha256": "8dc122387632f9b42c677d4498446b302ef7b0f38eddbab24ec13008c3f4e9d9",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of scripts/run_phase1_support_audit.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__init__.py",
+      "size_bytes": 23,
+      "sha256": "c11fc7f5244080db978334aded65f6cd21a724a8f116977e774eb2ae804d72c6",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__init__.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/__init__.cpython-311.pyc",
+      "size_bytes": 223,
+      "sha256": "6ac70e5be493cf5832251a6f6ffa8bb70dcf5c421bd59413e0561c41f7c22314",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/__init__.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/attack_channel_support.cpython-311.pyc",
+      "size_bytes": 8849,
+      "sha256": "5074cebd69f772bcd2503a2572207626aacfbe27dcd7f7a33c3ed2dbc0b81012",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/attack_channel_support.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/budget_allocation.cpython-311.pyc",
+      "size_bytes": 8825,
+      "sha256": "eafae3792f9f514dcfc151f2f075304a875063a7d55fe5b4e6cf75f431e593b9",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/budget_allocation.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/chronological_split.cpython-311.pyc",
+      "size_bytes": 18692,
+      "sha256": "b5d89460dd79e5336b34a618a8de08af6c0bed1228f56844def0de14d0a0bdb0",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/chronological_split.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/colab_environment_check.cpython-311.pyc",
+      "size_bytes": 11537,
+      "sha256": "a9223744220306dfab0c2fa59ffc9af04679485f055707013de11edddd4b139c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/colab_environment_check.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/colab_gpu_benchmark.cpython-311.pyc",
+      "size_bytes": 10860,
+      "sha256": "d8a4980f7e0c0a2fede8adcc407a7ea68e542d9ea8fdd8aaf10aa77cd2de0b3b",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/colab_gpu_benchmark.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/conformal_calibration.cpython-311.pyc",
+      "size_bytes": 13787,
+      "sha256": "7f2438676feb4d2a3f4538ed2057c1317f168479a7579f2e95522868df7112b3",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/conformal_calibration.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/dataset_audit.cpython-311.pyc",
+      "size_bytes": 13329,
+      "sha256": "75ed7037a4503d16d472e28c4dfa1c131d2a3dea958e4b2211db4cc17bc41f13",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/dataset_audit.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/dataset_download.cpython-311.pyc",
+      "size_bytes": 15408,
+      "sha256": "a87152351fd93aa982488d260397445b11b37bdfb1ade874f16f02a52d7aa8b2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/dataset_download.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/feature_validation.cpython-311.pyc",
+      "size_bytes": 14195,
+      "sha256": "6846b74111118880c3c6e27002e8d3f86059b9e56324042432b65c2d662337c5",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/feature_validation.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/label_mapping.cpython-311.pyc",
+      "size_bytes": 4005,
+      "sha256": "9675e4fba478c6c358c64ef9d551c6b2cec98b61caeff98da3b2282ee2d10d17",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/label_mapping.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/leakage_detection.cpython-311.pyc",
+      "size_bytes": 17005,
+      "sha256": "0bd1275cebd6a3296eeb7f8b4e7e3a9053fb78f4db8f24e99d375d38de9d0cb9",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/leakage_detection.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/metrics.cpython-311.pyc",
+      "size_bytes": 9719,
+      "sha256": "d0ea287fb9d8a184cb87a4c7eec1dab7b259d856406030fdb135a03cc401796c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/metrics.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/__pycache__/preprocessing.cpython-311.pyc",
+      "size_bytes": 7992,
+      "sha256": "bc686a21dbc85fd28b34855b142f49b90d72199174b4b8df2d071a702b23976c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/__pycache__/preprocessing.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/attack_channel_support.py",
+      "size_bytes": 6771,
+      "sha256": "7c40c41ec60f05a3c9f1c61a771f5841b831058e5ea1e0fcffec887c3bbf3ba2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_phase1_support_audit.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/attack_channel_support.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/baselines.py",
+      "size_bytes": 4357,
+      "sha256": "64514f6862795e7b212e286b3178af61755fd16976e9333b0c1755d6b6cd6e0a",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/baselines.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/budget_allocation.py",
+      "size_bytes": 6748,
+      "sha256": "5f17f9724c3496868b708af3bca3954093dc484425be76eb01ad0835c645dd90",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_phase1_support_audit.py', 'tests/test_budget_allocation.py', 'tests/test_reproducibility.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/budget_allocation.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/checkpoint_manager.py",
+      "size_bytes": 5296,
+      "sha256": "0bf61e0d9f725a19311fabbcb433f19d854f3406fe565367959ced5df80367ed",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'colab/colab_execution_guide.md', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/checkpoint_manager.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/chronological_split.py",
+      "size_bytes": 12910,
+      "sha256": "698f52f1f9cdcea238f87aae18d198309b3640074b3d6b7c867953969ee9cbcc",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_real_s1_split.py', 'tests/test_leakage.py', 'tests/test_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/chronological_split.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/colab_environment_check.py",
+      "size_bytes": 7648,
+      "sha256": "a138c45669c52a16edb18193219578f425bcc07ca6c696fc6aac0eb1f217506b",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.344118Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'colab/colab_execution_guide.md', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/colab_environment_check.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/colab_gpu_benchmark.py",
+      "size_bytes": 8333,
+      "sha256": "135ddf06611123117aa210acd272d4cb0b51edde2ea979dc8bc50aa1136dc215",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.357836Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/colab_gpu_benchmark.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/colab_setup.py",
+      "size_bytes": 3424,
+      "sha256": "e5c424560917f544d4f4a494730cc2360e5f4240e71e91b9e16406a58c5ebf8c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.358913Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/colab_setup.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/conformal.py",
+      "size_bytes": 479,
+      "sha256": "3078ffb689724afba6c5ba68bf1373fb1244c791f14aec46f928706ed62c76f6",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.360853Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'src/baselines.py', 'src/conformal.py', 'tests/test_budget_allocation.py', 'tests/test_conformal.py', 'tests/test_reproducibility.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/conformal.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/conformal_calibration.py",
+      "size_bytes": 11289,
+      "sha256": "29533add0568b4dcda487eb07a4a17432ba94efcb48f0e880e5749b5d9d199fa",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.360853Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'src/baselines.py', 'src/conformal.py', 'tests/test_budget_allocation.py', 'tests/test_conformal.py', 'tests/test_reproducibility.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/conformal_calibration.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/dataset_audit.py",
+      "size_bytes": 8588,
+      "sha256": "81d29e406cf97d140200b907be120b348e1f576c5ea7bfd202bae33d18c82b35",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.360853Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_phase1_resource_audit.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/dataset_audit.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/dataset_download.py",
+      "size_bytes": 8611,
+      "sha256": "b799c8ba210770a08051b9f8014fe6c680f8338e8bf22e9b78135bbb35d481d5",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.360853Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/dataset_download.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/feature_validation.py",
+      "size_bytes": 10561,
+      "sha256": "8c8484a61f6853146737fbe7ab8cd99e51c38db3610117c9c07d48cd82d7e912",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.362863Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_phase1_feature_audit.py', 'src/preprocessing.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/feature_validation.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/label_mapping.py",
+      "size_bytes": 3088,
+      "sha256": "f0008657ffd8cfb27be80f605922c7205416484dfe5a67b0de11283b0b2a663e",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.362863Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py', 'src/preprocessing.py', 'tests/test_labels.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/label_mapping.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/leakage_detection.py",
+      "size_bytes": 12541,
+      "sha256": "0e735418457b7ab089c6e31af0f3ca3a6759b63c7b8c32e09b19167733214d3f",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.362863Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py', 'tests/test_leakage.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/leakage_detection.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/metrics.py",
+      "size_bytes": 5705,
+      "sha256": "e0b3dbebc5970fc7e9410150c9b426c45042bf2147f23c893a2aa3eb8e0e5073",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.362863Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'src/statistical_tests.py', 'tests/test_metrics.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/metrics.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/preprocessing.py",
+      "size_bytes": 4602,
+      "sha256": "66586fb109495ccb9a1fabaac8446da7d5f107bf15a80823366f3e89eef9e083",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.362863Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/preprocessing.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/score_generation.py",
+      "size_bytes": 4066,
+      "sha256": "191e8e540e9b1302429f1cf163e547e64a1baf571610231697107a51a778ea87",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.362863Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/score_generation.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/statistical_tests.py",
+      "size_bytes": 3488,
+      "sha256": "f4fb51224c75e405c3cb923bc1f42e05f34589a7ba57b875baae4a7b3c1aca52",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.364871Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/statistical_tests.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/train_lightgbm.py",
+      "size_bytes": 3091,
+      "sha256": "8b811231616a2c8defb6cc12bfd3f14df4494ff1341d98f0f7fdae205b96e4c1",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.364871Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/train_lightgbm.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/train_random_forest.py",
+      "size_bytes": 2680,
+      "sha256": "04d40bc1f00686086b3794a62dba01a2584cebf9442762ad1da9fc748b5e8c2b",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.364871Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/train_random_forest.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src/train_xgboost.py",
+      "size_bytes": 3334,
+      "sha256": "637d6b679f873e81adef76372f9252658e7a94ea3d335a199c243b505b6e740f",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.364871Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src_copy/train_xgboost.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__init__.py",
+      "size_bytes": 23,
+      "sha256": "c11fc7f5244080db978334aded65f6cd21a724a8f116977e774eb2ae804d72c6",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.366880Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__init__.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/__init__.cpython-311.pyc",
+      "size_bytes": 223,
+      "sha256": "6ac70e5be493cf5832251a6f6ffa8bb70dcf5c421bd59413e0561c41f7c22314",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.366880Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/__init__.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/attack_channel_support.cpython-311.pyc",
+      "size_bytes": 8849,
+      "sha256": "5074cebd69f772bcd2503a2572207626aacfbe27dcd7f7a33c3ed2dbc0b81012",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.366880Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/attack_channel_support.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/budget_allocation.cpython-311.pyc",
+      "size_bytes": 8825,
+      "sha256": "eafae3792f9f514dcfc151f2f075304a875063a7d55fe5b4e6cf75f431e593b9",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.366880Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/budget_allocation.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/chronological_split.cpython-311.pyc",
+      "size_bytes": 18692,
+      "sha256": "b5d89460dd79e5336b34a618a8de08af6c0bed1228f56844def0de14d0a0bdb0",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.368889Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/chronological_split.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/colab_environment_check.cpython-311.pyc",
+      "size_bytes": 11537,
+      "sha256": "a9223744220306dfab0c2fa59ffc9af04679485f055707013de11edddd4b139c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.368889Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/colab_environment_check.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/colab_gpu_benchmark.cpython-311.pyc",
+      "size_bytes": 10860,
+      "sha256": "d8a4980f7e0c0a2fede8adcc407a7ea68e542d9ea8fdd8aaf10aa77cd2de0b3b",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.368889Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/colab_gpu_benchmark.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/conformal_calibration.cpython-311.pyc",
+      "size_bytes": 13787,
+      "sha256": "7f2438676feb4d2a3f4538ed2057c1317f168479a7579f2e95522868df7112b3",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.368889Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/conformal_calibration.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/dataset_audit.cpython-311.pyc",
+      "size_bytes": 13329,
+      "sha256": "75ed7037a4503d16d472e28c4dfa1c131d2a3dea958e4b2211db4cc17bc41f13",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.370897Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/dataset_audit.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/dataset_download.cpython-311.pyc",
+      "size_bytes": 15408,
+      "sha256": "a87152351fd93aa982488d260397445b11b37bdfb1ade874f16f02a52d7aa8b2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.370897Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/dataset_download.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/feature_validation.cpython-311.pyc",
+      "size_bytes": 14195,
+      "sha256": "6846b74111118880c3c6e27002e8d3f86059b9e56324042432b65c2d662337c5",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.370897Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/feature_validation.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/label_mapping.cpython-311.pyc",
+      "size_bytes": 4005,
+      "sha256": "9675e4fba478c6c358c64ef9d551c6b2cec98b61caeff98da3b2282ee2d10d17",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.370897Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/label_mapping.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/leakage_detection.cpython-311.pyc",
+      "size_bytes": 17005,
+      "sha256": "0bd1275cebd6a3296eeb7f8b4e7e3a9053fb78f4db8f24e99d375d38de9d0cb9",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.372905Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/leakage_detection.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/metrics.cpython-311.pyc",
+      "size_bytes": 9719,
+      "sha256": "d0ea287fb9d8a184cb87a4c7eec1dab7b259d856406030fdb135a03cc401796c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.372905Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/metrics.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/__pycache__/preprocessing.cpython-311.pyc",
+      "size_bytes": 7992,
+      "sha256": "bc686a21dbc85fd28b34855b142f49b90d72199174b4b8df2d071a702b23976c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.372905Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/preprocessing.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/attack_channel_support.py",
+      "size_bytes": 6771,
+      "sha256": "7c40c41ec60f05a3c9f1c61a771f5841b831058e5ea1e0fcffec887c3bbf3ba2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.372905Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_phase1_support_audit.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/attack_channel_support.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/baselines.py",
+      "size_bytes": 4357,
+      "sha256": "64514f6862795e7b212e286b3178af61755fd16976e9333b0c1755d6b6cd6e0a",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.372905Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/baselines.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/budget_allocation.py",
+      "size_bytes": 6748,
+      "sha256": "5f17f9724c3496868b708af3bca3954093dc484425be76eb01ad0835c645dd90",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.374599Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_phase1_support_audit.py', 'tests/test_budget_allocation.py', 'tests/test_reproducibility.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/budget_allocation.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/checkpoint_manager.py",
+      "size_bytes": 5296,
+      "sha256": "0bf61e0d9f725a19311fabbcb433f19d854f3406fe565367959ced5df80367ed",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'colab/colab_execution_guide.md', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/checkpoint_manager.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/chronological_split.py",
+      "size_bytes": 12910,
+      "sha256": "698f52f1f9cdcea238f87aae18d198309b3640074b3d6b7c867953969ee9cbcc",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_real_s1_split.py', 'tests/test_leakage.py', 'tests/test_split.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/chronological_split.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/colab_environment_check.py",
+      "size_bytes": 7648,
+      "sha256": "a138c45669c52a16edb18193219578f425bcc07ca6c696fc6aac0eb1f217506b",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'colab/colab_execution_guide.md', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/colab_environment_check.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/colab_gpu_benchmark.py",
+      "size_bytes": 8333,
+      "sha256": "135ddf06611123117aa210acd272d4cb0b51edde2ea979dc8bc50aa1136dc215",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/colab_gpu_benchmark.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/colab_setup.py",
+      "size_bytes": 3424,
+      "sha256": "e5c424560917f544d4f4a494730cc2360e5f4240e71e91b9e16406a58c5ebf8c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/colab_setup.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/conformal.py",
+      "size_bytes": 479,
+      "sha256": "3078ffb689724afba6c5ba68bf1373fb1244c791f14aec46f928706ed62c76f6",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'src/baselines.py', 'src/conformal.py', 'tests/test_budget_allocation.py', 'tests/test_conformal.py', 'tests/test_reproducibility.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/conformal.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/conformal_calibration.py",
+      "size_bytes": 11289,
+      "sha256": "29533add0568b4dcda487eb07a4a17432ba94efcb48f0e880e5749b5d9d199fa",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'src/baselines.py', 'src/conformal.py', 'tests/test_budget_allocation.py', 'tests/test_conformal.py', 'tests/test_reproducibility.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/conformal_calibration.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/dataset_audit.py",
+      "size_bytes": 8588,
+      "sha256": "81d29e406cf97d140200b907be120b348e1f576c5ea7bfd202bae33d18c82b35",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_phase1_resource_audit.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/dataset_audit.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/dataset_download.py",
+      "size_bytes": 8611,
+      "sha256": "b799c8ba210770a08051b9f8014fe6c680f8338e8bf22e9b78135bbb35d481d5",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/dataset_download.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/feature_validation.py",
+      "size_bytes": 10561,
+      "sha256": "8c8484a61f6853146737fbe7ab8cd99e51c38db3610117c9c07d48cd82d7e912",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_phase1_feature_audit.py', 'src/preprocessing.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/feature_validation.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/label_mapping.py",
+      "size_bytes": 3088,
+      "sha256": "f0008657ffd8cfb27be80f605922c7205416484dfe5a67b0de11283b0b2a663e",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py', 'src/preprocessing.py', 'tests/test_labels.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/label_mapping.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/leakage_detection.py",
+      "size_bytes": 12541,
+      "sha256": "0e735418457b7ab089c6e31af0f3ca3a6759b63c7b8c32e09b19167733214d3f",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'scripts/run_real_s1_split.py', 'scripts/test_memory_split.py', 'tests/test_leakage.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/leakage_detection.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/metrics.py",
+      "size_bytes": 5705,
+      "sha256": "e0b3dbebc5970fc7e9410150c9b426c45042bf2147f23c893a2aa3eb8e0e5073",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py', 'src/statistical_tests.py', 'tests/test_metrics.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/metrics.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/preprocessing.py",
+      "size_bytes": 4602,
+      "sha256": "66586fb109495ccb9a1fabaac8446da7d5f107bf15a80823366f3e89eef9e083",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/preprocessing.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/score_generation.py",
+      "size_bytes": 4066,
+      "sha256": "191e8e540e9b1302429f1cf163e547e64a1baf571610231697107a51a778ea87",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/score_generation.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/statistical_tests.py",
+      "size_bytes": 3488,
+      "sha256": "f4fb51224c75e405c3cb923bc1f42e05f34589a7ba57b875baae4a7b3c1aca52",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/statistical_tests.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/train_lightgbm.py",
+      "size_bytes": 3091,
+      "sha256": "8b811231616a2c8defb6cc12bfd3f14df4494ff1341d98f0f7fdae205b96e4c1",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/train_lightgbm.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/train_random_forest.py",
+      "size_bytes": 2680,
+      "sha256": "04d40bc1f00686086b3794a62dba01a2584cebf9442762ad1da9fc748b5e8c2b",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/train_random_forest.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/src_copy/train_xgboost.py",
+      "size_bytes": 3334,
+      "sha256": "637d6b679f873e81adef76372f9252658e7a94ea3d335a199c243b505b6e740f",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/train_xgboost.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__init__.py",
+      "size_bytes": 26,
+      "sha256": "b65da942a639ff31cc3eadda4d99c6b517f15124d3ef81cedd690d525685d1a2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__init__.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__pycache__/__init__.cpython-311.pyc",
+      "size_bytes": 228,
+      "sha256": "66fa22f4bffd0df84421b04713ccbe74a640397553106733cbd4794280fbf7b2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__pycache__/__init__.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__pycache__/test_budget_allocation.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 23138,
+      "sha256": "b664de15d0be80d4bd4636749350b366193e2c48ad4b419e63262ef0204da352",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__pycache__/test_budget_allocation.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__pycache__/test_conformal.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 35487,
+      "sha256": "205dce02dca2b0a6f4502593628270db18f4245d98e600c420dad5a66714b271",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__pycache__/test_conformal.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__pycache__/test_labels.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 8606,
+      "sha256": "f6783928b806760ae9ca991c092c0c4402894056d16d0169766a782c6fcbf218",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__pycache__/test_labels.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__pycache__/test_leakage.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 24283,
+      "sha256": "86a607f82123ec7667b99198ca727f8a0dc5d99a16e397473994f741ac691369",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__pycache__/test_leakage.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__pycache__/test_metrics.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 15889,
+      "sha256": "ebdc2c60c2a6882d010e0dfaf3046c0d4542cd4ab925284365261761f82c34cd",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__pycache__/test_metrics.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__pycache__/test_reproducibility.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 9527,
+      "sha256": "c06df5d15e85298c7c4ff17db85bcffc50e81ffb8be447b302e776083e521cae",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__pycache__/test_reproducibility.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/__pycache__/test_split.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 15015,
+      "sha256": "9d442ea9bd73fa552d54ed49f9895855f489fbcd40343805137581052c94c54a",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/__pycache__/test_split.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/test_budget_allocation.py",
+      "size_bytes": 5604,
+      "sha256": "04434063587a4b20fde4417af9daada99bdc8e6b8586a74d58f7a0124947b50c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/test_budget_allocation.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/test_conformal.py",
+      "size_bytes": 9923,
+      "sha256": "2c6611711517d30e483627c3380596e64c466cf75e89c5dcd0a4a29e44fe0424",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/test_conformal.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/test_labels.py",
+      "size_bytes": 2635,
+      "sha256": "b5b0e522acc69b91699a48e4175196d44e5f401cbef40f88b7166a3507fc965c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/test_labels.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/test_leakage.py",
+      "size_bytes": 9993,
+      "sha256": "c2f4f4920dfefda17b6377affecdc7ff82afbd702eec9dee615560450863ce4f",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/test_leakage.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/test_metrics.py",
+      "size_bytes": 3306,
+      "sha256": "30cf77f61794a93e8bd5795746dba6e82dd097aa8e1c32a9b27ca0c4c9899358",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/test_metrics.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/test_reproducibility.py",
+      "size_bytes": 3709,
+      "sha256": "caaf94eb880882ade498cea709e1a6f681fe13023eabf77e277caf44c5dfe7c1",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/test_reproducibility.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "04_Source_Code/tests/test_split.py",
+      "size_bytes": 5799,
+      "sha256": "581aee6f7a428947657a97e8ef0a8487c85dc3ede0d42c2d7253a89b42a93062",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of tests/test_split.py or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "05_Test_Logs/colab_benchmark_results.json",
+      "size_bytes": 1184,
+      "sha256": "7dc00aea6981cf02bd0da92d65d06dcfb22363c474d97eddac73b5a9f459334d",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'repository_inventory_before_cleanup.csv', 'src/colab_gpu_benchmark.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of logs/colab_benchmark_results.json or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "05_Test_Logs/colab_env_report.json",
+      "size_bytes": 990,
+      "sha256": "ee1ae959533dea14f134c29e3429a0e8ac98b1e76385bcf25aecd9f0b5ccb79a",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['AI_NIDS_Training.ipynb', 'PHASE1_VALIDATION_REPORT.md', 'cleanup_candidate_manifest.json', 'colab/AI_NIDS_Training.ipynb', 'colab/colab_execution_guide.md', 'repository_inventory_before_cleanup.csv', 'src/colab_environment_check.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of logs/colab_env_report.json or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "06_Colab_and_Configurations/AI_NIDS_Training.ipynb",
+      "size_bytes": 7069,
+      "sha256": "1bc6284075cba1d3757d02aab576c43b6b8e9d73d1efdec5f549acca965b32e5",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'PILOT_READYNESS_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'colab/colab_execution_guide.md', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/AI_NIDS_Training_pilot.ipynb or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "06_Colab_and_Configurations/colab_execution_guide.md",
+      "size_bytes": 4865,
+      "sha256": "4c8fd6fa05355b6b8c9435798d001c187321231ee39637aa2d5c6ebcd8800197",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.375610Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['PHASE1_VALIDATION_REPORT.md', 'README.md', 'cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of colab/colab_execution_guide.md or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "scripts/__pycache__/test_freellmapi_models.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 2604,
+      "sha256": "d4522bbfa36a0514a5a30a1a7229b8d689edbdbecdd043854fc1dbb63f35aa08",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.391479Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of  or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "scripts/__pycache__/test_memory_split.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 16255,
+      "sha256": "26d9528d159f87412cb0c469ebb6b593738769ac1ac086186f5dc2d3740242be",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of  or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "scripts/test_freellmapi_models.py",
+      "size_bytes": 1071,
+      "sha256": "2f9b01254222649884a1e0eb526e2691fd1a49e78e4198d7d1397234770223e6",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv', 'scripts/build_repository_inventory.py']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of  or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/__init__.cpython-311.pyc",
+      "size_bytes": 223,
+      "sha256": "6ac70e5be493cf5832251a6f6ffa8bb70dcf5c421bd59413e0561c41f7c22314",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/__init__.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/attack_channel_support.cpython-311.pyc",
+      "size_bytes": 8849,
+      "sha256": "5074cebd69f772bcd2503a2572207626aacfbe27dcd7f7a33c3ed2dbc0b81012",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/attack_channel_support.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/budget_allocation.cpython-311.pyc",
+      "size_bytes": 8825,
+      "sha256": "eafae3792f9f514dcfc151f2f075304a875063a7d55fe5b4e6cf75f431e593b9",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/budget_allocation.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/chronological_split.cpython-311.pyc",
+      "size_bytes": 18760,
+      "sha256": "8df4962984cc8a2a42a6a74a427f554fe46d532f23a1a41b4c56f3e5a7ed4066",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of  or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/colab_environment_check.cpython-311.pyc",
+      "size_bytes": 11537,
+      "sha256": "a9223744220306dfab0c2fa59ffc9af04679485f055707013de11edddd4b139c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/colab_environment_check.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/colab_gpu_benchmark.cpython-311.pyc",
+      "size_bytes": 10860,
+      "sha256": "d8a4980f7e0c0a2fede8adcc407a7ea68e542d9ea8fdd8aaf10aa77cd2de0b3b",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/colab_gpu_benchmark.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/conformal_calibration.cpython-311.pyc",
+      "size_bytes": 13787,
+      "sha256": "7f2438676feb4d2a3f4538ed2057c1317f168479a7579f2e95522868df7112b3",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/conformal_calibration.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/dataset_audit.cpython-311.pyc",
+      "size_bytes": 13329,
+      "sha256": "75ed7037a4503d16d472e28c4dfa1c131d2a3dea958e4b2211db4cc17bc41f13",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/dataset_audit.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/dataset_download.cpython-311.pyc",
+      "size_bytes": 15408,
+      "sha256": "a87152351fd93aa982488d260397445b11b37bdfb1ade874f16f02a52d7aa8b2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/dataset_download.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/feature_validation.cpython-311.pyc",
+      "size_bytes": 14195,
+      "sha256": "6846b74111118880c3c6e27002e8d3f86059b9e56324042432b65c2d662337c5",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/feature_validation.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/label_mapping.cpython-311.pyc",
+      "size_bytes": 4005,
+      "sha256": "9675e4fba478c6c358c64ef9d551c6b2cec98b61caeff98da3b2282ee2d10d17",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/label_mapping.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/leakage_detection.cpython-311.pyc",
+      "size_bytes": 17060,
+      "sha256": "6bac445f37d5757b86b11193bb7dfdf75cfbf3bdab15556345c52a5216294906",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of  or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/metrics.cpython-311.pyc",
+      "size_bytes": 9719,
+      "sha256": "d0ea287fb9d8a184cb87a4c7eec1dab7b259d856406030fdb135a03cc401796c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/metrics.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "src/__pycache__/preprocessing.cpython-311.pyc",
+      "size_bytes": 7992,
+      "sha256": "bc686a21dbc85fd28b34855b142f49b90d72199174b4b8df2d071a702b23976c",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/src/__pycache__/preprocessing.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "tests/__pycache__/__init__.cpython-311.pyc",
+      "size_bytes": 228,
+      "sha256": "66fa22f4bffd0df84421b04713ccbe74a640397553106733cbd4794280fbf7b2",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/tests/__pycache__/__init__.cpython-311.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "tests/__pycache__/test_budget_allocation.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 23138,
+      "sha256": "b664de15d0be80d4bd4636749350b366193e2c48ad4b419e63262ef0204da352",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/tests/__pycache__/test_budget_allocation.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "tests/__pycache__/test_conformal.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 35487,
+      "sha256": "205dce02dca2b0a6f4502593628270db18f4245d98e600c420dad5a66714b271",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/tests/__pycache__/test_conformal.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "tests/__pycache__/test_labels.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 8606,
+      "sha256": "f6783928b806760ae9ca991c092c0c4402894056d16d0169766a782c6fcbf218",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/tests/__pycache__/test_labels.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "tests/__pycache__/test_leakage.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 24283,
+      "sha256": "86a607f82123ec7667b99198ca727f8a0dc5d99a16e397473994f741ac691369",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/tests/__pycache__/test_leakage.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "tests/__pycache__/test_metrics.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 15889,
+      "sha256": "ebdc2c60c2a6882d010e0dfaf3046c0d4542cd4ab925284365261761f82c34cd",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/tests/__pycache__/test_metrics.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "tests/__pycache__/test_reproducibility.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 9527,
+      "sha256": "c06df5d15e85298c7c4ff17db85bcffc50e81ffb8be447b302e776083e521cae",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/tests/__pycache__/test_reproducibility.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    },
+    {
+      "deleted_file": "tests/__pycache__/test_split.cpython-311-pytest-9.2.0.pyc",
+      "size_bytes": 15015,
+      "sha256": "9d442ea9bd73fa552d54ed49f9895855f489fbcd40343805137581052c94c54a",
+      "deletion_timestamp_utc": "2026-11-01T13:28:51.392300Z",
+      "check1_status": "PASSED: Verified redundant export or cache artifact",
+      "check2_status": "FAILED: Referenced by ['cleanup_candidate_manifest.json', 'repository_inventory_before_cleanup.csv']",
+      "check3_status": "PASSED: Recoverable copy exists (Duplicate of 04_Source_Code/tests/__pycache__/test_split.cpython-311-pytest-9.2.0.pyc or preserved in NIDS_GLM_FINAL_REVIEW_PACKAGE.zip)"
+    }
+  ]
+}

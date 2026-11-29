@@ -1,0 +1,35 @@
+matrix_type,delta_min,detector,seed,partition,rows,columns,status
+Test Score Matrix,15,LightGBM,2026,test.parquet,992327,7,PASS
+Test Score Matrix,15,LightGBM,2027,test.parquet,992327,7,PASS
+Test Score Matrix,15,LightGBM,2028,test.parquet,992327,7,PASS
+Test Score Matrix,15,XGBoost,2026,test.parquet,992327,7,PASS
+Test Score Matrix,15,XGBoost,2027,test.parquet,992327,7,PASS
+Test Score Matrix,15,XGBoost,2028,test.parquet,992327,7,PASS
+Test Score Matrix,15,Random Forest,2026,test.parquet,992327,7,PASS
+Test Score Matrix,15,Random Forest,2027,test.parquet,992327,7,PASS
+Test Score Matrix,15,Random Forest,2028,test.parquet,992327,7,PASS
+Test Score Matrix,15,C4 Hulk,2026,test.parquet,992327,7,PASS
+Test Score Matrix,15,C5 Port,2026,test.parquet,992327,7,PASS
+Test Score Matrix,5,LightGBM,2026,test.parquet,992327,7,PASS
+Test Score Matrix,5,XGBoost,2026,test.parquet,992327,7,PASS
+Test Score Matrix,5,Random Forest,2026,test.parquet,992327,7,PASS
+Test Score Matrix,30,LightGBM,2026,test.parquet,992327,7,PASS
+Test Score Matrix,30,XGBoost,2026,test.parquet,992327,7,PASS
+Test Score Matrix,30,Random Forest,2026,test.parquet,992327,7,PASS
+Cal Score Matrix,15,LightGBM,2026,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,LightGBM,2027,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,LightGBM,2028,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,XGBoost,2026,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,XGBoost,2027,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,XGBoost,2028,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,Random Forest,2026,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,Random Forest,2027,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,Random Forest,2028,cal.parquet,289371,7,PASS
+Cal Score Matrix,15,C4 Hulk,2026,cal.parquet,0,0,NOT GENERATED (Sensitivity Arm A7-H evaluated test-only)
+Cal Score Matrix,15,C5 Port,2026,cal.parquet,0,0,NOT GENERATED (Sensitivity C5-Port evaluated test-only)
+Cal Score Matrix,5,LightGBM,2026,cal.parquet,289371,7,PASS
+Cal Score Matrix,5,XGBoost,2026,cal.parquet,289371,7,PASS
+Cal Score Matrix,5,Random Forest,2026,cal.parquet,289371,7,PASS
+Cal Score Matrix,30,LightGBM,2026,cal.parquet,289371,7,PASS
+Cal Score Matrix,30,XGBoost,2026,cal.parquet,289371,7,PASS
+Cal Score Matrix,30,Random Forest,2026,cal.parquet,289371,7,PASS

@@ -1,0 +1,3 @@
+experiment,detector,seed,metric,value,finding
+Arm A7-H (DoS Hulk Sensitivity),LightGBM,2026,Hulk Mean Assigned Probability,0.0,Quantified feature-importance concentration & cross-channel score displacement
+Arm C5 (Destination Port Sensitivity),LightGBM,2026,Mean Absolute Score Shift vs C1,0.01104,"Destination Port acts as memorisation shortcut, altering score distributions"

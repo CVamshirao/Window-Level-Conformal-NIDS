@@ -1,0 +1,305 @@
+{
+  "attack_rows": [
+    {
+      "label": "Bot",
+      "raw_total": 1966,
+      "train": 1833,
+      "val": 70,
+      "cal": 0,
+      "test": 0,
+      "purge": 63,
+      "incomplete": 0,
+      "holdout_nested": 366,
+      "effective_train": 1467
+    },
+    {
+      "label": "DDoS",
+      "raw_total": 128027,
+      "train": 0,
+      "val": 0,
+      "cal": 0,
+      "test": 128027,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 0,
+      "effective_train": 0
+    },
+    {
+      "label": "DoS GoldenEye",
+      "raw_total": 10293,
+      "train": 10293,
+      "val": 0,
+      "cal": 0,
+      "test": 0,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 2058,
+      "effective_train": 8235
+    },
+    {
+      "label": "DoS Hulk",
+      "raw_total": 231073,
+      "train": 231073,
+      "val": 0,
+      "cal": 0,
+      "test": 0,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 46214,
+      "effective_train": 184859
+    },
+    {
+      "label": "DoS Slowhttptest",
+      "raw_total": 5499,
+      "train": 5499,
+      "val": 0,
+      "cal": 0,
+      "test": 0,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 1099,
+      "effective_train": 4400
+    },
+    {
+      "label": "DoS slowloris",
+      "raw_total": 5796,
+      "train": 5791,
+      "val": 0,
+      "cal": 5,
+      "test": 0,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 1158,
+      "effective_train": 4633
+    },
+    {
+      "label": "FTP-Patator",
+      "raw_total": 7938,
+      "train": 7938,
+      "val": 0,
+      "cal": 0,
+      "test": 0,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 1587,
+      "effective_train": 6351
+    },
+    {
+      "label": "Heartbleed",
+      "raw_total": 11,
+      "train": 0,
+      "val": 0,
+      "cal": 0,
+      "test": 11,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 0,
+      "effective_train": 0
+    },
+    {
+      "label": "Infiltration",
+      "raw_total": 36,
+      "train": 0,
+      "val": 0,
+      "cal": 3,
+      "test": 18,
+      "purge": 15,
+      "incomplete": 0,
+      "holdout_nested": 0,
+      "effective_train": 0
+    },
+    {
+      "label": "PortScan",
+      "raw_total": 158930,
+      "train": 0,
+      "val": 7,
+      "cal": 365,
+      "test": 158558,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 0,
+      "effective_train": 0
+    },
+    {
+      "label": "SSH-Patator",
+      "raw_total": 5897,
+      "train": 0,
+      "val": 0,
+      "cal": 1308,
+      "test": 3143,
+      "purge": 1446,
+      "incomplete": 0,
+      "holdout_nested": 0,
+      "effective_train": 0
+    },
+    {
+      "label": "Web Attack - Brute Force",
+      "raw_total": 1507,
+      "train": 1507,
+      "val": 0,
+      "cal": 0,
+      "test": 0,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 301,
+      "effective_train": 1206
+    },
+    {
+      "label": "Web Attack - Sql Injection",
+      "raw_total": 21,
+      "train": 21,
+      "val": 0,
+      "cal": 0,
+      "test": 0,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 4,
+      "effective_train": 17
+    },
+    {
+      "label": "Web Attack - XSS",
+      "raw_total": 652,
+      "train": 652,
+      "val": 0,
+      "cal": 0,
+      "test": 0,
+      "purge": 0,
+      "incomplete": 0,
+      "holdout_nested": 130,
+      "effective_train": 522
+    }
+  ],
+  "attack_windows": {
+    "FTP-Patator": {
+      "Tuesday_W06_TRAIN": 1,
+      "Tuesday_W05_TRAIN": 1617,
+      "Tuesday_W04_TRAIN": 1949,
+      "Tuesday_W03_TRAIN": 1977,
+      "Tuesday_W02_TRAIN": 1939,
+      "Tuesday_W01_TRAIN": 455
+    },
+    "SSH-Patator": {
+      "Tuesday_W25_TEST": 321,
+      "Tuesday_W24_TEST": 1353,
+      "Tuesday_W23_TEST": 1469,
+      "Tuesday_W22_PURGE3": 1446,
+      "Tuesday_W21_CAL": 1308
+    },
+    "DoS slowloris": {
+      "Wednesday_W22_CAL": 5,
+      "Wednesday_W01_TRAIN": 1,
+      "Wednesday_W04_TRAIN": 2391,
+      "Wednesday_W05_TRAIN": 3399
+    },
+    "DoS Slowhttptest": {
+      "Wednesday_W06_TRAIN": 4006,
+      "Wednesday_W07_TRAIN": 1493
+    },
+    "DoS Hulk": {
+      "Wednesday_W08_TRAIN": 183317,
+      "Wednesday_W09_TRAIN": 47756
+    },
+    "DoS GoldenEye": {
+      "Wednesday_W09_TRAIN": 1854,
+      "Wednesday_W10_TRAIN": 8439
+    },
+    "Heartbleed": {
+      "Wednesday_W26_TEST": 8,
+      "Wednesday_W27_TEST": 3
+    },
+    "Web Attack - Brute Force": {
+      "Thursday_W01_TRAIN": 297,
+      "Thursday_W02_TRAIN": 577,
+      "Thursday_W03_TRAIN": 587,
+      "Thursday_W04_TRAIN": 46
+    },
+    "Web Attack - XSS": {
+      "Thursday_W05_TRAIN": 434,
+      "Thursday_W06_TRAIN": 218
+    },
+    "Web Attack - Sql Injection": {
+      "Thursday_W06_TRAIN": 21
+    },
+    "Infiltration": {
+      "Thursday_W21_CAL": 3,
+      "Thursday_W22_PURGE3": 15,
+      "Thursday_W24_TEST": 4,
+      "Thursday_W25_TEST": 7,
+      "Thursday_W26_TEST": 5,
+      "Thursday_W27_TEST": 2
+    },
+    "Bot": {
+      "Friday_W02_TRAIN": 2,
+      "Friday_W04_TRAIN": 96,
+      "Friday_W05_TRAIN": 196,
+      "Friday_W06_TRAIN": 622,
+      "Friday_W07_TRAIN": 530,
+      "Friday_W08_TRAIN": 77,
+      "Friday_W09_TRAIN": 65,
+      "Friday_W10_TRAIN": 61,
+      "Friday_W11_TRAIN": 63,
+      "Friday_W12_TRAIN": 60,
+      "Friday_W13_TRAIN": 61,
+      "Friday_W14_PURGE1": 63,
+      "Friday_W15_VAL": 63,
+      "Friday_W16_VAL": 7
+    },
+    "PortScan": {
+      "Friday_W16_VAL": 7,
+      "Friday_W19_CAL": 116,
+      "Friday_W20_CAL": 111,
+      "Friday_W21_CAL": 138,
+      "Friday_W23_TEST": 138493,
+      "Friday_W24_TEST": 11040,
+      "Friday_W25_TEST": 9025
+    },
+    "DDoS": {
+      "Friday_W27_TEST": 17258,
+      "Friday_W28_TEST": 96721,
+      "Friday_W29_TEST": 14048
+    }
+  },
+  "benign_roles": {
+    "TRAIN": 1035835,
+    "PURGE_1": 23819,
+    "VALIDATION": 77359,
+    "PURGE_2": 53452,
+    "CALIBRATION": 287690,
+    "PURGE_3": 71119,
+    "TEST": 702570,
+    "INCOMPLETE": 21253
+  },
+  "grand_totals": {
+    "attack_total": 557646,
+    "benign_total": 2273097,
+    "corpus_total": 2830743
+  },
+  "friday_test_reconciliation": {
+    "previous_total": 135703,
+    "recomputed_total": 286585,
+    "difference": 150882,
+    "portscan_test_flows": 158558,
+    "ddos_test_flows": 128027,
+    "root_causes": [
+      "Total omission of Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv (128,027 flows)",
+      "Inaccurate smoothing and truncation of PortScan burst (138,493 flows concentrated in W23)"
+    ]
+  },
+  "thursday_infiltration_reconciliation": {
+    "previous_test_claim": 33,
+    "authoritative_total": 36,
+    "calibration_flows_w21": 3,
+    "purge3_flows_w22": 15,
+    "test_flows_w24_w27": 18,
+    "explanation": "Previous audit lumped Purge 3 (15 flows) into Test (18 flows), claiming 33 test flows. Protocol B2 strictly separates Purge 3 as non-evaluative buffer."
+  },
+  "dos_hulk_policy_status": {
+    "total_flows": 231073,
+    "train_flows": 231073,
+    "effective_train": 184859,
+    "nested_holdout": 46214,
+    "support_tier": "POLICY_EXCLUDED",
+    "status": "EXCLUDED_FROM_PRIMARY",
+    "policy": "Excluded from primary claims and primary model heads due to generator defect in CIC-IDS2017; retained exclusively for sensitivity experiment Arm A7-H."
+  }
+}

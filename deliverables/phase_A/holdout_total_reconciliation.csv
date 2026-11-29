@@ -1,0 +1,8 @@
+attack_channel,original_training_rows,campaign_holdout,effective_training,sum_of_window_level_holdouts,reconciliation_difference,support_tier,primary_status
+FTP-Patator,7938,1587,6351,1585,2,TIER_A,ACTIVE
+DoS slowloris,5791,1158,4633,1157,1,TIER_B,ACTIVE
+DoS Slowhttptest,5499,1099,4400,1099,0,TIER_B,ACTIVE
+DoS Hulk,231073,46214,184859,46214,0,POLICY_EXCLUDED,SENSITIVITY_A7H_ONLY
+DoS GoldenEye,10293,2058,8235,2057,1,TIER_A,ACTIVE
+Web Attack (Combined),2180,436,1744,433,3,TIER_B,ACTIVE (as WEB)
+Bot,1833,366,1467,364,2,TIER_B,ACTIVE

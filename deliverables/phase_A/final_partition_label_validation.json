@@ -1,0 +1,86 @@
+{
+  "audit_timestamp_utc": "2026-11-02T02:05:00Z",
+  "dataset": "Official CIC-IDS2017 (GeneratedLabelledFlows / TrafficLabelling)",
+  "verification_verdict": "VERIFIED",
+  "phase_b_lock": "ACTIVE_LOCKED",
+  "authoritative_flow_census": {
+    "total_valid_flows": 2830743,
+    "total_benign_flows": 2273097,
+    "total_attack_flows": 557646,
+    "sum_check_exact": true
+  },
+  "partition_counts": {
+    "TRAIN": {
+      "benign": 1035835,
+      "attack": 264607,
+      "total": 1300442,
+      "complete_windows": 71
+    },
+    "PURGE": {
+      "benign": 148390,
+      "attack": 1524,
+      "total": 149914,
+      "complete_windows": 15
+    },
+    "VALIDATION": {
+      "benign": 77359,
+      "attack": 77,
+      "total": 77436,
+      "complete_windows": 11
+    },
+    "CALIBRATION": {
+      "benign": 287690,
+      "attack": 1681,
+      "total": 289371,
+      "complete_windows": 20
+    },
+    "TEST": {
+      "benign": 702570,
+      "attack": 289757,
+      "total": 992327,
+      "complete_windows": 44
+    },
+    "INCOMPLETE": {
+      "benign": 21253,
+      "attack": 0,
+      "total": 21253,
+      "complete_windows": 5
+    }
+  },
+  "discrepancy_reconciliation_audit": {
+    "stale_freeze_summary_attack_total": 554600,
+    "authoritative_attack_total": 557646,
+    "attack_deficit": 3046,
+    "stale_freeze_summary_benign_total": 2276143,
+    "authoritative_benign_total": 2273097,
+    "benign_surplus": 3046,
+    "component_decomposition": {
+      "validation_omitted_portscan": 7,
+      "calibration_unexplained_addition": -133,
+      "test_omitted_attacks": {
+        "ssh_patator_test": 3143,
+        "infiltration_test": 18,
+        "heartbleed_test": 11,
+        "subtotal_test_omitted": 3172
+      },
+      "net_balance": "7 - 133 + 3172 = 3046 flows"
+    }
+  },
+  "primary_model_training_population": {
+    "raw_b2_training": 1300442,
+    "dos_hulk_exclusion": 231073,
+    "eligible_training_before_holdout": 1069369,
+    "campaign_holdout_flows": 6704,
+    "final_primary_model_training_records": 1062665,
+    "class_heads": [
+      "BENIGN",
+      "FTP-BRUTE",
+      "DOS-SLOWLORIS",
+      "DOS-SLOWHTTPTEST",
+      "DOS-GOLDENEYE",
+      "WEB",
+      "BOT"
+    ],
+    "affected_by_partition_correction": false
+  }
+}

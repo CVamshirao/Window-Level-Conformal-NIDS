@@ -1,0 +1,264 @@
+{
+  "timestamp_utc": "2026-11-01T13:52:45.443622Z",
+  "primary_window_length_minutes": 15,
+  "delta_joint": 0.1,
+  "alpha_joint": 0.01,
+  "candidate_lengths": {
+    "5min": {
+      "window_length_minutes": 5,
+      "role": "SENSITIVITY",
+      "pooled_B": 57,
+      "pooled_n": 123,
+      "analysis_pool_B_plus_n": 180,
+      "integer_rank_j": 5,
+      "tolerated_violations_k": 4,
+      "resolution_floor": {
+        "condition": "B + 1 >= 10 at delta_joint = 0.10",
+        "measured_B_plus_1": 58,
+        "passed": true
+      },
+      "efficiency_floor": {
+        "condition": "alpha_c * m_b >= 5 on >= 80% of benign windows",
+        "measured_pass_rate": 0.9167,
+        "passed": true,
+        "mean_benign_flows": 5108.2,
+        "median_benign_flows": 4279.0
+      },
+      "role_integrality_floor": {
+        "condition": "non-empty calibration and test roles after purges",
+        "passed": true
+      },
+      "overall_status": "FEASIBLE",
+      "rationale": "All 3 feasibility floors passed with margin",
+      "per_day_breakdown": {
+        "Monday": {
+          "w_total": 97,
+          "w_prime": 94,
+          "roles_T_V_C_T": "47/9/14/24",
+          "B_cal_clean": 14,
+          "n_test_benign": 24
+        },
+        "Tuesday": {
+          "w_total": 97,
+          "w_prime": 94,
+          "roles_T_V_C_T": "47/9/14/24",
+          "B_cal_clean": 5,
+          "n_test_benign": 24
+        },
+        "Wednesday": {
+          "w_total": 101,
+          "w_prime": 98,
+          "roles_T_V_C_T": "49/9/14/26",
+          "B_cal_clean": 14,
+          "n_test_benign": 26
+        },
+        "Thursday": {
+          "w_total": 97,
+          "w_prime": 94,
+          "roles_T_V_C_T": "47/9/14/24",
+          "B_cal_clean": 14,
+          "n_test_benign": 24
+        },
+        "Friday": {
+          "w_total": 96,
+          "w_prime": 93,
+          "roles_T_V_C_T": "46/9/13/25",
+          "B_cal_clean": 10,
+          "n_test_benign": 25
+        }
+      }
+    },
+    "15min": {
+      "window_length_minutes": 15,
+      "role": "PRIMARY",
+      "pooled_B": 16,
+      "pooled_n": 44,
+      "analysis_pool_B_plus_n": 60,
+      "integer_rank_j": 1,
+      "tolerated_violations_k": 0,
+      "resolution_floor": {
+        "condition": "B + 1 >= 10 at delta_joint = 0.10",
+        "measured_B_plus_1": 17,
+        "passed": true
+      },
+      "efficiency_floor": {
+        "condition": "alpha_c * m_b >= 5 on >= 80% of benign windows",
+        "measured_pass_rate": 1.0,
+        "passed": true,
+        "mean_benign_flows": 15549.4,
+        "median_benign_flows": 13724.0
+      },
+      "role_integrality_floor": {
+        "condition": "non-empty calibration and test roles after purges",
+        "passed": true
+      },
+      "overall_status": "FEASIBLE",
+      "rationale": "All 3 feasibility floors passed with margin",
+      "per_day_breakdown": {
+        "Monday": {
+          "w_total": 32,
+          "w_prime": 29,
+          "roles_T_V_C_T": "14/2/4/9",
+          "B_cal_clean": 4,
+          "n_test_benign": 9
+        },
+        "Tuesday": {
+          "w_total": 32,
+          "w_prime": 29,
+          "roles_T_V_C_T": "14/2/4/9",
+          "B_cal_clean": 3,
+          "n_test_benign": 9
+        },
+        "Wednesday": {
+          "w_total": 33,
+          "w_prime": 30,
+          "roles_T_V_C_T": "15/3/4/8",
+          "B_cal_clean": 4,
+          "n_test_benign": 8
+        },
+        "Thursday": {
+          "w_total": 32,
+          "w_prime": 29,
+          "roles_T_V_C_T": "14/2/4/9",
+          "B_cal_clean": 4,
+          "n_test_benign": 9
+        },
+        "Friday": {
+          "w_total": 32,
+          "w_prime": 29,
+          "roles_T_V_C_T": "14/2/4/9",
+          "B_cal_clean": 1,
+          "n_test_benign": 9
+        }
+      }
+    },
+    "30min": {
+      "window_length_minutes": 30,
+      "role": "SENSITIVITY",
+      "pooled_B": 4,
+      "pooled_n": 25,
+      "analysis_pool_B_plus_n": 29,
+      "integer_rank_j": 0,
+      "tolerated_violations_k": 0,
+      "resolution_floor": {
+        "condition": "B + 1 >= 10 at delta_joint = 0.10",
+        "measured_B_plus_1": 5,
+        "passed": false
+      },
+      "efficiency_floor": {
+        "condition": "alpha_c * m_b >= 5 on >= 80% of benign windows",
+        "measured_pass_rate": 1.0,
+        "passed": true,
+        "mean_benign_flows": 31317.7,
+        "median_benign_flows": 28506.0
+      },
+      "role_integrality_floor": {
+        "condition": "non-empty calibration and test roles after purges",
+        "passed": true
+      },
+      "overall_status": "INFEASIBLE",
+      "rationale": "Resolution floor failed (B+1=5 < 10)",
+      "per_day_breakdown": {
+        "Monday": {
+          "w_total": 16,
+          "w_prime": 13,
+          "roles_T_V_C_T": "6/1/1/5",
+          "B_cal_clean": 1,
+          "n_test_benign": 5
+        },
+        "Tuesday": {
+          "w_total": 16,
+          "w_prime": 13,
+          "roles_T_V_C_T": "6/1/1/5",
+          "B_cal_clean": 1,
+          "n_test_benign": 5
+        },
+        "Wednesday": {
+          "w_total": 16,
+          "w_prime": 13,
+          "roles_T_V_C_T": "6/1/1/5",
+          "B_cal_clean": 1,
+          "n_test_benign": 5
+        },
+        "Thursday": {
+          "w_total": 16,
+          "w_prime": 13,
+          "roles_T_V_C_T": "6/1/1/5",
+          "B_cal_clean": 1,
+          "n_test_benign": 5
+        },
+        "Friday": {
+          "w_total": 16,
+          "w_prime": 13,
+          "roles_T_V_C_T": "6/1/1/5",
+          "B_cal_clean": 0,
+          "n_test_benign": 5
+        }
+      }
+    },
+    "60min": {
+      "window_length_minutes": 60,
+      "role": "ESCALATION_ONLY",
+      "pooled_B": 0,
+      "pooled_n": 15,
+      "analysis_pool_B_plus_n": 15,
+      "integer_rank_j": 0,
+      "tolerated_violations_k": 0,
+      "resolution_floor": {
+        "condition": "B + 1 >= 10 at delta_joint = 0.10",
+        "measured_B_plus_1": 1,
+        "passed": false
+      },
+      "efficiency_floor": {
+        "condition": "alpha_c * m_b >= 5 on >= 80% of benign windows",
+        "measured_pass_rate": 1.0,
+        "passed": true,
+        "mean_benign_flows": 62446.1,
+        "median_benign_flows": 57894.0
+      },
+      "role_integrality_floor": {
+        "condition": "non-empty calibration and test roles after purges",
+        "passed": false
+      },
+      "overall_status": "INFEASIBLE",
+      "rationale": "Resolution floor failed (B+1=1 < 10); Role integrality floor failed (empty calibration role)",
+      "per_day_breakdown": {
+        "Monday": {
+          "w_total": 8,
+          "w_prime": 5,
+          "roles_T_V_C_T": "2/0/0/3",
+          "B_cal_clean": 0,
+          "n_test_benign": 3
+        },
+        "Tuesday": {
+          "w_total": 8,
+          "w_prime": 5,
+          "roles_T_V_C_T": "2/0/0/3",
+          "B_cal_clean": 0,
+          "n_test_benign": 3
+        },
+        "Wednesday": {
+          "w_total": 8,
+          "w_prime": 5,
+          "roles_T_V_C_T": "2/0/0/3",
+          "B_cal_clean": 0,
+          "n_test_benign": 3
+        },
+        "Thursday": {
+          "w_total": 8,
+          "w_prime": 5,
+          "roles_T_V_C_T": "2/0/0/3",
+          "B_cal_clean": 0,
+          "n_test_benign": 3
+        },
+        "Friday": {
+          "w_total": 8,
+          "w_prime": 5,
+          "roles_T_V_C_T": "2/0/0/3",
+          "B_cal_clean": 0,
+          "n_test_benign": 3
+        }
+      }
+    }
+  }
+}

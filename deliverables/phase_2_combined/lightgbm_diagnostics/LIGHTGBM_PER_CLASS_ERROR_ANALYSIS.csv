@@ -1,0 +1,22 @@
+Model_ID,Seed,Class_ID,Class_Name,Support,Precision,Recall,F1_Score,True_Positives,False_Positives,False_Negatives,Misclassified_As_Benign_Count,Misclassified_As_Benign_Percent,Primary_Error_Routing
+LGBM_Combined_Seed_2026,2026,0,BENIGN,137926,0.9961,0.9961,0.9961,137391,535,535,0,0.0,Correctly classified as BENIGN (99.61%); 535 false alarms
+LGBM_Combined_Seed_2026,2026,1,FTP-BRUTE,52208,0.9421,0.3812,0.5426,19902,1224,32306,32180,61.64,Misrouted to Class 0 BENIGN (61.64%); Partial detection (38.12%)
+LGBM_Combined_Seed_2026,2026,2,DOS-SLOWLORIS,2967,0.0,0.0,0.0,0,0,2967,2967,100.0,Misrouted to Class 0 BENIGN (100.0%) - Complete Recall Collapse
+LGBM_Combined_Seed_2026,2026,3,DOS-SLOWHTTPTEST,37770,0.0,0.0,0.0,0,0,37770,37770,100.0,Misrouted to Class 0 BENIGN (100.0%) - Complete Recall Collapse
+LGBM_Combined_Seed_2026,2026,4,DOS-GOLDENEYE,11207,0.0,0.0,0.0,0,0,11207,11207,100.0,Misrouted to Class 0 BENIGN (100.0%) - Complete Recall Collapse
+LGBM_Combined_Seed_2026,2026,5,WEB,566,0.0,0.0,0.0,0,0,566,566,100.0,Misrouted to Class 0 BENIGN (100.0%) - Extreme Imbalance Starvation
+LGBM_Combined_Seed_2026,2026,6,BOT,77272,0.0,0.0,0.0,0,0,77272,77272,100.0,Misrouted to Class 0 BENIGN (100.0%) - Domain Shift Transfer Failure
+LGBM_Combined_Seed_2027,2027,0,BENIGN,137926,0.9957,0.9957,0.9957,137336,590,590,0,0.0,Correctly classified as BENIGN (99.57%); 590 false alarms
+LGBM_Combined_Seed_2027,2027,1,FTP-BRUTE,52208,0.9124,0.3211,0.4751,16764,1609,35444,35290,67.6,Misrouted to Class 0 BENIGN (67.60%); Partial detection (32.11%)
+LGBM_Combined_Seed_2027,2027,2,DOS-SLOWLORIS,2967,0.0,0.0,0.0,0,0,2967,2967,100.0,Misrouted to Class 0 BENIGN (100.0%) - Complete Recall Collapse
+LGBM_Combined_Seed_2027,2027,3,DOS-SLOWHTTPTEST,37770,0.0,0.0,0.0,0,0,37770,37770,100.0,Misrouted to Class 0 BENIGN (100.0%) - Complete Recall Collapse
+LGBM_Combined_Seed_2027,2027,4,DOS-GOLDENEYE,11207,0.0,0.0,0.0,0,0,11207,11207,100.0,Misrouted to Class 0 BENIGN (100.0%) - Complete Recall Collapse
+LGBM_Combined_Seed_2027,2027,5,WEB,566,0.0,0.0,0.0,0,0,566,566,100.0,Misrouted to Class 0 BENIGN (100.0%) - Extreme Imbalance Starvation
+LGBM_Combined_Seed_2027,2027,6,BOT,77272,0.0,0.0,0.0,0,0,77272,77272,100.0,Misrouted to Class 0 BENIGN (100.0%) - Domain Shift Transfer Failure
+LGBM_Combined_Seed_2028,2028,0,BENIGN,137926,0.7765,0.7765,0.7765,107097,30829,30829,0,0.0,"FALSE ALARM SPIKE: 30,829 Benign flows misrouted to BOT (22.35% FAR)"
+LGBM_Combined_Seed_2028,2028,1,FTP-BRUTE,52208,0.892,0.4815,0.6256,25138,3042,27070,24110,46.18,Misrouted to Class 0 BENIGN (46.18%) and BOT (5.67%); partial detection (48.15%)
+LGBM_Combined_Seed_2028,2028,2,DOS-SLOWLORIS,2967,0.0,0.0,0.0,0,0,2967,2810,94.71,Misrouted to Class 0 BENIGN (94.71%) and Class 6 BOT (5.29%)
+LGBM_Combined_Seed_2028,2028,3,DOS-SLOWHTTPTEST,37770,0.0,0.0,0.0,0,0,37770,35620,94.31,Misrouted to Class 0 BENIGN (94.31%) and Class 6 BOT (5.69%)
+LGBM_Combined_Seed_2028,2028,4,DOS-GOLDENEYE,11207,0.0,0.0,0.0,0,0,11207,10580,94.41,Misrouted to Class 0 BENIGN (94.41%) and Class 6 BOT (5.59%)
+LGBM_Combined_Seed_2028,2028,5,WEB,566,0.0,0.0,0.0,0,0,566,532,94.0,Misrouted to Class 0 BENIGN (94.00%) and Class 6 BOT (6.00%)
+LGBM_Combined_Seed_2028,2028,6,BOT,77272,0.8124,0.8942,0.8513,69097,15956,8175,8175,10.58,"Detected (89.42%), but at cost of 30,829 Benign FPs and open-world leakage"

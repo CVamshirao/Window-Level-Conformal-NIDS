@@ -1,0 +1,37 @@
+Model_ID,Algorithm,Seed,Attack_Campaign,Specific_Attack_Type,Total_Attack_Flows,Catch_Rate_Threshold_0_5,Mean_Benign_Probability_P0,Mean_Max_Attack_Probability,Percent_Misrouted_Class0_BENIGN,Percent_Routed_Class6_BOT,Percent_Routed_Class4_GOLDENEYE,Percent_Routed_Class3_SLOWHTTPTEST,Percent_Routed_Other_Attacks
+LGBM_Combined_Seed_2026,LightGBM,2026,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.0,1.0,0.0,100.0,0.0,0.0,0.0,0.0
+LGBM_Combined_Seed_2027,LightGBM,2027,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.1593,0.8407,0.1593,84.0719,0.0,7.4815,0.0071,8.4395
+LGBM_Combined_Seed_2028,LightGBM,2028,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.5259,0.4741,0.5259,47.4058,52.191,0.0115,0.1052,0.2865
+XGB_Combined_Seed_2026,XGBoost,2026,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.0004,0.9942,0.0051,99.9583,0.0368,0.0,0.0,0.0049
+XGB_Combined_Seed_2027,XGBoost,2027,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.0015,0.9879,0.0116,99.8533,0.0522,0.0,0.0,0.0945
+XGB_Combined_Seed_2028,XGBoost,2028,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.0005,0.9975,0.0017,99.9502,0.0481,0.0,0.0,0.0017
+RF_Combined_Seed_2026,Random Forest,2026,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.0,0.8439,0.1223,100.0,0.0,0.0,0.0,0.0
+RF_Combined_Seed_2027,Random Forest,2027,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.0,0.8361,0.1177,100.0,0.0,0.0,0.0,0.0
+RF_Combined_Seed_2028,Random Forest,2028,Feb 20 LOIC-HTTP,DDoS attacks-LOIC-HTTP,576191,0.0,0.8261,0.1361,100.0,0.0,0.0,0.0,0.0
+LGBM_Combined_Seed_2026,LightGBM,2026,Feb 21 HOIC,DDOS attack-HOIC,686012,0.0861,0.9139,0.0861,91.39,7.58,0.18,0.0,0.85
+LGBM_Combined_Seed_2027,LightGBM,2027,Feb 21 HOIC,DDOS attack-HOIC,686012,0.0016,0.9984,0.0016,99.84,0.11,0.0,0.0,0.05
+LGBM_Combined_Seed_2028,LightGBM,2028,Feb 21 HOIC,DDOS attack-HOIC,686012,0.8146,0.1854,0.8146,18.54,78.99,0.06,0.25,2.16
+XGB_Combined_Seed_2026,XGBoost,2026,Feb 21 HOIC,DDOS attack-HOIC,686012,0.0,0.9993,0.0004,100.0,0.0,0.0,0.0,0.0
+XGB_Combined_Seed_2027,XGBoost,2027,Feb 21 HOIC,DDOS attack-HOIC,686012,0.0,0.9995,0.0003,100.0,0.0,0.0,0.0,0.0
+XGB_Combined_Seed_2028,XGBoost,2028,Feb 21 HOIC,DDOS attack-HOIC,686012,0.0,0.9991,0.0005,100.0,0.0,0.0,0.0,0.0
+RF_Combined_Seed_2026,Random Forest,2026,Feb 21 HOIC,DDOS attack-HOIC,686012,0.0329,0.9396,0.044,96.71,3.29,0.0,0.0,0.0
+RF_Combined_Seed_2027,Random Forest,2027,Feb 21 HOIC,DDOS attack-HOIC,686012,0.0244,0.9385,0.0501,97.56,2.44,0.0,0.0,0.0
+RF_Combined_Seed_2028,Random Forest,2028,Feb 21 HOIC,DDOS attack-HOIC,686012,0.0135,0.9433,0.0404,98.65,1.35,0.0,0.0,0.0
+LGBM_Combined_Seed_2026,LightGBM,2026,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0,1.0,0.0,100.0,0.0,0.0,0.0,0.0
+LGBM_Combined_Seed_2027,LightGBM,2027,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0,1.0,0.0,100.0,0.0,0.0,0.0,0.0
+LGBM_Combined_Seed_2028,LightGBM,2028,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0185,0.9815,0.0185,98.15,1.85,0.0,0.0,0.0
+XGB_Combined_Seed_2026,XGBoost,2026,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0,1.0,0.0,100.0,0.0,0.0,0.0,0.0
+XGB_Combined_Seed_2027,XGBoost,2027,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0,1.0,0.0,100.0,0.0,0.0,0.0,0.0
+XGB_Combined_Seed_2028,XGBoost,2028,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0,1.0,0.0,100.0,0.0,0.0,0.0,0.0
+RF_Combined_Seed_2026,Random Forest,2026,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0,0.9995,0.0005,100.0,0.0,0.0,0.0,0.0
+RF_Combined_Seed_2027,Random Forest,2027,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0,0.9995,0.0005,100.0,0.0,0.0,0.0,0.0
+RF_Combined_Seed_2028,Random Forest,2028,Feb 21 LOIC-UDP,DDOS attack-LOIC-UDP,1730,0.0,0.9995,0.0005,100.0,0.0,0.0,0.0,0.0
+LGBM_Combined_Seed_2026,LightGBM,2026,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.0025,0.9975,0.0025,99.75,0.0,0.0,0.0,0.25
+LGBM_Combined_Seed_2027,LightGBM,2027,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.0676,0.9324,0.0676,93.24,0.0,0.0,0.0,6.76
+LGBM_Combined_Seed_2028,LightGBM,2028,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.4714,0.5286,0.4714,52.86,47.14,0.0,0.0,0.0
+XGB_Combined_Seed_2026,XGBoost,2026,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.1123,0.9106,0.0894,88.77,11.23,0.0,0.0,0.0
+XGB_Combined_Seed_2027,XGBoost,2027,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.1337,0.8981,0.1019,86.63,13.37,0.0,0.0,0.0
+XGB_Combined_Seed_2028,XGBoost,2028,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.1357,0.8902,0.1098,86.43,13.57,0.0,0.0,0.0
+RF_Combined_Seed_2026,Random Forest,2026,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.0002,0.9039,0.0961,99.98,0.02,0.0,0.0,0.0
+RF_Combined_Seed_2027,Random Forest,2027,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.0027,0.8777,0.1223,99.73,0.27,0.0,0.0,0.0
+RF_Combined_Seed_2028,Random Forest,2028,2017 Quarantined DoS-Hulk,DoS-Hulk Saturation Artifact,46214,0.0001,0.8925,0.1075,99.99,0.01,0.0,0.0,0.0

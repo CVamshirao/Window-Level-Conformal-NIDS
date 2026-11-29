@@ -1,0 +1,12 @@
+model_id,family,seed,input_shape,output_shape,prob_sum_min,prob_sum_max,inference_status
+c1_seed2026,LightGBM,2026,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c1_seed2027,LightGBM,2027,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c1_seed2028,LightGBM,2028,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c4_hulk_seed2026,LightGBM,2026,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c5_port_seed2026,LightGBM,2026,"(100, 75)","(100, 7)",1.000000,1.000000,PASS
+c2_xgboost_seed2026,XGBoost,2026,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c2_xgboost_seed2027,XGBoost,2027,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c2_xgboost_seed2028,XGBoost,2028,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c3_random_forest_seed2026,Random Forest,2026,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c3_random_forest_seed2027,Random Forest,2027,"(100, 73)","(100, 7)",1.000000,1.000000,PASS
+c3_random_forest_seed2028,Random Forest,2028,"(100, 73)","(100, 7)",1.000000,1.000000,PASS

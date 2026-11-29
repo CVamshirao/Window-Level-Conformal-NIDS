@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-11-01T13:52:45.042186Z",
+  "session_inactivity_timeout_seconds": 60,
+  "session_definition": "5-tuple (Source IP, Destination IP, Source Port, Destination Port, Protocol)",
+  "assignment_rule": "First flow start time (session_start_time) assigns complete session",
+  "cross_role_straddles_detected": 0,
+  "status": "PASS"
+}

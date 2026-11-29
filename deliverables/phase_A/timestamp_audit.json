@@ -1,0 +1,71 @@
+{
+  "timestamp_utc": "2026-11-01T13:51:08.349148Z",
+  "parsing_policy": "Working-hours prior applied: hours 1..7 converted to 13..19 (PM); hours 8..12 unchanged",
+  "per_day_capture": {
+    "Monday": {
+      "first_timestamp": "2017-07-03 08:55:58",
+      "last_timestamp": "2017-07-03 17:01:34",
+      "duration_minutes": 485.6,
+      "duration_hours": 8.09,
+      "total_flows": 529918
+    },
+    "Tuesday": {
+      "first_timestamp": "2017-07-04 08:53:00",
+      "last_timestamp": "2017-07-04 17:00:00",
+      "duration_minutes": 487.0,
+      "duration_hours": 8.12,
+      "total_flows": 445909
+    },
+    "Wednesday": {
+      "first_timestamp": "2017-07-05 08:42:00",
+      "last_timestamp": "2017-07-05 17:10:00",
+      "duration_minutes": 508.0,
+      "duration_hours": 8.47,
+      "total_flows": 692703
+    },
+    "Thursday": {
+      "first_timestamp": "2017-07-06 08:59:00",
+      "last_timestamp": "2017-07-06 17:04:00",
+      "duration_minutes": 485.0,
+      "duration_hours": 8.08,
+      "total_flows": 458968
+    },
+    "Friday": {
+      "first_timestamp": "2017-07-07 08:59:00",
+      "last_timestamp": "2017-07-07 17:02:00",
+      "duration_minutes": 483.0,
+      "duration_hours": 8.05,
+      "total_flows": 703245
+    }
+  },
+  "inter_day_overnight_gaps": {
+    "Monday_to_Tuesday": {
+      "gap_minutes": 951.43,
+      "gap_hours": 15.86,
+      "exceeds_60min_purge": true
+    },
+    "Tuesday_to_Wednesday": {
+      "gap_minutes": 942.0,
+      "gap_hours": 15.7,
+      "exceeds_60min_purge": true
+    },
+    "Wednesday_to_Thursday": {
+      "gap_minutes": 949.0,
+      "gap_hours": 15.82,
+      "exceeds_60min_purge": true
+    },
+    "Thursday_to_Friday": {
+      "gap_minutes": 955.0,
+      "gap_hours": 15.92,
+      "exceeds_60min_purge": true
+    }
+  },
+  "purge_arithmetic_reconciliation": {
+    "thursday_last_timestamp": "2017-07-06 17:04:00",
+    "friday_first_timestamp": "2017-07-07 08:59:00",
+    "measured_thursday_to_friday_morning_gap_minutes": 955.0,
+    "measured_thursday_to_friday_afternoon_gap_minutes": 1196.0,
+    "legacy_report_claim_minutes": 1196.0,
+    "reconciliation_verdict": "RESOLVED: The legacy S1 claim of 1,196 minutes matches Thursday 17:04 to Friday 13:00 PM (afternoon test start), while the actual gap from Thursday capture end to Friday morning capture start is 955 minutes. Both substantially exceed the 60-minute purge requirement."
+  }
+}

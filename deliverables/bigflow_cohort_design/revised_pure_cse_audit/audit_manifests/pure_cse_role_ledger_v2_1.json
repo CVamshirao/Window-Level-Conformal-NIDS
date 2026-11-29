@@ -1,0 +1,229 @@
+{
+  "manifest_version": "v2.1",
+  "cohort_name": "NF-CSE-CIC-IDS2018-v3 Pure Sub-Cohort",
+  "total_cohort_flows": 1676328,
+  "total_cohort_benign": 1459389,
+  "total_cohort_attacks": 216939,
+  "role_disposition": {
+    "TRAIN": {
+      "windows": 243,
+      "clean_windows": 176,
+      "attack_windows": 67,
+      "total_flows": 955685,
+      "benign_flows": 772202,
+      "attack_flows": 183483
+    },
+    "PURGE_1": {
+      "windows": 1,
+      "clean_windows": 0,
+      "attack_windows": 1,
+      "total_flows": 4718,
+      "benign_flows": 4712,
+      "attack_flows": 6
+    },
+    "VALIDATION": {
+      "windows": 48,
+      "clean_windows": 36,
+      "attack_windows": 12,
+      "total_flows": 185717,
+      "benign_flows": 185647,
+      "attack_flows": 70
+    },
+    "PURGE_2": {
+      "windows": 1,
+      "clean_windows": 1,
+      "attack_windows": 0,
+      "total_flows": 4271,
+      "benign_flows": 4271,
+      "attack_flows": 0
+    },
+    "CALIBRATION_GROSS": {
+      "windows": 72,
+      "total_flows": 115505,
+      "benign_flows": 111194,
+      "attack_flows": 4311,
+      "clean_retained_windows": 53,
+      "clean_retained_flows": 25054,
+      "contaminated_dropped_windows": 19,
+      "contaminated_dropped_flows": 90451,
+      "contaminated_dropped_benign": 86140,
+      "contaminated_dropped_attack": 4311
+    },
+    "PURGE_3": {
+      "windows": 1,
+      "clean_windows": 0,
+      "attack_windows": 1,
+      "total_flows": 4044,
+      "benign_flows": 3980,
+      "attack_flows": 64
+    },
+    "TEST": {
+      "windows": 120,
+      "clean_windows": 41,
+      "attack_windows": 79,
+      "total_flows": 406388,
+      "benign_flows": 377383,
+      "attack_flows": 29005
+    },
+    "EXCLUDED_FLOWS": 0
+  },
+  "reconciliation_check": {
+    "sum_role_flows": 1676328,
+    "sum_role_benign": 1459389,
+    "sum_role_attack": 216939,
+    "matches_cohort_exactly": true
+  },
+  "class_distribution_by_role": {
+    "Benign": {
+      "TRAIN": 772202,
+      "PURGE_1": 4712,
+      "VALIDATION": 185647,
+      "PURGE_2": 4271,
+      "CALIBRATION": 111194,
+      "PURGE_3": 3980,
+      "TEST": 377383,
+      "TOTAL": 1459389
+    },
+    "Bot": {
+      "TRAIN": 0,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 17454,
+      "TOTAL": 17454
+    },
+    "Brute_Force_-Web": {
+      "TRAIN": 72,
+      "PURGE_1": 2,
+      "VALIDATION": 46,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 120
+    },
+    "Brute_Force_-XSS": {
+      "TRAIN": 35,
+      "PURGE_1": 3,
+      "VALIDATION": 18,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 56
+    },
+    "DDOS_attack-HOIC": {
+      "TRAIN": 85797,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 85797
+    },
+    "DDOS_attack-LOIC-UDP": {
+      "TRAIN": 299,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 299
+    },
+    "DDoS_attacks-LOIC-HTTP": {
+      "TRAIN": 24232,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 24232
+    },
+    "DoS_attacks-GoldenEye": {
+      "TRAIN": 5211,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 5211
+    },
+    "DoS_attacks-Hulk": {
+      "TRAIN": 8389,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 8389
+    },
+    "DoS_attacks-SlowHTTPTest": {
+      "TRAIN": 8772,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 8772
+    },
+    "DoS_attacks-Slowloris": {
+      "TRAIN": 2976,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 2976
+    },
+    "FTP-BruteForce": {
+      "TRAIN": 32136,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 32136
+    },
+    "Infilteration": {
+      "TRAIN": 0,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 4311,
+      "PURGE_3": 64,
+      "TEST": 11551,
+      "TOTAL": 15926
+    },
+    "SQL_Injection": {
+      "TRAIN": 20,
+      "PURGE_1": 1,
+      "VALIDATION": 6,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 27
+    },
+    "SSH-Bruteforce": {
+      "TRAIN": 15544,
+      "PURGE_1": 0,
+      "VALIDATION": 0,
+      "PURGE_2": 0,
+      "CALIBRATION": 0,
+      "PURGE_3": 0,
+      "TEST": 0,
+      "TOTAL": 15544
+    }
+  },
+  "methodology_scope": "Empirical supplementary drift study (CIC-IDS2017 remains primary under v3.2.3)"
+}

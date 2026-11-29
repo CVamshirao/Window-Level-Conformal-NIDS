@@ -1,0 +1,1233 @@
+{
+  "audit_timestamp": "2026-11-03T13:10:35Z",
+  "dataset": "BigFlow-NIDS Version 2",
+  "dataset_doi": "10.17632/nv729tbdgz.2",
+  "mendeley_archive": "BigFlow-NIDS-V2-Merged-Parquet.zip",
+  "mendeley_archive_sha256": "8912f5ad3d0c429ffd0da1d4d0d8a3a05e9b34f327cf20935f0935c570b40bf8",
+  "constituent": "NF-CSE-CIC-IDS2018-v3",
+  "source_purity": "100% pure NF-CSE-CIC-IDS2018-v3 (AWS Enterprise Network Capture)",
+  "partitions": [
+    "merged_part_47.parquet",
+    "merged_part_48.parquet",
+    "merged_part_49.parquet",
+    "merged_part_50.parquet",
+    "merged_part_51.parquet"
+  ],
+  "file_integrity": [
+    {
+      "partition_number": 47,
+      "filename": "merged_part_47.parquet",
+      "alt_filename": "merged_part.47.parquet",
+      "uncompressed_bytes": 32850651,
+      "compressed_bytes_in_zip": 29839909,
+      "crc32": "0x19f5b0c1",
+      "sha256": "8ec37bafb25ee2019a16ecc528739ffb503ded7d6ec9c631b47b25a5d15d12d9",
+      "num_rows": 1000000,
+      "num_columns": 55,
+      "num_row_groups": 1,
+      "compression": "SNAPPY"
+    },
+    {
+      "partition_number": 48,
+      "filename": "merged_part_48.parquet",
+      "alt_filename": "merged_part.48.parquet",
+      "uncompressed_bytes": 53272317,
+      "compressed_bytes_in_zip": 46186354,
+      "crc32": "0x428fee43",
+      "sha256": "8bf3a574308750d8665bcb460c9503f5da3ed1fe3109a75813d0a9d4f29e4443",
+      "num_rows": 1000000,
+      "num_columns": 55,
+      "num_row_groups": 1,
+      "compression": "SNAPPY"
+    },
+    {
+      "partition_number": 49,
+      "filename": "merged_part_49.parquet",
+      "alt_filename": "merged_part.49.parquet",
+      "uncompressed_bytes": 62402946,
+      "compressed_bytes_in_zip": 52985321,
+      "crc32": "0xd0e69456",
+      "sha256": "54db0491eb7a79427b80752e0bb74e2f3af3c142bb83d9f20dc1097773edc928",
+      "num_rows": 1000000,
+      "num_columns": 55,
+      "num_row_groups": 1,
+      "compression": "SNAPPY"
+    },
+    {
+      "partition_number": 50,
+      "filename": "merged_part_50.parquet",
+      "alt_filename": "merged_part.50.parquet",
+      "uncompressed_bytes": 37636139,
+      "compressed_bytes_in_zip": 31686289,
+      "crc32": "0x2b47a0f6",
+      "sha256": "955e6e092f24e7dd7502c82327cd1c257b8ef834dce9d30abb24dfbfc8ccd08c",
+      "num_rows": 1000000,
+      "num_columns": 55,
+      "num_row_groups": 1,
+      "compression": "SNAPPY"
+    },
+    {
+      "partition_number": 51,
+      "filename": "merged_part_51.parquet",
+      "alt_filename": "merged_part.51.parquet",
+      "uncompressed_bytes": 39799774,
+      "compressed_bytes_in_zip": 33763259,
+      "crc32": "0xe0ce1bc8",
+      "sha256": "1c15fa57559e2ff45f42f73f89880120944636896ad5e657ef7b32b759fc1b40",
+      "num_rows": 1000000,
+      "num_columns": 55,
+      "num_row_groups": 1,
+      "compression": "SNAPPY"
+    }
+  ],
+  "total_flows": 5000000,
+  "multiclass_target_distribution": {
+    "Benign": {
+      "count": 2839489,
+      "percentage": 56.7898
+    },
+    "DDoS": {
+      "count": 857704,
+      "percentage": 17.1541
+    },
+    "DoS": {
+      "count": 686744,
+      "percentage": 13.7349
+    },
+    "Reconnaissance": {
+      "count": 142662,
+      "percentage": 2.8532
+    },
+    "scanning": {
+      "count": 112853,
+      "percentage": 2.2571
+    },
+    "password": {
+      "count": 102801,
+      "percentage": 2.056
+    },
+    "DDOS_attack-HOIC": {
+      "count": 85797,
+      "percentage": 1.7159
+    },
+    "FTP-BruteForce": {
+      "count": 32136,
+      "percentage": 0.6427
+    },
+    "injection": {
+      "count": 31852,
+      "percentage": 0.637
+    },
+    "DDoS_attacks-LOIC-HTTP": {
+      "count": 24232,
+      "percentage": 0.4846
+    },
+    "Bot": {
+      "count": 17454,
+      "percentage": 0.3491
+    },
+    "Infilteration": {
+      "count": 15926,
+      "percentage": 0.3185
+    },
+    "SSH-Bruteforce": {
+      "count": 15544,
+      "percentage": 0.3109
+    },
+    "DoS_attacks-SlowHTTPTest": {
+      "count": 8772,
+      "percentage": 0.1754
+    },
+    "DoS_attacks-Hulk": {
+      "count": 8389,
+      "percentage": 0.1678
+    },
+    "DoS_attacks-GoldenEye": {
+      "count": 5211,
+      "percentage": 0.1042
+    },
+    "Exploits": {
+      "count": 3613,
+      "percentage": 0.0723
+    },
+    "DoS_attacks-Slowloris": {
+      "count": 2976,
+      "percentage": 0.0595
+    },
+    "Fuzzers": {
+      "count": 2853,
+      "percentage": 0.0571
+    },
+    "Generic": {
+      "count": 1630,
+      "percentage": 0.0326
+    },
+    "Backdoor": {
+      "count": 398,
+      "percentage": 0.008
+    },
+    "DDOS_attack-LOIC-UDP": {
+      "count": 299,
+      "percentage": 0.006
+    },
+    "Shellcode": {
+      "count": 217,
+      "percentage": 0.0043
+    },
+    "Theft": {
+      "count": 134,
+      "percentage": 0.0027
+    },
+    "Brute_Force_-Web": {
+      "count": 120,
+      "percentage": 0.0024
+    },
+    "Analysis": {
+      "count": 92,
+      "percentage": 0.0018
+    },
+    "Brute_Force_-XSS": {
+      "count": 56,
+      "percentage": 0.0011
+    },
+    "SQL_Injection": {
+      "count": 27,
+      "percentage": 0.0005
+    },
+    "Worms": {
+      "count": 19,
+      "percentage": 0.0004
+    }
+  },
+  "binary_target_distribution": {
+    "1": {
+      "count": 2160511,
+      "percentage": 43.2102
+    },
+    "0": {
+      "count": 2839489,
+      "percentage": 56.7898
+    }
+  },
+  "empirical_timespan": {
+    "min_flow_start_ms": 1421927376907,
+    "max_flow_end_ms": 1556333423089,
+    "start_utc": "2015-01-22 11:49:36.907000",
+    "end_utc": "2019-04-27 02:50:23.089000",
+    "timespan_duration": "1555 days 15:00:46.182000"
+  },
+  "capture_dates": [
+    {
+      "date": "2015-01-22",
+      "first_flow": "2015-01-22 11:49:36.907000",
+      "last_flow": "2015-01-22 23:59:58.841000",
+      "active_span_hours": 12.17,
+      "flows": 91342,
+      "benign_flows": 89883,
+      "attack_flows": 1459
+    },
+    {
+      "date": "2015-01-23",
+      "first_flow": "2015-01-23 00:00:04.438000",
+      "last_flow": "2015-01-23 00:25:23.759000",
+      "active_span_hours": 0.42,
+      "flows": 3357,
+      "benign_flows": 3357,
+      "attack_flows": 0
+    },
+    {
+      "date": "2015-02-18",
+      "first_flow": "2015-02-18 00:23:27.801000",
+      "last_flow": "2015-02-18 12:29:24.194000",
+      "active_span_hours": 12.1,
+      "flows": 102502,
+      "benign_flows": 93222,
+      "attack_flows": 9280
+    },
+    {
+      "date": "2018-02-14",
+      "first_flow": "2018-02-14 12:28:08.578000",
+      "last_flow": "2018-02-14 23:59:25.022000",
+      "active_span_hours": 11.52,
+      "flows": 178230,
+      "benign_flows": 130550,
+      "attack_flows": 47680
+    },
+    {
+      "date": "2018-02-15",
+      "first_flow": "2018-02-15 00:00:11.677000",
+      "last_flow": "2018-02-15 23:10:27.367000",
+      "active_span_hours": 23.17,
+      "flows": 138882,
+      "benign_flows": 130695,
+      "attack_flows": 8187
+    },
+    {
+      "date": "2018-02-16",
+      "first_flow": "2018-02-16 12:37:32.123000",
+      "last_flow": "2018-02-16 22:03:47.751000",
+      "active_span_hours": 9.44,
+      "flows": 148804,
+      "benign_flows": 131643,
+      "attack_flows": 17161
+    },
+    {
+      "date": "2018-02-20",
+      "first_flow": "2018-02-20 12:28:06.758000",
+      "last_flow": "2018-02-20 22:51:34.519000",
+      "active_span_hours": 10.39,
+      "flows": 152394,
+      "benign_flows": 128162,
+      "attack_flows": 24232
+    },
+    {
+      "date": "2018-02-21",
+      "first_flow": "2018-02-21 12:28:25.977000",
+      "last_flow": "2018-02-21 23:54:32.814000",
+      "active_span_hours": 11.44,
+      "flows": 226115,
+      "benign_flows": 140019,
+      "attack_flows": 86096
+    },
+    {
+      "date": "2018-02-22",
+      "first_flow": "2018-02-22 00:01:02.003000",
+      "last_flow": "2018-02-22 23:24:33.858000",
+      "active_span_hours": 23.39,
+      "flows": 169905,
+      "benign_flows": 169702,
+      "attack_flows": 203
+    },
+    {
+      "date": "2018-02-23",
+      "first_flow": "2018-02-23 12:15:15.742000",
+      "last_flow": "2018-02-23 22:52:37.783000",
+      "active_span_hours": 10.62,
+      "flows": 160917,
+      "benign_flows": 160917,
+      "attack_flows": 0
+    },
+    {
+      "date": "2018-02-27",
+      "first_flow": "2018-02-27 12:25:43.459000",
+      "last_flow": "2018-02-27 23:58:21.729000",
+      "active_span_hours": 11.54,
+      "flows": 74,
+      "benign_flows": 74,
+      "attack_flows": 0
+    },
+    {
+      "date": "2018-02-28",
+      "first_flow": "2018-02-28 00:15:04.581000",
+      "last_flow": "2018-02-28 23:59:38.256000",
+      "active_span_hours": 23.74,
+      "flows": 169648,
+      "benign_flows": 162375,
+      "attack_flows": 7273
+    },
+    {
+      "date": "2018-03-01",
+      "first_flow": "2018-03-01 00:00:03.334000",
+      "last_flow": "2018-03-01 23:30:46.784000",
+      "active_span_hours": 23.51,
+      "flows": 178900,
+      "benign_flows": 170247,
+      "attack_flows": 8653
+    },
+    {
+      "date": "2018-03-02",
+      "first_flow": "2018-03-02 12:46:33.428000",
+      "last_flow": "2018-03-02 20:04:25.247000",
+      "active_span_hours": 7.3,
+      "flows": 152442,
+      "benign_flows": 134988,
+      "attack_flows": 17454
+    },
+    {
+      "date": "2018-05-15",
+      "first_flow": "2018-05-15 00:27:11.665000",
+      "last_flow": "2018-05-15 03:52:28.176000",
+      "active_span_hours": 3.42,
+      "flows": 11501,
+      "benign_flows": 1104,
+      "attack_flows": 10397
+    },
+    {
+      "date": "2018-05-21",
+      "first_flow": "2018-05-21 04:07:06.036000",
+      "last_flow": "2018-05-21 13:46:43.849000",
+      "active_span_hours": 9.66,
+      "flows": 66937,
+      "benign_flows": 1699,
+      "attack_flows": 65238
+    },
+    {
+      "date": "2018-05-22",
+      "first_flow": "2018-05-22 00:07:03.002000",
+      "last_flow": "2018-05-22 10:00:19.841000",
+      "active_span_hours": 9.89,
+      "flows": 66820,
+      "benign_flows": 1219,
+      "attack_flows": 65601
+    },
+    {
+      "date": "2018-06-04",
+      "first_flow": "2018-06-04 03:01:03.711000",
+      "last_flow": "2018-06-04 08:45:41.002000",
+      "active_span_hours": 5.74,
+      "flows": 1182336,
+      "benign_flows": 241,
+      "attack_flows": 1182095
+    },
+    {
+      "date": "2018-06-18",
+      "first_flow": "2018-06-18 01:05:03.053000",
+      "last_flow": "2018-06-18 01:27:36.389000",
+      "active_span_hours": 0.38,
+      "flows": 21,
+      "benign_flows": 13,
+      "attack_flows": 8
+    },
+    {
+      "date": "2018-06-19",
+      "first_flow": "2018-06-19 03:59:03.852000",
+      "last_flow": "2018-06-19 04:17:05.932000",
+      "active_span_hours": 0.3,
+      "flows": 140,
+      "benign_flows": 14,
+      "attack_flows": 126
+    },
+    {
+      "date": "2019-04-23",
+      "first_flow": "2019-04-23 14:09:50.635000",
+      "last_flow": "2019-04-23 23:59:57.412000",
+      "active_span_hours": 9.84,
+      "flows": 486885,
+      "benign_flows": 465101,
+      "attack_flows": 21784
+    },
+    {
+      "date": "2019-04-24",
+      "first_flow": "2019-04-24 00:00:00.808000",
+      "last_flow": "2019-04-24 23:59:58.706000",
+      "active_span_hours": 24.0,
+      "flows": 361544,
+      "benign_flows": 259298,
+      "attack_flows": 102246
+    },
+    {
+      "date": "2019-04-25",
+      "first_flow": "2019-04-25 00:00:00.554000",
+      "last_flow": "2019-04-25 23:59:59.963000",
+      "active_span_hours": 24.0,
+      "flows": 531086,
+      "benign_flows": 286044,
+      "attack_flows": 245042
+    },
+    {
+      "date": "2019-04-26",
+      "first_flow": "2019-04-26 00:00:00.041000",
+      "last_flow": "2019-04-26 23:59:59.796000",
+      "active_span_hours": 24.0,
+      "flows": 396173,
+      "benign_flows": 178141,
+      "attack_flows": 218032
+    },
+    {
+      "date": "2019-04-27",
+      "first_flow": "2019-04-27 00:00:00.767000",
+      "last_flow": "2019-04-27 02:49:47.139000",
+      "active_span_hours": 2.83,
+      "flows": 23045,
+      "benign_flows": 781,
+      "attack_flows": 22264
+    }
+  ],
+  "significant_gaps_count": 102,
+  "significant_gaps": [
+    {
+      "gap_seconds": 858.783,
+      "gap_hours": 0.24,
+      "gap_minutes": 14.3,
+      "ending_timestamp": "2015-01-22 19:35:21.179000",
+      "flow_index": 57614
+    },
+    {
+      "gap_seconds": 2246284.042,
+      "gap_hours": 623.97,
+      "gap_minutes": 37438.1,
+      "ending_timestamp": "2015-02-18 00:23:27.801000",
+      "flow_index": 94699
+    },
+    {
+      "gap_seconds": 693.962,
+      "gap_hours": 0.19,
+      "gap_minutes": 11.6,
+      "ending_timestamp": "2015-02-18 00:37:40.260000",
+      "flow_index": 94724
+    },
+    {
+      "gap_seconds": 94348724.384,
+      "gap_hours": 26207.98,
+      "gap_minutes": 1572478.7,
+      "ending_timestamp": "2018-02-14 12:28:08.578000",
+      "flow_index": 197201
+    },
+    {
+      "gap_seconds": 312.987,
+      "gap_hours": 0.09,
+      "gap_minutes": 5.2,
+      "ending_timestamp": "2018-02-14 23:30:01.002000",
+      "flow_index": 375414
+    },
+    {
+      "gap_seconds": 329.337,
+      "gap_hours": 0.09,
+      "gap_minutes": 5.5,
+      "ending_timestamp": "2018-02-14 23:55:30.146000",
+      "flow_index": 375428
+    },
+    {
+      "gap_seconds": 456.88,
+      "gap_hours": 0.13,
+      "gap_minutes": 7.6,
+      "ending_timestamp": "2018-02-15 00:15:26.843000",
+      "flow_index": 375443
+    },
+    {
+      "gap_seconds": 387.849,
+      "gap_hours": 0.11,
+      "gap_minutes": 6.5,
+      "ending_timestamp": "2018-02-15 00:21:54.692000",
+      "flow_index": 375444
+    },
+    {
+      "gap_seconds": 42941.484,
+      "gap_hours": 11.93,
+      "gap_minutes": 715.7,
+      "ending_timestamp": "2018-02-15 12:23:24.335000",
+      "flow_index": 375448
+    },
+    {
+      "gap_seconds": 428.418,
+      "gap_hours": 0.12,
+      "gap_minutes": 7.1,
+      "ending_timestamp": "2018-02-15 22:02:29.178000",
+      "flow_index": 514259
+    },
+    {
+      "gap_seconds": 364.487,
+      "gap_hours": 0.1,
+      "gap_minutes": 6.1,
+      "ending_timestamp": "2018-02-15 22:20:56.781000",
+      "flow_index": 514290
+    },
+    {
+      "gap_seconds": 1930.95,
+      "gap_hours": 0.54,
+      "gap_minutes": 32.2,
+      "ending_timestamp": "2018-02-15 23:05:45.772000",
+      "flow_index": 514309
+    },
+    {
+      "gap_seconds": 48424.756,
+      "gap_hours": 13.45,
+      "gap_minutes": 807.1,
+      "ending_timestamp": "2018-02-16 12:37:32.123000",
+      "flow_index": 514313
+    },
+    {
+      "gap_seconds": 311059.007,
+      "gap_hours": 86.41,
+      "gap_minutes": 5184.3,
+      "ending_timestamp": "2018-02-20 12:28:06.758000",
+      "flow_index": 663117
+    },
+    {
+      "gap_seconds": 355.589,
+      "gap_hours": 0.1,
+      "gap_minutes": 5.9,
+      "ending_timestamp": "2018-02-20 22:16:49.468000",
+      "flow_index": 815497
+    },
+    {
+      "gap_seconds": 1115.847,
+      "gap_hours": 0.31,
+      "gap_minutes": 18.6,
+      "ending_timestamp": "2018-02-20 22:35:25.315000",
+      "flow_index": 815498
+    },
+    {
+      "gap_seconds": 515.009,
+      "gap_hours": 0.14,
+      "gap_minutes": 8.6,
+      "ending_timestamp": "2018-02-20 22:44:00.324000",
+      "flow_index": 815499
+    },
+    {
+      "gap_seconds": 49011.458,
+      "gap_hours": 13.61,
+      "gap_minutes": 816.9,
+      "ending_timestamp": "2018-02-21 12:28:25.977000",
+      "flow_index": 815511
+    },
+    {
+      "gap_seconds": 389.189,
+      "gap_hours": 0.11,
+      "gap_minutes": 6.5,
+      "ending_timestamp": "2018-02-22 00:01:02.003000",
+      "flow_index": 1041626
+    },
+    {
+      "gap_seconds": 450.973,
+      "gap_hours": 0.13,
+      "gap_minutes": 7.5,
+      "ending_timestamp": "2018-02-22 00:14:47.448000",
+      "flow_index": 1041633
+    },
+    {
+      "gap_seconds": 652.153,
+      "gap_hours": 0.18,
+      "gap_minutes": 10.9,
+      "ending_timestamp": "2018-02-22 00:25:39.601000",
+      "flow_index": 1041634
+    },
+    {
+      "gap_seconds": 42369.606,
+      "gap_hours": 11.77,
+      "gap_minutes": 706.2,
+      "ending_timestamp": "2018-02-22 12:22:15.962000",
+      "flow_index": 1041643
+    },
+    {
+      "gap_seconds": 363.164,
+      "gap_hours": 0.1,
+      "gap_minutes": 6.1,
+      "ending_timestamp": "2018-02-22 21:47:58.289000",
+      "flow_index": 1211516
+    },
+    {
+      "gap_seconds": 1308.193,
+      "gap_hours": 0.36,
+      "gap_minutes": 21.8,
+      "ending_timestamp": "2018-02-22 22:13:05.641000",
+      "flow_index": 1211523
+    },
+    {
+      "gap_seconds": 1848.099,
+      "gap_hours": 0.51,
+      "gap_minutes": 30.8,
+      "ending_timestamp": "2018-02-22 22:48:47.717000",
+      "flow_index": 1211525
+    },
+    {
+      "gap_seconds": 1673.013,
+      "gap_hours": 0.46,
+      "gap_minutes": 27.9,
+      "ending_timestamp": "2018-02-22 23:18:47.883000",
+      "flow_index": 1211528
+    },
+    {
+      "gap_seconds": 333.859,
+      "gap_hours": 0.09,
+      "gap_minutes": 5.6,
+      "ending_timestamp": "2018-02-22 23:24:21.742000",
+      "flow_index": 1211529
+    },
+    {
+      "gap_seconds": 46241.884,
+      "gap_hours": 12.84,
+      "gap_minutes": 770.7,
+      "ending_timestamp": "2018-02-23 12:15:15.742000",
+      "flow_index": 1211531
+    },
+    {
+      "gap_seconds": 307985.676,
+      "gap_hours": 85.55,
+      "gap_minutes": 5133.1,
+      "ending_timestamp": "2018-02-27 12:25:43.459000",
+      "flow_index": 1372448
+    },
+    {
+      "gap_seconds": 498.423,
+      "gap_hours": 0.14,
+      "gap_minutes": 8.3,
+      "ending_timestamp": "2018-02-27 12:34:01.882000",
+      "flow_index": 1372449
+    },
+    {
+      "gap_seconds": 2773.336,
+      "gap_hours": 0.77,
+      "gap_minutes": 46.2,
+      "ending_timestamp": "2018-02-27 13:20:15.218000",
+      "flow_index": 1372450
+    },
+    {
+      "gap_seconds": 2235.561,
+      "gap_hours": 0.62,
+      "gap_minutes": 37.3,
+      "ending_timestamp": "2018-02-27 13:57:30.779000",
+      "flow_index": 1372451
+    },
+    {
+      "gap_seconds": 5786.836,
+      "gap_hours": 1.61,
+      "gap_minutes": 96.4,
+      "ending_timestamp": "2018-02-27 15:35:29.976000",
+      "flow_index": 1372453
+    },
+    {
+      "gap_seconds": 1491.305,
+      "gap_hours": 0.41,
+      "gap_minutes": 24.9,
+      "ending_timestamp": "2018-02-27 16:00:39.666000",
+      "flow_index": 1372455
+    },
+    {
+      "gap_seconds": 896.938,
+      "gap_hours": 0.25,
+      "gap_minutes": 14.9,
+      "ending_timestamp": "2018-02-27 16:16:08",
+      "flow_index": 1372458
+    },
+    {
+      "gap_seconds": 1987.776,
+      "gap_hours": 0.55,
+      "gap_minutes": 33.1,
+      "ending_timestamp": "2018-02-27 16:51:05.264000",
+      "flow_index": 1372463
+    },
+    {
+      "gap_seconds": 666.399,
+      "gap_hours": 0.19,
+      "gap_minutes": 11.1,
+      "ending_timestamp": "2018-02-27 17:08:37.753000",
+      "flow_index": 1372468
+    },
+    {
+      "gap_seconds": 753.471,
+      "gap_hours": 0.21,
+      "gap_minutes": 12.6,
+      "ending_timestamp": "2018-02-27 17:21:27.649000",
+      "flow_index": 1372470
+    },
+    {
+      "gap_seconds": 609.459,
+      "gap_hours": 0.17,
+      "gap_minutes": 10.2,
+      "ending_timestamp": "2018-02-27 17:34:39.840000",
+      "flow_index": 1372476
+    },
+    {
+      "gap_seconds": 2249.565,
+      "gap_hours": 0.62,
+      "gap_minutes": 37.5,
+      "ending_timestamp": "2018-02-27 18:15:09.988000",
+      "flow_index": 1372482
+    },
+    {
+      "gap_seconds": 6244.689,
+      "gap_hours": 1.73,
+      "gap_minutes": 104.1,
+      "ending_timestamp": "2018-02-27 20:00:14.650000",
+      "flow_index": 1372484
+    },
+    {
+      "gap_seconds": 8150.343,
+      "gap_hours": 2.26,
+      "gap_minutes": 135.8,
+      "ending_timestamp": "2018-02-27 22:34:12.953000",
+      "flow_index": 1372507
+    },
+    {
+      "gap_seconds": 1745.234,
+      "gap_hours": 0.48,
+      "gap_minutes": 29.1,
+      "ending_timestamp": "2018-02-27 23:03:18.187000",
+      "flow_index": 1372508
+    },
+    {
+      "gap_seconds": 1788.057,
+      "gap_hours": 0.5,
+      "gap_minutes": 29.8,
+      "ending_timestamp": "2018-02-27 23:33:06.244000",
+      "flow_index": 1372509
+    },
+    {
+      "gap_seconds": 1045.647,
+      "gap_hours": 0.29,
+      "gap_minutes": 17.4,
+      "ending_timestamp": "2018-02-27 23:54:09.075000",
+      "flow_index": 1372516
+    },
+    {
+      "gap_seconds": 1002.852,
+      "gap_hours": 0.28,
+      "gap_minutes": 16.7,
+      "ending_timestamp": "2018-02-28 00:15:04.581000",
+      "flow_index": 1372522
+    },
+    {
+      "gap_seconds": 1635.451,
+      "gap_hours": 0.45,
+      "gap_minutes": 27.3,
+      "ending_timestamp": "2018-02-28 00:57:41.132000",
+      "flow_index": 1372535
+    },
+    {
+      "gap_seconds": 1032.395,
+      "gap_hours": 0.29,
+      "gap_minutes": 17.2,
+      "ending_timestamp": "2018-02-28 01:17:12.992000",
+      "flow_index": 1372540
+    },
+    {
+      "gap_seconds": 1462.826,
+      "gap_hours": 0.41,
+      "gap_minutes": 24.4,
+      "ending_timestamp": "2018-02-28 01:42:31.803000",
+      "flow_index": 1372544
+    },
+    {
+      "gap_seconds": 4696.479,
+      "gap_hours": 1.3,
+      "gap_minutes": 78.3,
+      "ending_timestamp": "2018-02-28 03:17:30.637000",
+      "flow_index": 1372565
+    },
+    {
+      "gap_seconds": 1030.478,
+      "gap_hours": 0.29,
+      "gap_minutes": 17.2,
+      "ending_timestamp": "2018-02-28 03:34:41.115000",
+      "flow_index": 1372566
+    },
+    {
+      "gap_seconds": 939.0,
+      "gap_hours": 0.26,
+      "gap_minutes": 15.7,
+      "ending_timestamp": "2018-02-28 03:50:20.115000",
+      "flow_index": 1372567
+    },
+    {
+      "gap_seconds": 1611.492,
+      "gap_hours": 0.45,
+      "gap_minutes": 26.9,
+      "ending_timestamp": "2018-02-28 04:18:43.994000",
+      "flow_index": 1372569
+    },
+    {
+      "gap_seconds": 626.638,
+      "gap_hours": 0.17,
+      "gap_minutes": 10.4,
+      "ending_timestamp": "2018-02-28 04:29:10.632000",
+      "flow_index": 1372570
+    },
+    {
+      "gap_seconds": 919.015,
+      "gap_hours": 0.26,
+      "gap_minutes": 15.3,
+      "ending_timestamp": "2018-02-28 04:45:23.363000",
+      "flow_index": 1372573
+    },
+    {
+      "gap_seconds": 3151.55,
+      "gap_hours": 0.88,
+      "gap_minutes": 52.5,
+      "ending_timestamp": "2018-02-28 05:39:04.996000",
+      "flow_index": 1372575
+    },
+    {
+      "gap_seconds": 2691.409,
+      "gap_hours": 0.75,
+      "gap_minutes": 44.9,
+      "ending_timestamp": "2018-02-28 06:26:18.287000",
+      "flow_index": 1372578
+    },
+    {
+      "gap_seconds": 329.942,
+      "gap_hours": 0.09,
+      "gap_minutes": 5.5,
+      "ending_timestamp": "2018-02-28 06:37:36.428000",
+      "flow_index": 1372590
+    },
+    {
+      "gap_seconds": 865.65,
+      "gap_hours": 0.24,
+      "gap_minutes": 14.4,
+      "ending_timestamp": "2018-02-28 06:52:10.822000",
+      "flow_index": 1372592
+    },
+    {
+      "gap_seconds": 545.448,
+      "gap_hours": 0.15,
+      "gap_minutes": 9.1,
+      "ending_timestamp": "2018-02-28 07:03:08.496000",
+      "flow_index": 1372605
+    },
+    {
+      "gap_seconds": 321.071,
+      "gap_hours": 0.09,
+      "gap_minutes": 5.4,
+      "ending_timestamp": "2018-02-28 07:08:30.253000",
+      "flow_index": 1372607
+    },
+    {
+      "gap_seconds": 836.4,
+      "gap_hours": 0.23,
+      "gap_minutes": 13.9,
+      "ending_timestamp": "2018-02-28 07:23:28.761000",
+      "flow_index": 1372619
+    },
+    {
+      "gap_seconds": 591.29,
+      "gap_hours": 0.16,
+      "gap_minutes": 9.9,
+      "ending_timestamp": "2018-02-28 07:35:26.420000",
+      "flow_index": 1372624
+    },
+    {
+      "gap_seconds": 508.866,
+      "gap_hours": 0.14,
+      "gap_minutes": 8.5,
+      "ending_timestamp": "2018-02-28 07:45:01.113000",
+      "flow_index": 1372628
+    },
+    {
+      "gap_seconds": 4579.79,
+      "gap_hours": 1.27,
+      "gap_minutes": 76.3,
+      "ending_timestamp": "2018-02-28 09:01:32.793000",
+      "flow_index": 1372632
+    },
+    {
+      "gap_seconds": 844.732,
+      "gap_hours": 0.23,
+      "gap_minutes": 14.1,
+      "ending_timestamp": "2018-02-28 09:24:18.622000",
+      "flow_index": 1372638
+    },
+    {
+      "gap_seconds": 642.516,
+      "gap_hours": 0.18,
+      "gap_minutes": 10.7,
+      "ending_timestamp": "2018-02-28 09:35:24.204000",
+      "flow_index": 1372640
+    },
+    {
+      "gap_seconds": 619.461,
+      "gap_hours": 0.17,
+      "gap_minutes": 10.3,
+      "ending_timestamp": "2018-02-28 09:48:59.059000",
+      "flow_index": 1372645
+    },
+    {
+      "gap_seconds": 3026.404,
+      "gap_hours": 0.84,
+      "gap_minutes": 50.4,
+      "ending_timestamp": "2018-02-28 10:39:25.463000",
+      "flow_index": 1372646
+    },
+    {
+      "gap_seconds": 6085.329,
+      "gap_hours": 1.69,
+      "gap_minutes": 101.4,
+      "ending_timestamp": "2018-02-28 12:20:50.792000",
+      "flow_index": 1372647
+    },
+    {
+      "gap_seconds": 795.638,
+      "gap_hours": 0.22,
+      "gap_minutes": 13.3,
+      "ending_timestamp": "2018-03-01 00:24:41.641000",
+      "flow_index": 1542198
+    },
+    {
+      "gap_seconds": 42414.634,
+      "gap_hours": 11.78,
+      "gap_minutes": 706.9,
+      "ending_timestamp": "2018-03-01 12:15:40.571000",
+      "flow_index": 1542208
+    },
+    {
+      "gap_seconds": 807.098,
+      "gap_hours": 0.22,
+      "gap_minutes": 13.5,
+      "ending_timestamp": "2018-03-01 23:11:54.879000",
+      "flow_index": 1721055
+    },
+    {
+      "gap_seconds": 601.16,
+      "gap_hours": 0.17,
+      "gap_minutes": 10.0,
+      "ending_timestamp": "2018-03-01 23:23:19.278000",
+      "flow_index": 1721057
+    },
+    {
+      "gap_seconds": 47746.644,
+      "gap_hours": 13.26,
+      "gap_minutes": 795.8,
+      "ending_timestamp": "2018-03-02 12:46:33.428000",
+      "flow_index": 1721070
+    },
+    {
+      "gap_seconds": 6322966.418,
+      "gap_hours": 1756.38,
+      "gap_minutes": 105382.8,
+      "ending_timestamp": "2018-05-15 00:27:11.665000",
+      "flow_index": 1873512
+    },
+    {
+      "gap_seconds": 519277.86,
+      "gap_hours": 144.24,
+      "gap_minutes": 8654.6,
+      "ending_timestamp": "2018-05-21 04:07:06.036000",
+      "flow_index": 1885013
+    },
+    {
+      "gap_seconds": 503.016,
+      "gap_hours": 0.14,
+      "gap_minutes": 8.4,
+      "ending_timestamp": "2018-05-21 10:09:04.045000",
+      "flow_index": 1927068
+    },
+    {
+      "gap_seconds": 988.927,
+      "gap_hours": 0.27,
+      "gap_minutes": 16.5,
+      "ending_timestamp": "2018-05-21 13:34:27.218000",
+      "flow_index": 1951944
+    },
+    {
+      "gap_seconds": 341.815,
+      "gap_hours": 0.09,
+      "gap_minutes": 5.7,
+      "ending_timestamp": "2018-05-21 13:40:09.033000",
+      "flow_index": 1951945
+    },
+    {
+      "gap_seconds": 37219.153,
+      "gap_hours": 10.34,
+      "gap_minutes": 620.3,
+      "ending_timestamp": "2018-05-22 00:07:03.002000",
+      "flow_index": 1951950
+    },
+    {
+      "gap_seconds": 362.939,
+      "gap_hours": 0.1,
+      "gap_minutes": 6.0,
+      "ending_timestamp": "2018-05-22 00:15:07.013000",
+      "flow_index": 1951952
+    },
+    {
+      "gap_seconds": 12200.133,
+      "gap_hours": 3.39,
+      "gap_minutes": 203.3,
+      "ending_timestamp": "2018-05-22 09:05:05.208000",
+      "flow_index": 2011252
+    },
+    {
+      "gap_seconds": 1098043.87,
+      "gap_hours": 305.01,
+      "gap_minutes": 18300.7,
+      "ending_timestamp": "2018-06-04 03:01:03.711000",
+      "flow_index": 2018770
+    },
+    {
+      "gap_seconds": 707.568,
+      "gap_hours": 0.2,
+      "gap_minutes": 11.8,
+      "ending_timestamp": "2018-06-04 04:01:03.088000",
+      "flow_index": 2347888
+    },
+    {
+      "gap_seconds": 956.304,
+      "gap_hours": 0.27,
+      "gap_minutes": 15.9,
+      "ending_timestamp": "2018-06-04 05:01:05.775000",
+      "flow_index": 2685363
+    },
+    {
+      "gap_seconds": 4449.381,
+      "gap_hours": 1.24,
+      "gap_minutes": 74.2,
+      "ending_timestamp": "2018-06-04 07:01:03.540000",
+      "flow_index": 2688201
+    },
+    {
+      "gap_seconds": 1292.389,
+      "gap_hours": 0.36,
+      "gap_minutes": 21.5,
+      "ending_timestamp": "2018-06-04 08:02:01.754000",
+      "flow_index": 2940270
+    },
+    {
+      "gap_seconds": 1181962.051,
+      "gap_hours": 328.32,
+      "gap_minutes": 19699.4,
+      "ending_timestamp": "2018-06-18 01:05:03.053000",
+      "flow_index": 3201106
+    },
+    {
+      "gap_seconds": 303.753,
+      "gap_hours": 0.08,
+      "gap_minutes": 5.1,
+      "ending_timestamp": "2018-06-18 01:10:06.806000",
+      "flow_index": 3201107
+    },
+    {
+      "gap_seconds": 95487.463,
+      "gap_hours": 26.52,
+      "gap_minutes": 1591.5,
+      "ending_timestamp": "2018-06-19 03:59:03.852000",
+      "flow_index": 3201127
+    },
+    {
+      "gap_seconds": 26646764.703,
+      "gap_hours": 7401.88,
+      "gap_minutes": 444112.7,
+      "ending_timestamp": "2019-04-23 14:09:50.635000",
+      "flow_index": 3201267
+    },
+    {
+      "gap_seconds": 4653.045,
+      "gap_hours": 1.29,
+      "gap_minutes": 77.6,
+      "ending_timestamp": "2019-04-24 03:20:22.229000",
+      "flow_index": 3692284
+    },
+    {
+      "gap_seconds": 880.124,
+      "gap_hours": 0.24,
+      "gap_minutes": 14.7,
+      "ending_timestamp": "2019-04-24 06:11:25.972000",
+      "flow_index": 3977132
+    },
+    {
+      "gap_seconds": 434.73,
+      "gap_hours": 0.12,
+      "gap_minutes": 7.2,
+      "ending_timestamp": "2019-04-24 06:20:13.687000",
+      "flow_index": 3987508
+    },
+    {
+      "gap_seconds": 1371.067,
+      "gap_hours": 0.38,
+      "gap_minutes": 22.9,
+      "ending_timestamp": "2019-04-24 06:49:27.406000",
+      "flow_index": 3992169
+    },
+    {
+      "gap_seconds": 40466.046,
+      "gap_hours": 11.24,
+      "gap_minutes": 674.4,
+      "ending_timestamp": "2019-04-24 18:13:43.142000",
+      "flow_index": 4032418
+    },
+    {
+      "gap_seconds": 10743.45,
+      "gap_hours": 2.98,
+      "gap_minutes": 179.1,
+      "ending_timestamp": "2019-04-25 05:49:22.089000",
+      "flow_index": 4058855
+    },
+    {
+      "gap_seconds": 2489.002,
+      "gap_hours": 0.69,
+      "gap_minutes": 41.5,
+      "ending_timestamp": "2019-04-25 07:13:24.306000",
+      "flow_index": 4065108
+    },
+    {
+      "gap_seconds": 16468.545,
+      "gap_hours": 4.57,
+      "gap_minutes": 274.5,
+      "ending_timestamp": "2019-04-25 14:48:46.988000",
+      "flow_index": 4098361
+    },
+    {
+      "gap_seconds": 4353.888,
+      "gap_hours": 1.21,
+      "gap_minutes": 72.6,
+      "ending_timestamp": "2019-04-25 16:47:37.411000",
+      "flow_index": 4137000
+    },
+    {
+      "gap_seconds": 31424.536,
+      "gap_hours": 8.73,
+      "gap_minutes": 523.7,
+      "ending_timestamp": "2019-04-26 13:44:55.540000",
+      "flow_index": 4884741
+    }
+  ],
+  "gap_sensitivity_diagnostics": {
+    "30m": {
+      "gap_threshold_sec": 1800.0,
+      "gap_threshold_min": 30,
+      "num_sessions": 43,
+      "total_windows": 890,
+      "clean_windows": 344,
+      "attack_windows": 546,
+      "train_windows": 445,
+      "val_windows": 89,
+      "cal_windows": 133,
+      "cal_contaminated": 115,
+      "cal_clean_pool_B": 18,
+      "test_windows": 220,
+      "m2_order_floor_pass": true
+    },
+    "60m": {
+      "gap_threshold_sec": 3600.0,
+      "gap_threshold_min": 60,
+      "num_sessions": 33,
+      "total_windows": 892,
+      "clean_windows": 346,
+      "attack_windows": 546,
+      "train_windows": 446,
+      "val_windows": 89,
+      "cal_windows": 133,
+      "cal_contaminated": 114,
+      "cal_clean_pool_B": 19,
+      "test_windows": 221,
+      "m2_order_floor_pass": true
+    },
+    "120m": {
+      "gap_threshold_sec": 7200.0,
+      "gap_threshold_min": 120,
+      "num_sessions": 25,
+      "total_windows": 896,
+      "clean_windows": 348,
+      "attack_windows": 548,
+      "train_windows": 448,
+      "val_windows": 89,
+      "cal_windows": 134,
+      "cal_contaminated": 115,
+      "cal_clean_pool_B": 19,
+      "test_windows": 222,
+      "m2_order_floor_pass": true
+    }
+  },
+  "primary_baseline_threshold": "60m (3,600s inactivity threshold)",
+  "primary_baseline_metrics": {
+    "num_sessions": 33,
+    "total_windows": 892,
+    "clean_windows": 346,
+    "attack_windows": 546,
+    "train_windows": 446,
+    "val_windows": 89,
+    "cal_windows": 133,
+    "cal_contaminated": 114,
+    "cal_clean_pool_B": 19,
+    "test_windows": 221,
+    "m2_order_floor_pass": true
+  },
+  "governing_methodology": {
+    "specification": "NIDS_Methodology_Final_v3.2.3 and Final Clarification Erratum",
+    "decision_d12_standard": "c_T1 = 0.12 (delta_joint=0.10, tol=0.02)",
+    "confirmatory_h0": "theta_D2 >= c_T1",
+    "confirmatory_h1": "theta_D2 < c_T1",
+    "statistical_interpretation": "Rejecting H0 certifies compliance; failing to reject H0 denotes insufficient evidence to certify compliance at familywise alpha. Non-rejection does NOT prove failure or necessity of window-level calibration.",
+    "decision_d14_policy": "DROP_CONTAMINATED_WINDOWS",
+    "finite_sample_floor": "B >= 9"
+  }
+}

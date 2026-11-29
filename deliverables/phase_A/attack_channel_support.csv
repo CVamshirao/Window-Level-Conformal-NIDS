@@ -1,0 +1,12 @@
+channel,raw_train_flows,within_burst_holdout_flows,effective_train_flows,support_tier,status,treatment
+FTP-BRUTE,7938,1587,6351,TIER_A,ACTIVE,Active; full per-channel claims
+DOS-SLOWLORIS,5791,1158,4633,TIER_B,ACTIVE,Active; mandatory CIs + small-support stamp
+DOS-SLOWHTTPTEST,5499,1099,4400,TIER_B,ACTIVE,Active; mandatory CIs + small-support stamp
+DOS-HULK,231073,46214,184859,POLICY_EXCLUDED,EXCLUDED,Excluded from primary claims by policy (generator defect); sensitivity A7-H only
+DOS-GOLDENEYE,10293,2058,8235,TIER_A,ACTIVE,Active; full per-channel claims
+WEB,2180,436,1744,TIER_B,ACTIVE,Active under B2; mandatory CIs + small-support stamp
+BOT,1833,366,1467,TIER_B,ACTIVE,Conditional; joins mechanically if audit confirms support
+SSH-BRUTE,0,0,0,TIER_C,EXCLUDED,Alert-volume only under B2 (0 training support)
+DDOS,0,0,0,TIER_C,EXCLUDED,Unmonitored attack volume; misattribution report
+PORTSCAN,0,0,0,TIER_C,EXCLUDED,Unmonitored attack volume; misattribution report
+EXCLUDED-TINY,0,0,0,TIER_C,EXCLUDED,Excluded everywhere; counts reported

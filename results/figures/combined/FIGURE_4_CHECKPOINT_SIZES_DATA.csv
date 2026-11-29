@@ -1,0 +1,10 @@
+Model,Format,File_Size_Bytes,File_Size_MB
+LGBM 2026,LightGBM (.txt),4012310,4.01
+LGBM 2027,LightGBM (.txt),4344454,4.34
+LGBM 2028,LightGBM (.txt),3577274,3.58
+XGB 2026,XGBoost (.json),3650625,3.65
+XGB 2027,XGBoost (.json),3613647,3.61
+XGB 2028,XGBoost (.json),3533634,3.53
+RF 2026,Random Forest (.joblib),7936290,7.94
+RF 2027,Random Forest (.joblib),7974177,7.97
+RF 2028,Random Forest (.joblib),7912080,7.91

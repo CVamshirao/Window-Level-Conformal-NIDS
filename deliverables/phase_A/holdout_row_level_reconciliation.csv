@@ -1,0 +1,10 @@
+Attack label,Raw training flows,Holdout percentage applied,Campaign-level holdout flows,Window-by-window sum of holdout flows,Discrepancy,Effective training flows (campaign),Support tier,Primary model status
+Bot,1833,20%,366,364,2,1467,TIER_B,ACTIVE
+DoS GoldenEye,10293,20%,2058,2057,1,8235,TIER_A,ACTIVE
+DoS Hulk,231073,20%,46214,46214,0,184859,POLICY_EXCLUDED,SENSITIVITY_A7H_ONLY
+DoS Slowhttptest,5499,20%,1099,1099,0,4400,TIER_B,ACTIVE
+DoS slowloris,5791,20%,1158,1157,1,4633,TIER_B,ACTIVE
+FTP-Patator,7938,20%,1587,1585,2,6351,TIER_A,ACTIVE
+Web Attack - Brute Force,1507,20%,301,300,1,1206,TIER_B (sub-label),ACTIVE (as WEB)
+Web Attack - Sql Injection,21,20%,4,4,0,17,TIER_B (sub-label),ACTIVE (as WEB)
+Web Attack - XSS,652,20%,130,129,1,522,TIER_B (sub-label),ACTIVE (as WEB)

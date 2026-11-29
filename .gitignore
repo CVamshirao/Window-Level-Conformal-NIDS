@@ -1,0 +1,35 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large Raw Data Files & Archives (> 100MB rejected by GitHub)
+data/
+*.parquet
+*.zip
+*.bundle
+*.tar.gz
+*.csv.gz
+13_FINAL_SUBMISSION_PACKAGE/*.zip
+audit_workspace/
+kaggle_upload/
+extracted_colab_outputs/
+content/
+archive/
+temp_*
+*.log

@@ -1,0 +1,67 @@
+[
+  {
+    "partition_number": 47,
+    "filename": "merged_part_47.parquet",
+    "alt_filename": "merged_part.47.parquet",
+    "uncompressed_bytes": 32850651,
+    "compressed_bytes_in_zip": 29839909,
+    "crc32": "0x19f5b0c1",
+    "sha256": "8ec37bafb25ee2019a16ecc528739ffb503ded7d6ec9c631b47b25a5d15d12d9",
+    "num_rows": 1000000,
+    "num_columns": 55,
+    "num_row_groups": 1,
+    "compression": "SNAPPY"
+  },
+  {
+    "partition_number": 48,
+    "filename": "merged_part_48.parquet",
+    "alt_filename": "merged_part.48.parquet",
+    "uncompressed_bytes": 53272317,
+    "compressed_bytes_in_zip": 46186354,
+    "crc32": "0x428fee43",
+    "sha256": "8bf3a574308750d8665bcb460c9503f5da3ed1fe3109a75813d0a9d4f29e4443",
+    "num_rows": 1000000,
+    "num_columns": 55,
+    "num_row_groups": 1,
+    "compression": "SNAPPY"
+  },
+  {
+    "partition_number": 49,
+    "filename": "merged_part_49.parquet",
+    "alt_filename": "merged_part.49.parquet",
+    "uncompressed_bytes": 62402946,
+    "compressed_bytes_in_zip": 52985321,
+    "crc32": "0xd0e69456",
+    "sha256": "54db0491eb7a79427b80752e0bb74e2f3af3c142bb83d9f20dc1097773edc928",
+    "num_rows": 1000000,
+    "num_columns": 55,
+    "num_row_groups": 1,
+    "compression": "SNAPPY"
+  },
+  {
+    "partition_number": 50,
+    "filename": "merged_part_50.parquet",
+    "alt_filename": "merged_part.50.parquet",
+    "uncompressed_bytes": 37636139,
+    "compressed_bytes_in_zip": 31686289,
+    "crc32": "0x2b47a0f6",
+    "sha256": "955e6e092f24e7dd7502c82327cd1c257b8ef834dce9d30abb24dfbfc8ccd08c",
+    "num_rows": 1000000,
+    "num_columns": 55,
+    "num_row_groups": 1,
+    "compression": "SNAPPY"
+  },
+  {
+    "partition_number": 51,
+    "filename": "merged_part_51.parquet",
+    "alt_filename": "merged_part.51.parquet",
+    "uncompressed_bytes": 39799774,
+    "compressed_bytes_in_zip": 33763259,
+    "crc32": "0xe0ce1bc8",
+    "sha256": "1c15fa57559e2ff45f42f73f89880120944636896ad5e657ef7b32b759fc1b40",
+    "num_rows": 1000000,
+    "num_columns": 55,
+    "num_row_groups": 1,
+    "compression": "SNAPPY"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "manifest_version": "v2.0",
+  "cohort_name": "NF-CSE-CIC-IDS2018-v3 Pure Sub-Cohort",
+  "source_dataset": "NF-CSE-CIC-IDS2018-v3",
+  "source_purity": "100.0% (Zero cross-dataset contamination)",
+  "source_segments": [
+    {
+      "partition": 48,
+      "total_cse_flows": 672263,
+      "internal_cse_flows": 668688,
+      "external_infra_flows": 3575,
+      "row_range_in_partition": "173,612 to 999,999 (interleaved with BoT-IoT from 173,612 to 348,425)"
+    },
+    {
+      "partition": 49,
+      "total_cse_flows": 997261,
+      "internal_cse_flows": 991848,
+      "external_infra_flows": 5413,
+      "row_range_in_partition": "0 to 999,999 (interleaved with 2,739 UNSW-NB15 flows)"
+    },
+    {
+      "partition": 50,
+      "total_cse_flows": 6804,
+      "internal_cse_flows": 6781,
+      "external_infra_flows": 23,
+      "row_range_in_partition": "0 to 7,209 (interleaved with UNSW-NB15; followed by ToN-IoT from row 201,267)"
+    }
+  ],
+  "total_cohort_flows": 1676328,
+  "total_benign_flows": 1459389,
+  "total_attack_flows": 216939,
+  "total_15m_windows": 486,
+  "clean_windows_total": 307,
+  "attack_windows_total": 179,
+  "clean_calibration_pool_B": 53,
+  "order_floor_B_ge_9": true
+}
