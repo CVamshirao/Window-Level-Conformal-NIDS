@@ -1,0 +1,6 @@
+Created At: 2026-11-11T00:32:47+05:30
+Completed At: 2026-11-11T00:32:48+05:30
+Script ran on page and returned:
+```json
+{"isRunning":false,"totalOutputLines":205,"recentLog":["    print(f\"  [Metrics] Acc: {acc:.4f} | BalAcc: {bal_acc:.4f} | Macro-F1: {macro_f1:.4f} | W-F1: {weighted_f1:.4f} | Benign FAR: {benign_far:.6f}\")","--- Running Inference: LGBM_Combined_Seed_2026 (LightGBM, Seed 2026) ---"]}
+```

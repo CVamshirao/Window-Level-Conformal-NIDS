@@ -1,0 +1,51 @@
+# Resuming from a compaction
+
+You are continuing work on the task described above, but you have lost access to the full conversation history, and need to resume work efficiently using the progress summary below:
+
+# Parent Agent Messages
+The following were messages from your parent agent in the truncated conversation in chronological order:
+1. [Message] timestamp=2026-11-10T17:48:41Z sender=062d6559-4d4f-4d4d-aa26-0535fcc25f3d priority=MESSAGE_PRIORITY_HIGH content=You are the Colab Execution and Evaluation Subagent.
+The user has issued an explicit command: "AUTHORIZE ZERO-RETRAINING INFERENCE AND FINAL EVALUATION."
+Do NOT retrain, refit, or modify any model. The nine models (LightGBM, XGBoost, Random Forest across Seeds 2026, 2027, 2028) are completed and frozen in /content/drive/MyDrive/Dissertation_Phase2/deliverables/phase_2_combined/models/.
+
+Your mission is to execute the remaining zero-retraining evaluations directly on Google Colab:
+
+Evaluation 1: 2018 Afternoon Test Partition
+- Materialize test_2018_afternoon partition: exactly 319,916 flows (103,374 BENIGN + 216,542 Attacks across FTP-Brute 52,208; DoS-Slowloris 2,967; DoS-GoldenEye 11,207; DoS-SlowHTTPTest 37,770; Web 566; Bot 77,272).
+- Apply canonical 73 features, frozen pooled training medians (Flow Bytes/s: 556.7935, Flow Packets/s: 80.9516), float32 conversion.
+- Save to /content/drive/MyDrive/Dissertation_Phase2/data/processed/test_2018_afternoon.parquet.
+- Generate predictions for all 9 frozen models using chunked, memory-safe inference.
+- Save 9 score matrices to /content/drive/MyDrive/Dissertation_Phase2/deliverables/phase_2_combined/scores_afternoon_test/.
+- Compute seven-class per-class Precision, Recall, F1, Macro-F1, and Benign FAR.
+
+Evaluation 2: February 20/21 Open-World Stress Tests
+- February 20: LOIC-HTTP (578,241 flows) from Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv.
+- February 21: HOIC (686,012 flows) and LOIC-UDP (1,730 flows) from Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv.
+- Apply canonical 73 features and imputati
+<truncated 10709 bytes>
+tent/drive/MyDrive/Dissertation_Phase2/deliverables/phase_2_combined/scores_openworld_stress/`:
+     - `{model_id}_stress_feb20_scores.parquet`
+     - `{model_id}_stress_feb21_scores.parquet`
+   - Compute stress metrics:
+     - Attack detection rate at $\tau = 0.5$ ($\text{mean}(\max_{c \in \{1..6\}} P(c) \ge 0.5)$)
+     - Mean and median max attack probability
+     - Mean Benign probability ($P(0)$)
+     - Closed-set routing distributions (percentage routed to classes 0..6 under OOD stress)
+   - Update `/content/drive/MyDrive/Dissertation_Phase2/deliverables/phase_2_combined/manifests/PHASE_2_COMBINED_OPENWORLD_STRESS_METRICS.csv`.
+3. **Compile Master Evaluation Manifest:**
+   - Write `/content/drive/MyDrive/Dissertation_Phase2/deliverables/phase_2_combined/manifests/PHASE_2_COMBINED_STAGE3_EVALUATION_SCORE_MANIFEST.csv` registering all 27 new score matrices (9 for afternoon test + 9 for Feb 20 stress + 9 for Feb 21 stress) with row counts, byte sizes, and SHA-256 hashes.
+4. **Send Final Report:**
+   - Call `send_message` with recipient `062d6559-4d4f-4d4d-aa26-0535fcc25f3d` containing full tables, SHA-256 hashes, and mention that the session recording is saved in conversation artifacts.
+
+---
+
+### 7. Commitments & Constraints
+- **Zero Retraining:** Under no circumstances retrain, refit, or alter any model checkpoint.
+- **Preservation:** Do NOT touch or overwrite existing 54 score matrices in `deliverables/phase_2_combined/scores/` or baseline assets in `deliverables/phase_2/`.
+- **Reporting:** Communicate all findings, metrics, and manifests via `send_message` to caller `062d6559-4d4f-4d4d-aa26-0535fcc25f3d`. In the final message, note that the recording is available in conversation artifacts.
+</summary>
+
+# Conversation Logs
+Start with the compact transcript; if a step has `truncated_fields`, read only that specific line in `transcript_full.jsonl`:
+- `<appDataDir>/brain/<conversation-id>/.system_generated/logs/transcript.jsonl`
+- `<appDataDir>/brain/<conversation-id>/.system_generated/logs/transcript_full.jsonl`

@@ -1,0 +1,6 @@
+Created At: 2026-11-11T00:34:16+05:30
+Completed At: 2026-11-11T00:34:17+05:30
+Script ran on page and returned:
+```json
+"=== STAGE 2 INFERENCE & EVALUATION COMPLETED SUCCESSFULLY ===\n================================================================================\n                  model_id  accuracy  balanced_accuracy  macro_f1  benign_far\n0  LGBM_Combined_Seed_2026  0.487178           0.214595  0.197043    0.003879\n1  LGBM_Combined_Seed_2027  0.454557           0.247805  0.197247    0.004278\n2  LGBM_Combined_Seed_2028  0.551401           0.316329  0.306137    0.223518\n3   XGB_Combined_Seed_2026  0.924111           0.843276  0.871634    0.000406\n4   XGB_Combined_Seed_2027  0.924136           0.845298  0.873087    0.000413\n5   XGB_Combined_Seed_2028  0.924727           0.853633  0.877610    0.000413\n6    RF_Combined_Seed_2026  0.923077           0.812063  0.843369    0.000645\n7    RF_Combined_Seed_2027  0.923095           0.813321  0.844716    0.000580\n8    RF_Combined_Seed_2028  0.923124           0.812790  0.844173    0.000573\n"
+```

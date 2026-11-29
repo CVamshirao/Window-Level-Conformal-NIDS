@@ -1,0 +1,6 @@
+Created At: 2026-11-11T00:33:27+05:30
+Completed At: 2026-11-11T00:33:29+05:30
+Script ran on page and returned:
+```json
+{"isRunning":false,"recentLog":["    print(f\"  [Metrics] Acc: {acc:.4f} | BalAcc: {bal_acc:.4f} | Macro-F1: {macro_f1:.4f} | W-F1: {weighted_f1:.4f} | Benign FAR: {benign_far:.6f}\")","--- Running Inference: LGBM_Combined_Seed_2026 (LightGBM, Seed 2026) ---","  Exported score matrix: LGBM_Combined_Seed_2026_afternoon_test_scores.parquet (47,645 bytes, sha256=a844a48a620eab52...)","  [Metrics] Acc: 0.4872 | BalAcc: 0.2146 | Macro-F1: 0.1970 | W-F1: 0.3659 | Benign FAR: 0.003879","--- Running Inference: LGBM_Combined_Seed_2027 (LightGBM, Seed 2027) ---","  Exported score matrix: LGBM_Combined_Seed_2027_afternoon_test_scores.parquet (37,256 bytes, sha256=348a0c958fbdd0d1...)","  [Metrics] Acc: 0.4546 | BalAcc: 0.2478 | Macro-F1: 0.1972 | W-F1: 0.2992 | Benign FAR: 0.004278","--- Running Inference: LGBM_Combined_Seed_2028 (LightGBM, Seed 2028) ---","  Exported score matrix: LGBM_Combined_Seed_2028_afternoon_test_scores.parquet (112,913 bytes, sha256=05d74d2934803e3f...)","  [Metrics] Acc: 0.5514 | BalAcc: 0.3163 | Macro-F1: 0.3061 | W-F1: 0.5095 | Benign FAR: 0.223518","--- Running Inference: XGB_Combined_Seed_2026 (XGBoost, Seed 2026) ---"]}
+```

@@ -1,0 +1,6 @@
+Created At: 2026-11-11T00:33:07+05:30
+Completed At: 2026-11-11T00:33:08+05:30
+Script ran on page and returned:
+```json
+{"isRunning":false,"totalOutputLines":218,"recentLog":["    print(f\"  [Metrics] Acc: {acc:.4f} | BalAcc: {bal_acc:.4f} | Macro-F1: {macro_f1:.4f} | W-F1: {weighted_f1:.4f} | Benign FAR: {benign_far:.6f}\")","--- Running Inference: LGBM_Combined_Seed_2026 (LightGBM, Seed 2026) ---","  Exported score matrix: LGBM_Combined_Seed_2026_afternoon_test_scores.parquet (47,645 bytes, sha256=a844a48a620eab52...)","  [Metrics] Acc: 0.4872 | BalAcc: 0.2146 | Macro-F1: 0.1970 | W-F1: 0.3659 | Benign FAR: 0.003879","--- Running Inference: LGBM_Combined_Seed_2027 (LightGBM, Seed 2027) ---"]}
+```

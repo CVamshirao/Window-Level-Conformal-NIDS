@@ -1,0 +1,163 @@
+[
+  {
+    "file": "train_primary.parquet",
+    "exists": true,
+    "size_bytes": 114660402,
+    "sha256": "a4981b62a7fcb1bf078ab375446f5cf9080ca60794e8874cd546988a925731cc",
+    "num_rows": 1062665,
+    "num_cols": 80,
+    "label_col": null,
+    "label_dist": {},
+    "col_sample": [
+      "Source Port",
+      "Protocol",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean"
+    ],
+    "col_total_count": 80
+  },
+  {
+    "file": "train_2018_primary.parquet",
+    "exists": true,
+    "size_bytes": 220818411,
+    "sha256": "c90842eb68429437a60b671a6ba77787ce7437d0caa971c40c56f6f659f90d33",
+    "num_rows": 2403525,
+    "num_cols": 80,
+    "label_col": null,
+    "label_dist": {},
+    "col_sample": [
+      "Protocol",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean",
+      "Fwd Packet Length Std"
+    ],
+    "col_total_count": 80
+  },
+  {
+    "file": "val.parquet",
+    "exists": true,
+    "size_bytes": 8567718,
+    "sha256": "5f501ed63c45393d2290f8c6830c061cb250c013c22e1431b2f74b65fa52da70",
+    "num_rows": 77436,
+    "num_cols": 80,
+    "label_col": null,
+    "label_dist": {},
+    "col_sample": [
+      "Source Port",
+      "Protocol",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean"
+    ],
+    "col_total_count": 80
+  },
+  {
+    "file": "holdout.parquet",
+    "exists": true,
+    "size_bytes": 3977568,
+    "sha256": "ec28b12ccfd7534bbae7e8d1c1609b06520a3ec60265855fe1b4e592a2356083",
+    "num_rows": 52918,
+    "num_cols": 80,
+    "label_col": null,
+    "label_dist": {},
+    "col_sample": [
+      "Source Port",
+      "Protocol",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean"
+    ],
+    "col_total_count": 80
+  },
+  {
+    "file": "cal.parquet",
+    "exists": true,
+    "size_bytes": 31246400,
+    "sha256": "5f920409b5e61d0341fe673c3c20497de23f3ee3d849e4517a4d73d9f35f4d0b",
+    "num_rows": 289371,
+    "num_cols": 80,
+    "label_col": null,
+    "label_dist": {},
+    "col_sample": [
+      "Source Port",
+      "Protocol",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean"
+    ],
+    "col_total_count": 80
+  },
+  {
+    "file": "test.parquet",
+    "exists": true,
+    "size_bytes": 86922346,
+    "sha256": "5aee6ec59ef29a86c80a11bec254c36024a27824a969e5c520a25a65252c1fb4",
+    "num_rows": 992327,
+    "num_cols": 80,
+    "label_col": null,
+    "label_dist": {},
+    "col_sample": [
+      "Source Port",
+      "Protocol",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean"
+    ],
+    "col_total_count": 80
+  },
+  {
+    "file": "train_a7h.parquet",
+    "exists": true,
+    "size_bytes": 130422167,
+    "sha256": "c91dfb602b063f9aa3fd9482f515abc85223df333ce84eaf98a7aa705869fc2e",
+    "num_rows": 1247524,
+    "num_cols": 80,
+    "label_col": null,
+    "label_dist": {},
+    "col_sample": [
+      "Source Port",
+      "Protocol",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean"
+    ],
+    "col_total_count": 80
+  }
+]

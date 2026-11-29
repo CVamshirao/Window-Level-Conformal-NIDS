@@ -1,0 +1,25 @@
+dataset,raw_label,canonical_class,class_id,experiment_role,total_raw_flows,train_flows,val_flows,purge_flows,cal_flows,test_flows,accounting_notes
+CIC-IDS2017,BENIGN,BENIGN,0,BACKGROUND_BENIGN,2273097,1035835,77359,170643,287690,702570,"Cleaned valid benign flows across all 8 files. 287,690 in Cal (14 clean windows retained)."
+CIC-IDS2017,FTP-Patator,FTP-BRUTE,1,PRIMARY_MONITORED,7938,7938,0,0,0,0,Tuesday morning attack. Monitored Channel 1.
+CIC-IDS2017,DoS Slowloris,DOS-SLOWLORIS,2,PRIMARY_MONITORED,5796,5791,0,0,5,0,Wednesday morning attack. 5 flows in contaminated Cal window dropped per D14. Monitored Channel 2.
+CIC-IDS2017,DoS Slowhttptest,DOS-SLOWHTTPTEST,3,PRIMARY_MONITORED,5499,5499,0,0,0,0,Wednesday morning attack. Monitored Channel 3.
+CIC-IDS2017,DoS GoldenEye,DOS-GOLDENEYE,4,PRIMARY_MONITORED,10293,10293,0,0,0,0,Wednesday morning attack. Monitored Channel 4.
+CIC-IDS2017,Web Attack - Brute Force / XSS / Sql Injection,WEB,5,PRIMARY_MONITORED,2180,2180,0,0,0,0,"Thursday morning attack (Brute Force: 1507, XSS: 652, SQLi: 21). Monitored Channel 5."
+CIC-IDS2017,Bot,BOT,6,PRIMARY_MONITORED,1966,1467,70,63,0,366,"Friday morning Ares Botnet. 1,467 Train + 70 Val + 63 Purge + 366 Holdout/Test = 1,966 exact. Monitored Channel 6."
+CIC-IDS2017,DoS Hulk,DOS-HULK,-1,OPEN_WORLD_EVALUATION,231073,0,0,0,0,231073,Omitted from primary K=6 training per Methodology v3.2.3. Evaluated as open-world stress test (evaluated in A7-H arm only).
+CIC-IDS2017,DDoS,DDOS,-1,OPEN_WORLD_EVALUATION,128027,0,0,0,0,128027,Friday afternoon attack. Evaluated out-of-distribution in Test partition (44 windows).
+CIC-IDS2017,PortScan,PORTSCAN,-1,OPEN_WORLD_EVALUATION,158930,0,7,0,365,158558,"Friday afternoon attack. 365 flows in contaminated Cal windows purged per D14. 158,558 in Test."
+CIC-IDS2017,SSH-Patator,SSH-BRUTE,-1,OPEN_WORLD_EVALUATION,5897,1446,0,0,1308,3143,"Tuesday afternoon attack. 1,308 in contaminated Cal purged per D14. 3,143 in Test."
+CIC-IDS2017,Infiltration,INFILTRATION,-1,EXCLUDED_TINY,36,15,0,0,3,18,Thursday afternoon attack. Extremely small support (N=36). Excluded-Tiny.
+CIC-IDS2017,Heartbleed,HEARTBLEED,-1,EXCLUDED_TINY,11,0,0,0,0,11,Wednesday afternoon attack. Extremely small support (N=11). Excluded-Tiny.
+CSE-CIC-IDS2018,Benign,BENIGN,0,BACKGROUND_BENIGN,13484708,2000000,300000,150000,200000,2200000,"Total benign flows in 2018. Training capped at 2,000,000 flows using systematic time-distributed sampling (seed 2026)."
+CSE-CIC-IDS2018,FTP-BruteForce,FTP-BRUTE,1,PRIMARY_MONITORED,193360,116016,19336,5800,0,52208,Wednesday 14-02-2018 attack. Harmonized Monitored Channel 1.
+CSE-CIC-IDS2018,DoS attacks-Slowloris,DOS-SLOWLORIS,2,PRIMARY_MONITORED,10990,6594,1099,330,0,2967,Thursday 15-02-2018 attack. Harmonized Monitored Channel 2.
+CSE-CIC-IDS2018,DoS attacks-SlowHTTPTest,DOS-SLOWHTTPTEST,3,PRIMARY_MONITORED,139890,83934,13989,4197,0,37770,Friday 16-02-2018 attack. Harmonized Monitored Channel 3.
+CSE-CIC-IDS2018,DoS attacks-GoldenEye,DOS-GOLDENEYE,4,PRIMARY_MONITORED,41508,24905,4151,1245,0,11207,Thursday 15-02-2018 attack. Harmonized Monitored Channel 4.
+CSE-CIC-IDS2018,Brute Force -Web / XSS / SQL Injection,WEB,5,PRIMARY_MONITORED,928,362,0,0,0,566,Multi-day isolation: Train on 22-02-2018 (362 flows); Test on 23-02-2018 (566 flows). Harmonized Monitored Channel 5.
+CSE-CIC-IDS2018,Bot,BOT,6,PRIMARY_MONITORED,286191,171714,28619,8586,0,77272,Friday 02-03-2018 attack. 145x sample volume over 2017. Harmonized Monitored Channel 6.
+CSE-CIC-IDS2018,DoS attacks-Hulk,DOS-HULK,-1,OPEN_WORLD_EVALUATION,461912,0,0,0,0,461912,Friday 16-02-2018 attack. Open-world evaluation category.
+CSE-CIC-IDS2018,DDOS attack-HOIC / LOIC-HTTP / LOIC-UDP,DDOS,-1,OPEN_WORLD_EVALUATION,1264253,578241,0,0,0,686012,Campaign isolation: Train on 20-02-2018 (LOIC); Test on 21-02-2018 (HOIC). Open-world evaluation category.
+CSE-CIC-IDS2018,SSH-Bruteforce,SSH-BRUTE,-1,OPEN_WORLD_EVALUATION,187589,0,0,0,0,187589,Wednesday 14-02-2018 attack. Open-world evaluation category.
+CSE-CIC-IDS2018,Infilteration,INFILTRATION,-1,OPEN_WORLD_EVALUATION,161934,68871,0,0,0,93063,"Campaign isolation: Train on 28-02-2018 (68,871); Test on 01-03-2018 (93,063). Open-world evaluation category."

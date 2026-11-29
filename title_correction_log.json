@@ -1,0 +1,847 @@
+[
+  {
+    "file": "COMPLETE_NIDS_DISSERTATION_PROJECT_HANDOFF.md",
+    "changes": [
+      {
+        "pattern": "Multi-Class Flow-Based Network Intrusion Detection with Conformal Risk Control and Severity-Weighted Joint Calibration across Temporal and Cross-Environment Distribution Shift",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "FINAL_TEMPORAL_PARTITION_INTEGRITY_REPORT.md",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "Phase3_SBTWPCO_Baseline_V1_Evaluation_Report.md",
+    "changes": [
+      {
+        "pattern": "## M.Tech Dissertation: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "## M.Tech Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "PHASE_2_FINAL_PREPROCESSING_REMEDIATION_AND_INSTALLATION_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Dissertation Project:** AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Dissertation Title:** Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "title_correction_log.json",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 9
+      },
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 2
+      },
+      {
+        "pattern": "Multi-Class Flow-Based Network Intrusion Detection with Conformal Risk Control and Severity-Weighted Joint Calibration across Temporal and Cross-Environment Distribution Shift",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 3
+      },
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 28
+      },
+      {
+        "pattern": "**Dissertation Project:** AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Dissertation Title:** Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      },
+      {
+        "pattern": "**Dissertation Project: AI-Based Network Intrusion Detection System**",
+        "replacement": "**Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection**",
+        "count": 3
+      },
+      {
+        "pattern": "## M.Tech Dissertation: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "## M.Tech Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 5
+      },
+      {
+        "pattern": "# Dissertation Project: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "# Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "file": "audit_deliverables\\FINAL_AUDIT_CLOSURE.md",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "audit_deliverables\\FINAL_SCIENTIFIC_CONSISTENCY_CHECK.md",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "audit_deliverables\\FINAL_TEMPORAL_PARTITION_INTEGRITY_REPORT.md",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "audit_deliverables\\FINAL_UNRESOLVED_DISCREPANCY_RECONCILIATION.md",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "audit_deliverables\\Manual_Information_Required_From_Vamshi.md",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "audit_deliverables\\Phase2_Phase3_Discrepancy_Resolution_Report.md",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "audit_deliverables\\Phase2_Phase3_Master_Audit.md",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "collab_notebook\\Phase2_Dataset_Preparation_Colab_new.ipynb",
+    "changes": [
+      {
+        "pattern": "**Dissertation Project: AI-Based Network Intrusion Detection System**",
+        "replacement": "**Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection**",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "collab_notebook\\Phase2_Stage3_Primary_Training_MAIN_FINAL_COLAB.ipynb",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "collab_notebook\\Phase3_Projector_Training_COLAB.ipynb",
+    "changes": [
+      {
+        "pattern": "## M.Tech Dissertation: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "## M.Tech Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "configs\\phase_3\\phase_3_architecture.yaml",
+    "changes": [
+      {
+        "pattern": "# Dissertation Project: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "# Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "configs\\phase_3\\phase_3_partitions.yaml",
+    "changes": [
+      {
+        "pattern": "# Dissertation Project: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "# Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FIGURE_CATALOGUE_AND_REVIEW.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_AI_NIDS_PROJECT_STATUS_AND_NEXT_PHASE_INVESTIGATION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_AUTHORITATIVE_PARTITION_RECONCILIATION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_EXISTING_CHECKPOINT_VERIFICATION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_FIGURE_CATALOGUE.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_INDEPENDENT_MODEL_PERFORMANCE.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_M2_CALIBRATION_RESULTS.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_M2_METHODOLOGY_PREREQUISITE_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_PAPER_FIGURE_SELECTION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_POST_M2_MODEL_COMPARISON.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_REMEDIATION_AND_NEXT_STEPS.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_SCORE_MATRIX_ALIGNMENT_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_SUPERVISOR_DECISION_AND_NEXT_STEPS.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\FINAL_SUPERVISOR_EXECUTIVE_SUMMARY.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\MASTER_END_TO_END_AI_NIDS_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\MASTER_FINAL_AI_NIDS_SUPERVISOR_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\PAPER_READY_FIGURE_SELECTION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\REMEDIATION_AND_NEXT_STEPS.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\comprehensive_dissertation_audit\\SUPERVISOR_EXECUTIVE_SUMMARY.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\phase_2_stage_5\\STAGE5_BASELINE_AND_SUCCESS_CRITERIA.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\phase_2_stage_5\\STAGE5_DATASET_AND_LEAKAGE_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\phase_2_stage_5\\STAGE5_EXECUTION_CHECKLIST.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\phase_2_stage_5\\STAGE5_EXPERIMENTAL_PROTOCOL.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "content\\drive\\MyDrive\\Dissertation_Phase2\\reports\\phase_2_stage_5\\STAGE5_HARDWARE_FEASIBILITY.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "deliverables\\COMPLETE_NIDS_DISSERTATION_PROJECT_HANDOFF.md",
+    "changes": [
+      {
+        "pattern": "Multi-Class Flow-Based Network Intrusion Detection with Conformal Risk Control and Severity-Weighted Joint Calibration across Temporal and Cross-Environment Distribution Shift",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "deliverables\\phase_3\\PHASE3_SBTW_PCO_BASELINE_V1_EVALUATION_REPORT.md",
+    "changes": [
+      {
+        "pattern": "## M.Tech Dissertation: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "## M.Tech Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "extracted_colab_outputs\\cell_19_figures.txt",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "frontend\\README.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "frontend\\src\\data\\nidsData.js",
+    "changes": [
+      {
+        "pattern": "title: \"AI-NIDS: Multi-Dataset Flow-Based Network Intrusion Detection\",",
+        "replacement": "title: \"Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection\",",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "notebooks\\Phase2_Dataset_Preparation_Colab.ipynb",
+    "changes": [
+      {
+        "pattern": "**Dissertation Project: AI-Based Network Intrusion Detection System**",
+        "replacement": "**Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection**",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "notebooks\\Phase3_Projector_Training_COLAB.ipynb",
+    "changes": [
+      {
+        "pattern": "## M.Tech Dissertation: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "## M.Tech Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "phase4_confirmatory\\freeze_file_template.yaml",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection and Monitoring System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "phase4_confirmatory\\nids_window\\day_split_b2_4.py",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "phase4_confirmatory\\scripts\\window_feasibility_audit_b2_4.py",
+    "changes": [
+      {
+        "pattern": "Design and Implementation of an AI-Based Real-Time Network Intrusion Detection System",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FIGURE_CATALOGUE_AND_REVIEW.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_AI_NIDS_PROJECT_STATUS_AND_NEXT_PHASE_INVESTIGATION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_AUTHORITATIVE_PARTITION_RECONCILIATION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_EXISTING_CHECKPOINT_VERIFICATION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_FIGURE_CATALOGUE.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_INDEPENDENT_MODEL_PERFORMANCE.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_M2_CALIBRATION_RESULTS.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_M2_METHODOLOGY_PREREQUISITE_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_PAPER_FIGURE_SELECTION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_POST_M2_MODEL_COMPARISON.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_REMEDIATION_AND_NEXT_STEPS.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_SCORE_MATRIX_ALIGNMENT_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_SUPERVISOR_DECISION_AND_NEXT_STEPS.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\FINAL_SUPERVISOR_EXECUTIVE_SUMMARY.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\MASTER_END_TO_END_AI_NIDS_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\MASTER_FINAL_AI_NIDS_SUPERVISOR_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\PAPER_READY_FIGURE_SELECTION.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\REMEDIATION_AND_NEXT_STEPS.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\comprehensive_dissertation_audit\\SUPERVISOR_EXECUTIVE_SUMMARY.md",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System (AI-NIDS)",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\phase_2_stage_5\\STAGE5_BASELINE_AND_SUCCESS_CRITERIA.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\phase_2_stage_5\\STAGE5_DATASET_AND_LEAKAGE_AUDIT.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\phase_2_stage_5\\STAGE5_EXECUTION_CHECKLIST.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\phase_2_stage_5\\STAGE5_EXPERIMENTAL_PROTOCOL.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "reports\\phase_2_stage_5\\STAGE5_HARDWARE_FEASIBILITY.md",
+    "changes": [
+      {
+        "pattern": "**Project:** AI-Based Network Intrusion Detection System (AI-NIDS) M.Tech Dissertation",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "scripts\\build_colab_prep_notebook.py",
+    "changes": [
+      {
+        "pattern": "**Dissertation Project: AI-Based Network Intrusion Detection System**",
+        "replacement": "**Dissertation Title: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection**",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "scripts\\build_handoff_doc.py",
+    "changes": [
+      {
+        "pattern": "Multi-Class Flow-Based Network Intrusion Detection with Conformal Risk Control and Severity-Weighted Joint Calibration across Temporal and Cross-Environment Distribution Shift",
+        "replacement": "Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "scripts\\build_release_notebook_definitive.py",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "scripts\\extracted_cell_14_figures_code.py",
+    "changes": [
+      {
+        "pattern": "**Project:** M.Tech Dissertation \u2014 AI-Based Network Intrusion Detection System",
+        "replacement": "**Project:** M.Tech Dissertation \u2014 Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "scripts\\generate_phase3_colab_notebook.py",
+    "changes": [
+      {
+        "pattern": "## M.Tech Dissertation: Autonomous Network Intrusion Detection Benchmark",
+        "replacement": "## M.Tech Dissertation: Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "file": "scripts\\update_nids_data.py",
+    "changes": [
+      {
+        "pattern": "title: \"AI-NIDS: Multi-Dataset Flow-Based Network Intrusion Detection\",",
+        "replacement": "title: \"Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection\",",
+        "count": 1
+      }
+    ]
+  }
+]

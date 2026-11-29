@@ -1,0 +1,81 @@
+partition_scope,split_role,class_category,class_name,class_id,exact_flow_count,percentage_of_partition,inclusion_in_primary_loss,accounting_notes
+CIC-IDS2017,TRAIN,BACKGROUND_BENIGN,BENIGN,0,1035835,97.4752%,INCLUDED_PRIMARY,Monday full benign plus benign flows from Tuesday to Friday mornings.
+CIC-IDS2017,TRAIN,MONITORED_ATTACK,FTP-BRUTE,1,6351,0.5977%,INCLUDED_PRIMARY,Tuesday morning FTP-Patator (80% chronological training slice of 7938 flows).
+CIC-IDS2017,TRAIN,MONITORED_ATTACK,DOS-SLOWLORIS,2,4633,0.4360%,INCLUDED_PRIMARY,Wednesday morning DoS Slowloris (80% chronological training slice of 5791 flows).
+CIC-IDS2017,TRAIN,MONITORED_ATTACK,DOS-SLOWHTTPTEST,3,4400,0.4141%,INCLUDED_PRIMARY,Wednesday morning DoS Slowhttptest (80% chronological training slice of 5499 flows).
+CIC-IDS2017,TRAIN,MONITORED_ATTACK,DOS-GOLDENEYE,4,8235,0.7750%,INCLUDED_PRIMARY,Wednesday morning DoS GoldenEye (80% chronological training slice of 10293 flows).
+CIC-IDS2017,TRAIN,MONITORED_ATTACK,WEB,5,1744,0.1641%,INCLUDED_PRIMARY,Thursday morning Web Attacks (80% chronological training slice of 2180 flows).
+CIC-IDS2017,TRAIN,MONITORED_ATTACK,BOT,6,1467,0.1381%,INCLUDED_PRIMARY,Friday morning Ares Botnet (74.6% chronological training slice of 1966 flows).
+CIC-IDS2017,TRAIN,OPEN_WORLD,DOS-HULK,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in holdout partition (46214 flows).
+CIC-IDS2017,TRAIN,OPEN_WORLD,DDOS,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in Friday test partition (128027 flows).
+CIC-IDS2017,TRAIN,OPEN_WORLD,PORTSCAN,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in Friday test partition (158558 flows).
+CIC-IDS2017,TRAIN,OPEN_WORLD,SSH-BRUTE,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in test partition (3143 flows).
+CIC-IDS2017,TRAIN,OPEN_WORLD,INFILTRATION,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in test partition (18 flows).
+CIC-IDS2017,TRAIN,OPEN_WORLD,HEARTBLEED,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in test partition (11 flows).
+CIC-IDS2017,VAL,BACKGROUND_BENIGN,BENIGN,0,77359,99.8993%,INCLUDED_EVALUATION,Intermediate Friday morning benign slice.
+CIC-IDS2017,VAL,MONITORED_ATTACK,BOT,6,70,0.0904%,INCLUDED_EVALUATION,Intermediate Friday morning Ares Botnet slice (used for score-quantile path derivation).
+CIC-IDS2017,VAL,OPEN_WORLD,PORTSCAN,-1,7,0.0090%,STRICTLY_EXCLUDED,Contaminated boundary flows discarded from primary validation evaluation.
+CIC-IDS2017,CAL,BACKGROUND_BENIGN,BENIGN,0,287690,100.0000%,INCLUDED_CALIBRATION,Clean calibration windows (B=14) after D14 purges. Zero attack contamination.
+CIC-IDS2017,CAL_PURGED,OPEN_WORLD,SSH-BRUTE,-1,1308,0.0000%,STRICTLY_EXCLUDED,Purged contaminated calibration window flows per Decision D14.
+CIC-IDS2017,CAL_PURGED,OPEN_WORLD,PORTSCAN,-1,365,0.0000%,STRICTLY_EXCLUDED,Purged contaminated calibration window flows per Decision D14.
+CIC-IDS2017,CAL_PURGED,MONITORED_ATTACK,DOS-SLOWLORIS,-1,5,0.0000%,STRICTLY_EXCLUDED,Purged contaminated calibration window flows per Decision D14.
+CIC-IDS2017,CAL_PURGED,OPEN_WORLD,INFILTRATION,-1,3,0.0000%,STRICTLY_EXCLUDED,Purged contaminated calibration window flows per Decision D14.
+CIC-IDS2017,HOLDOUT,BACKGROUND_BENIGN,BENIGN,0,0,0.0000%,NOT_APPLICABLE,Pure attack holdout partition (20% held-out burst tail).
+CIC-IDS2017,HOLDOUT,MONITORED_ATTACK,FTP-BRUTE,1,1587,2.9990%,INCLUDED_HOLDOUT,20% chronological held-out attack burst tail.
+CIC-IDS2017,HOLDOUT,MONITORED_ATTACK,DOS-SLOWLORIS,2,1158,2.1883%,INCLUDED_HOLDOUT,20% chronological held-out attack burst tail.
+CIC-IDS2017,HOLDOUT,MONITORED_ATTACK,DOS-SLOWHTTPTEST,3,1099,2.0768%,INCLUDED_HOLDOUT,20% chronological held-out attack burst tail.
+CIC-IDS2017,HOLDOUT,MONITORED_ATTACK,DOS-GOLDENEYE,4,2058,3.8890%,INCLUDED_HOLDOUT,20% chronological held-out attack burst tail.
+CIC-IDS2017,HOLDOUT,MONITORED_ATTACK,WEB,5,436,0.8239%,INCLUDED_HOLDOUT,20% chronological held-out attack burst tail.
+CIC-IDS2017,HOLDOUT,MONITORED_ATTACK,BOT,6,366,0.6916%,INCLUDED_HOLDOUT,18.6% chronological held-out attack burst tail.
+CIC-IDS2017,HOLDOUT,OPEN_WORLD,DOS-HULK,-1,46214,87.3313%,STRICTLY_EXCLUDED,Open-world evaluation in holdout partition.
+CIC-IDS2017,TEST,BACKGROUND_BENIGN,BENIGN,0,702570,70.8003%,INCLUDED_TEST,Uncapped test benign flows across 44 windows.
+CIC-IDS2017,TEST,OPEN_WORLD,PORTSCAN,-1,158558,15.9784%,INCLUDED_OPEN_WORLD,Friday afternoon PortScan evaluation.
+CIC-IDS2017,TEST,OPEN_WORLD,DDOS,-1,128027,12.9017%,INCLUDED_OPEN_WORLD,Friday afternoon DDoS evaluation.
+CIC-IDS2017,TEST,OPEN_WORLD,SSH-BRUTE,-1,3143,0.3167%,INCLUDED_OPEN_WORLD,Tuesday afternoon SSH-Patator evaluation.
+CIC-IDS2017,TEST,OPEN_WORLD,INFILTRATION,-1,18,0.0018%,INCLUDED_OPEN_WORLD,Thursday afternoon Infiltration evaluation.
+CIC-IDS2017,TEST,OPEN_WORLD,HEARTBLEED,-1,11,0.0011%,INCLUDED_OPEN_WORLD,Wednesday afternoon Heartbleed evaluation.
+CSE-CIC-IDS2018,TRAIN,BACKGROUND_BENIGN,BENIGN,0,2000000,83.2110%,INCLUDED_PRIMARY,Systematic time-distributed sample from 13.48M benign flows across 10 days (seed 2026).
+CSE-CIC-IDS2018,TRAIN,MONITORED_ATTACK,FTP-BRUTE,1,116016,4.8269%,INCLUDED_PRIMARY,Wednesday 14-02 FTP-BruteForce (first 60% chronological training slice of 193360 flows).
+CSE-CIC-IDS2018,TRAIN,MONITORED_ATTACK,DOS-SLOWLORIS,2,6594,0.2743%,INCLUDED_PRIMARY,Thursday 15-02 DoS-Slowloris (first 60% chronological training slice of 10990 flows).
+CSE-CIC-IDS2018,TRAIN,MONITORED_ATTACK,DOS-SLOWHTTPTEST,3,83934,3.4921%,INCLUDED_PRIMARY,Friday 16-02 DoS-SlowHTTPTest (first 60% chronological training slice of 139890 flows).
+CSE-CIC-IDS2018,TRAIN,MONITORED_ATTACK,DOS-GOLDENEYE,4,24905,1.0362%,INCLUDED_PRIMARY,Thursday 15-02 DoS-GoldenEye (first 60% chronological training slice of 41508 flows).
+CSE-CIC-IDS2018,TRAIN,MONITORED_ATTACK,WEB,5,362,0.0151%,INCLUDED_PRIMARY,Thursday 22-02 Web Attacks Day A full campaign (362 flows).
+CSE-CIC-IDS2018,TRAIN,MONITORED_ATTACK,BOT,6,171714,7.1443%,INCLUDED_PRIMARY,Friday 02-03 Ares Botnet (first 60% chronological training slice of 286191 flows).
+CSE-CIC-IDS2018,TRAIN,OPEN_WORLD,DOS-HULK,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated out-of-distribution (461912 flows).
+CSE-CIC-IDS2018,TRAIN,OPEN_WORLD,DDOS,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in test partition (1264253 flows).
+CSE-CIC-IDS2018,TRAIN,OPEN_WORLD,PORTSCAN,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero PortScan flows in CSE-CIC-IDS2018.
+CSE-CIC-IDS2018,TRAIN,OPEN_WORLD,SSH-BRUTE,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in test partition (187589 flows).
+CSE-CIC-IDS2018,TRAIN,OPEN_WORLD,INFILTRATION,-1,0,0.0000%,STRICTLY_EXCLUDED,Zero flows enter primary training. Evaluated in test partition (161934 flows).
+CSE-CIC-IDS2018,VAL,BACKGROUND_BENIGN,BENIGN,0,300000,81.6999%,INCLUDED_EVALUATION,Intermediate 10% benign chronological slices from 14-Feb, 15-Feb, 16-Feb, 02-Mar.
+CSE-CIC-IDS2018,VAL,MONITORED_ATTACK,FTP-BRUTE,1,19336,5.2657%,INCLUDED_EVALUATION,Intermediate 10% chronological validation slice.
+CSE-CIC-IDS2018,VAL,MONITORED_ATTACK,DOS-SLOWLORIS,2,1099,0.2993%,INCLUDED_EVALUATION,Intermediate 10% chronological validation slice.
+CSE-CIC-IDS2018,VAL,MONITORED_ATTACK,DOS-SLOWHTTPTEST,3,13989,3.8096%,INCLUDED_EVALUATION,Intermediate 10% chronological validation slice.
+CSE-CIC-IDS2018,VAL,MONITORED_ATTACK,DOS-GOLDENEYE,4,4151,1.1304%,INCLUDED_EVALUATION,Intermediate 10% chronological validation slice.
+CSE-CIC-IDS2018,VAL,MONITORED_ATTACK,WEB,5,0,0.0000%,NOT_APPLICABLE,Web Attacks split by calendar day (Day A=Train, Day B=Test).
+CSE-CIC-IDS2018,VAL,MONITORED_ATTACK,BOT,6,28619,7.7937%,INCLUDED_EVALUATION,Intermediate 10% chronological validation slice.
+CSE-CIC-IDS2018,CAL,BACKGROUND_BENIGN,BENIGN,0,200000,100.0000%,INCLUDED_CALIBRATION,Clean calibration windows (B=53) from unpolluted recording days. Zero attack contamination.
+CSE-CIC-IDS2018,TEST,BACKGROUND_BENIGN,BENIGN,0,2200000,49.3337%,INCLUDED_TEST,Uncapped test benign flows.
+CSE-CIC-IDS2018,TEST,MONITORED_ATTACK,FTP-BRUTE,1,52208,1.1707%,INCLUDED_TEST,Remaining 20% held-out test burst tail.
+CSE-CIC-IDS2018,TEST,MONITORED_ATTACK,DOS-SLOWLORIS,2,2967,0.0665%,INCLUDED_TEST,Remaining 20% held-out test burst tail.
+CSE-CIC-IDS2018,TEST,MONITORED_ATTACK,DOS-SLOWHTTPTEST,3,37770,0.8470%,INCLUDED_TEST,Remaining 20% held-out test burst tail.
+CSE-CIC-IDS2018,TEST,MONITORED_ATTACK,DOS-GOLDENEYE,4,11207,0.2513%,INCLUDED_TEST,Remaining 20% held-out test burst tail.
+CSE-CIC-IDS2018,TEST,MONITORED_ATTACK,WEB,5,566,0.0127%,INCLUDED_TEST,Friday 23-02 Web Attacks Day B full campaign (566 flows).
+CSE-CIC-IDS2018,TEST,MONITORED_ATTACK,BOT,6,77272,1.7328%,INCLUDED_TEST,Remaining 20% held-out test burst tail.
+CSE-CIC-IDS2018,TEST,OPEN_WORLD,DOS-HULK,-1,461912,10.3581%,INCLUDED_OPEN_WORLD,Friday 16-02 DoS-Hulk evaluation.
+CSE-CIC-IDS2018,TEST,OPEN_WORLD,DDOS,-1,1264253,28.3503%,INCLUDED_OPEN_WORLD,Tuesday 20-02 (LOIC) and Wednesday 21-02 (HOIC) DDoS evaluation.
+CSE-CIC-IDS2018,TEST,OPEN_WORLD,SSH-BRUTE,-1,187589,4.2066%,INCLUDED_OPEN_WORLD,Wednesday 14-02 SSH-Bruteforce evaluation.
+CSE-CIC-IDS2018,TEST,OPEN_WORLD,INFILTRATION,-1,161934,3.6313%,INCLUDED_OPEN_WORLD,Wednesday 28-02 and Thursday 01-03 Infiltration evaluation.
+COMBINED_PRIMARY,TRAIN,BACKGROUND_BENIGN,BENIGN,0,3035835,87.5900%,INCLUDED_PRIMARY,Unified pooled training benign flows (1035835 from 2017 + 2000000 from 2018).
+COMBINED_PRIMARY,TRAIN,MONITORED_ATTACK,FTP-BRUTE,1,122367,3.5303%,INCLUDED_PRIMARY,Unified pooled training FTP-Brute (6351 from 2017 + 116016 from 2018).
+COMBINED_PRIMARY,TRAIN,MONITORED_ATTACK,DOS-SLOWLORIS,2,11227,0.3239%,INCLUDED_PRIMARY,Unified pooled training DoS-Slowloris (4633 from 2017 + 6594 from 2018).
+COMBINED_PRIMARY,TRAIN,MONITORED_ATTACK,DOS-SLOWHTTPTEST,3,88334,2.5484%,INCLUDED_PRIMARY,Unified pooled training DoS-SlowHTTPTest (4400 from 2017 + 83934 from 2018).
+COMBINED_PRIMARY,TRAIN,MONITORED_ATTACK,DOS-GOLDENEYE,4,33140,0.9561%,INCLUDED_PRIMARY,Unified pooled training DoS-GoldenEye (8235 from 2017 + 24905 from 2018).
+COMBINED_PRIMARY,TRAIN,MONITORED_ATTACK,WEB,5,2106,0.0608%,INCLUDED_PRIMARY,Unified pooled training Web Attacks (1744 from 2017 + 362 from 2018).
+COMBINED_PRIMARY,TRAIN,MONITORED_ATTACK,BOT,6,173181,4.9963%,INCLUDED_PRIMARY,Unified pooled training Ares Botnet (1467 from 2017 + 171714 from 2018).
+COMBINED_PRIMARY,TRAIN,OPEN_WORLD,DOS-HULK,-1,0,0.0000%,STRICTLY_EXCLUDED,PROVEN ZERO: Zero DoS Hulk flows enter combined primary training loss.
+COMBINED_PRIMARY,TRAIN,OPEN_WORLD,DDOS,-1,0,0.0000%,STRICTLY_EXCLUDED,PROVEN ZERO: Zero DDoS (LOIC/HOIC) flows enter combined primary training loss.
+COMBINED_PRIMARY,TRAIN,OPEN_WORLD,PORTSCAN,-1,0,0.0000%,STRICTLY_EXCLUDED,PROVEN ZERO: Zero PortScan flows enter combined primary training loss.
+COMBINED_PRIMARY,TRAIN,OPEN_WORLD,SSH-BRUTE,-1,0,0.0000%,STRICTLY_EXCLUDED,PROVEN ZERO: Zero SSH-Brute flows enter combined primary training loss.
+COMBINED_PRIMARY,TRAIN,OPEN_WORLD,INFILTRATION,-1,0,0.0000%,STRICTLY_EXCLUDED,PROVEN ZERO: Zero Infiltration flows enter combined primary training loss.
+COMBINED_PRIMARY,TRAIN,OPEN_WORLD,HEARTBLEED,-1,0,0.0000%,STRICTLY_EXCLUDED,PROVEN ZERO: Zero Heartbleed flows enter combined primary training loss.
+

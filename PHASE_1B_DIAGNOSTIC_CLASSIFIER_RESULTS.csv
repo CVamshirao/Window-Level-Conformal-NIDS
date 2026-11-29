@@ -1,0 +1,4 @@
+config,val_bot_recall,val_benign_fp,val_benign_fpr,val_roc_auc,ho_total_bot_recall,ho_detected_7_recall,ho_missed_359_recall,ho_missed_detected_count,ho_benign_fp,ho_benign_fpr,top_features
+Config 1: Unweighted LightGBM (Baseline Binary),0.0,30,0.0003878023242285965,0.027792499903049384,0.01912568306010929,1.0,0.0,0,0,0.0,Source Port (535); Init_Win_bytes_forward (422); Init_Win_bytes_backward (285); Bwd Packets/s (172); Bwd IAT Min (151)
+Config 2: Class-Weighted LightGBM (scale_pos_weight = 706.3),0.0,275,0.003554854638762135,0.6970562110235581,0.01912568306010929,1.0,0.0,0,0,0.0,Init_Win_bytes_backward (496); Source Port (469); Init_Win_bytes_forward (430); Flow Bytes/s (235); Bwd Packets/s (198)
+Config 3: Aggressive-Weighted LightGBM (scale_pos_weight = 2000.0),0.0,62,0.0008014581367390995,0.4273710880440544,0.01912568306010929,1.0,0.0,0,0,0.0,Init_Win_bytes_backward (403); Source Port (351); Init_Win_bytes_forward (350); Flow Bytes/s (194); Flow IAT Min (164)

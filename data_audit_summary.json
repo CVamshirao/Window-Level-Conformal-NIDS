@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "train_primary": {
+      "file": "train_primary.parquet",
+      "size_bytes": 114660402,
+      "sha256": "a4981b62a7fcb1bf078ab375446f5cf9080ca60794e8874cd546988a925731cc",
+      "rows": 1062665,
+      "cols": 80,
+      "missing_canonical_features": [],
+      "extra_columns": [
+        "Source Port",
+        "Destination Port",
+        "norm_label",
+        "window_id",
+        "day",
+        "dt",
+        "class_id"
+      ],
+      "total_null_entries": 0,
+      "total_inf_entries": 0
+    },
+    "train_2018_primary": {
+      "file": "train_2018_primary.parquet",
+      "size_bytes": 220818411,
+      "sha256": "c90842eb68429437a60b671a6ba77787ce7437d0caa971c40c56f6f659f90d33",
+      "rows": 2403525,
+      "cols": 80,
+      "missing_canonical_features": [],
+      "extra_columns": [
+        "Destination Port",
+        "Source Port",
+        "norm_label",
+        "class_id",
+        "day",
+        "dt",
+        "window_id"
+      ],
+      "total_null_entries": 0,
+      "total_inf_entries": 0
+    },
+    "val": {
+      "file": "val.parquet",
+      "size_bytes": 8567718,
+      "sha256": "5f501ed63c45393d2290f8c6830c061cb250c013c22e1431b2f74b65fa52da70",
+      "rows": 77436,
+      "cols": 80,
+      "missing_canonical_features": [],
+      "extra_columns": [
+        "Source Port",
+        "Destination Port",
+        "norm_label",
+        "window_id",
+        "day",
+        "dt",
+        "class_id"
+      ],
+      "total_null_entries": 0,
+      "total_inf_entries": 0
+    },
+    "holdout": {
+      "file": "holdout.parquet",
+      "size_bytes": 3977568,
+      "sha256": "ec28b12ccfd7534bbae7e8d1c1609b06520a3ec60265855fe1b4e592a2356083",
+      "rows": 52918,
+      "cols": 80,
+      "missing_canonical_features": [],
+      "extra_columns": [
+        "Source Port",
+        "Destination Port",
+        "norm_label",
+        "window_id",
+        "day",
+        "dt",
+        "class_id"
+      ],
+      "total_null_entries": 0,
+      "total_inf_entries": 0
+    },
+    "cal": {
+      "file": "cal.parquet",
+      "size_bytes": 31246400,
+      "sha256": "5f920409b5e61d0341fe673c3c20497de23f3ee3d849e4517a4d73d9f35f4d0b",
+      "rows": 289371,
+      "cols": 80,
+      "missing_canonical_features": [],
+      "extra_columns": [
+        "Source Port",
+        "Destination Port",
+        "norm_label",
+        "window_id",
+        "day",
+        "dt",
+        "class_id"
+      ],
+      "total_null_entries": 0,
+      "total_inf_entries": 0
+    },
+    "test": {
+      "file": "test.parquet",
+      "size_bytes": 86922346,
+      "sha256": "5aee6ec59ef29a86c80a11bec254c36024a27824a969e5c520a25a65252c1fb4",
+      "rows": 992327,
+      "cols": 80,
+      "missing_canonical_features": [],
+      "extra_columns": [
+        "Source Port",
+        "Destination Port",
+        "norm_label",
+        "window_id",
+        "day",
+        "dt",
+        "class_id"
+      ],
+      "total_null_entries": 0,
+      "total_inf_entries": 0
+    },
+    "train_a7h": {
+      "file": "train_a7h.parquet",
+      "size_bytes": 130422167,
+      "sha256": "c91dfb602b063f9aa3fd9482f515abc85223df333ce84eaf98a7aa705869fc2e",
+      "rows": 1247524,
+      "cols": 80,
+      "missing_canonical_features": [],
+      "extra_columns": [
+        "Source Port",
+        "Destination Port",
+        "norm_label",
+        "window_id",
+        "day",
+        "dt",
+        "class_id"
+      ],
+      "total_null_entries": 0,
+      "total_inf_entries": 0
+    }
+  },
+  "class_distributions": {
+    "train_primary": {
+      "norm_label": {
+        "BENIGN": 1035835,
+        "DOS-GOLDENEYE": 8235,
+        "FTP-BRUTE": 6351,
+        "DOS-SLOWLORIS": 4633,
+        "DOS-SLOWHTTPTEST": 4400,
+        "WEB": 1744,
+        "BOT": 1467
+      },
+      "class_id": {
+        "0": 1035835,
+        "4": 8235,
+        "1": 6351,
+        "2": 4633,
+        "3": 4400,
+        "5": 1744,
+        "6": 1467
+      }
+    },
+    "train_2018_primary": {
+      "norm_label": {
+        "BENIGN": 2000000,
+        "BOT": 171714,
+        "FTP-BRUTE": 116016,
+        "DOS-SLOWHTTPTEST": 83934,
+        "DOS-GOLDENEYE": 24905,
+        "DOS-SLOWLORIS": 6594,
+        "WEB": 362
+      },
+      "class_id": {
+        "0": 2000000,
+        "6": 171714,
+        "1": 116016,
+        "3": 83934,
+        "4": 24905,
+        "2": 6594,
+        "5": 362
+      }
+    },
+    "val": {
+      "norm_label": {
+        "BENIGN": 77359,
+        "BOT": 70,
+        "PORTSCAN": 7
+      },
+      "class_id": {
+        "0": 77359,
+        "6": 70,
+        "-1": 7
+      }
+    },
+    "holdout": {
+      "norm_label": {
+        "DOS-HULK": 46214,
+        "DOS-GOLDENEYE": 2058,
+        "FTP-BRUTE": 1587,
+        "DOS-SLOWLORIS": 1158,
+        "DOS-SLOWHTTPTEST": 1099,
+        "WEB": 436,
+        "BOT": 366
+      },
+      "class_id": {
+        "-1": 46214,
+        "4": 2058,
+        "1": 1587,
+        "2": 1158,
+        "3": 1099,
+        "5": 436,
+        "6": 366
+      }
+    },
+    "cal": {
+      "norm_label": {
+        "BENIGN": 287690,
+        "SSH-BRUTE": 1308,
+        "PORTSCAN": 365,
+        "DOS-SLOWLORIS": 5,
+        "INFILTRATION": 3
+      },
+      "class_id": {
+        "0": 287690,
+        "-1": 1676,
+        "2": 5
+      }
+    },
+    "test": {
+      "norm_label": {
+        "BENIGN": 702570,
+        "PORTSCAN": 158558,
+        "DDOS": 128027,
+        "SSH-BRUTE": 3143,
+        "INFILTRATION": 18,
+        "HEARTBLEED": 11
+      },
+      "class_id": {
+        "0": 702570,
+        "-1": 289757
+      }
+    },
+    "train_a7h": {
+      "norm_label": {
+        "BENIGN": 1035835,
+        "DOS-HULK": 184859,
+        "DOS-GOLDENEYE": 8235,
+        "FTP-BRUTE": 6351,
+        "DOS-SLOWLORIS": 4633,
+        "DOS-SLOWHTTPTEST": 4400,
+        "WEB": 1744,
+        "BOT": 1467
+      },
+      "class_id": {
+        "0": 1035835,
+        "7": 184859,
+        "4": 8235,
+        "1": 6351,
+        "2": 4633,
+        "3": 4400,
+        "5": 1744,
+        "6": 1467
+      }
+    }
+  }
+}

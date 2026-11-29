@@ -1,0 +1,375 @@
+<USER_REQUEST>
+# M.Tech Dissertation — Execute GLM's Formal Supervisor Decision and Complete the Pending Work
+
+You are working on my existing M.Tech dissertation repository. GLM has completed its independent scientific review dated 24 November 2026.
+
+Your task is to implement the required corrections and continue the approved research workflow using the existing project files.
+
+You are the implementation agent. Do not repeat the scientific review, redesign the methodology, or ask me to provide information already available in the repository.
+
+## FINAL DISSERTATION TITLE — DO NOT CHANGE
+
+**Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection**
+
+## 1. Understand the supervisor's decision
+
+GLM's decisions are:
+
+**Phase 2: CONDITIONALLY APPROVED (B).**
+The scientific findings are accepted. Six bounded corrections, C1–C6, must be completed before formal closure.
+
+**Phase 4: GO for Phase-A acquisition and feasibility work.**
+The feasibility and methodology freeze remain subject to supervisor approval.
+
+Important restrictions:
+- No Phase 2 retraining.
+- No unnecessary experiments.
+- No Phase 2 methodology redesign.
+- No Phase 4 detector training before the freeze file is approved, committed and signed off.
+- Phase 2 checkpoints must not be reused for Phase 4.
+- Preserve the frozen Phase 4 methodology v3.2.3, including its Erratum and Addendum.
+
+First inspect the existing project structure and relevant artifacts. Reuse completed work. Do not recreate reports or scripts that already exist and are correct.
+
+# PART A — PHASE 2: COMPLETE C1–C6
+
+Complete all six conditions and generate verifiable evidence.
+
+### C1 — Correct validation composition
+
+The authoritative combined validation population is:
+
+- Total: 232,726
+- Benign: 199,446
+- Attacks combined: 33,280
+- Number of classes: 7
+
+Some existing documents incorrectly state 232,656 benign + 70 attacks.
+
+Use the existing local score files, particularly the Parquets under `deliverables/phase_B/scores/`, to reconstruct the actual combined validation confusion matrices.
+
+Requirements:
+1. Identify the canonical validation score files and their model/seed relationships.
+2. Reconstruct predictions using the actual score-file schema and existing label mapping.
+3. Generate per-class confusion matrices and metrics for the canonical model/seed combinations.
+4. Report support, TP, FP, FN, precision, recall and F1 for each of the seven classes.
+5. Reconcile the recomputed macro-F1 with the previously reported validation results, including XGBoost 0.8195.
+6. Correct all active documentation containing the erroneous 70-attack figure.
+7. Save the generating script and its output.
+
+Do not fabricate confusion matrices or assume metric values. Do not use the supervisor's claimed theoretical macro-F1 ceiling as a substitute for computing the actual metrics.
+
+If the score-file schema prevents a reliable reconstruction, identify the exact missing information and stop that particular calculation rather than inventing values.
+
+### C2 — Correct the class taxonomy
+
+The Phase 2 classifiers use exactly seven output classes: C = 7.
+
+Correct remaining active documentation containing:
+- "10-class multiclass models"
+- "Supervised 10-Class Tree Ensembles"
+- `class_count=10` for Phase 2 rows in `Verified_Results_Table.csv`.
+
+Use the primary training notebook's `CLASS_LABELS` and `num_class: 7` as evidence.
+
+Retain one explanatory footnote that the raw 2018 data contained ten nominal attack types before harmonization into the seven-class taxonomy.
+
+### C3 — Correct the feature count
+
+The Phase 2 input schema contains exactly 73 features.
+
+Both `Source Port` and `Destination Port` are excluded.
+
+Use the existing notebook assertions:
+- `'Source Port' not in FEATURE_COLS_73`
+- `'Destination Port' not in FEATURE_COLS_73`
+
+Correct active reports, tables and documentation that claim 74 input features or describe the schema as Source Port plus 73 statistical features.
+
+Do not modify experimental features or rerun model training.
+
+### C4 — Consolidate the artifact manifest
+
+Generate one machine-readable, reproducible inventory.
+
+Include:
+
+**Nine model binaries**
+- Three model families.
+- Three seeds per family.
+- Copy their recorded hashes from `PHASE_2_COMBINED_MODEL_PARAMETER_MANIFEST.json`.
+- Preserve their Tier 3 / Drive verification classification.
+- Clearly state that copied manifest hashes have not been independently reverified against local binary files.
+
+**All local score files**
+- Calculate SHA-256 from the actual file bytes.
+- Record file path, file name, size, hash, model family, seed and partition.
+- Include a model-to-score-file mapping.
+- Identify canonical active files, duplicates, historical files, ablations and superseded files.
+
+Reconcile the three reported inventory counts:
+- 38 score files.
+- 80 local Parquets.
+- 27 files in the older manifest.
+
+Explain what each count represents. Do not arbitrarily select one count or silently omit files.
+
+Produce:
+- A generating Python script.
+- One consolidated CSV manifest.
+- A concise explanation of the inventory reconciliation.
+
+### C5 — Verify title correction
+
+Check the five reports identified in GLM's review.
+
+Ensure each active report uses this exact title:
+
+**Window-Level Conformal Calibration of Per-Attack-Type False-Alarm Budgets for Flow-Based Network Intrusion Detection**
+
+A previous broad title correction was already reported as complete. Do not repeat it unnecessarily.
+
+Correct only reports that still contain an outdated title. Preserve immutable historical archive evidence.
+
+Record the five report paths and their correction status.
+
+### C6 — Apply the binding dissertation reporting rules
+
+Ensure the relevant Phase 2 and Phase 3 reporting documents retain the following:
+
+1. Explain the 164,562 benign-row 2018 chronological tail exclusion and its impact on later-period benign temporal coverage.
+
+2. Use scientifically cautious wording for LightGBM:
+
+   "The observed collapse is consistent with the interaction of unweighted loss, leaf-wise growth and extreme class imbalance (1,289.6:1 for WEB). No controlled ablation was conducted; therefore, this attribution is interpretive rather than causal."
+
+   Do not claim the proposed mechanisms were proven or experimentally demonstrated.
+
+3. Consolidate the evaluation results into a table that explicitly separates:
+   - Validation.
+   - 2018-afternoon closed-set test.
+   - Monitored holdout.
+   - DoS-Hulk quarantine.
+   - OOD stress partitions.
+
+4. Preserve the binding Phase 3 FAR target of ≤0.05%. Report the observed 0.1671% as exceeding that target.
+
+5. Disclose the evidence verification tiers:
+   - Tier 3 for model binaries on Drive.
+   - Tier 5 for Phase 3 score evidence.
+
+6. Present macro metrics alongside accuracy. Accuracy must not be the headline result.
+
+7. Preserve the OOD failure findings as empirical motivation for Phase 4 without exaggeration.
+
+Do not modify experimental results to make them look better.
+
+### Phase 2 deliverables
+
+Produce `PHASE2_CLOSURE_COMPLETION_REPORT.md`.
+
+For every condition C1–C6 include:
+- Completion status.
+- Files modified.
+- Generated evidence.
+- Verification command.
+- Test or validation result.
+- Any remaining limitation.
+
+Do not declare Phase 2 formally closed yourself. It becomes formally closed after GLM completes its lightweight R2 check.
+
+# PART B — PHASE 4 IMPLEMENTATION CORRECTIONS
+
+Continue from the existing Phase 4 implementation, not from a fresh implementation.
+
+Read the frozen methodology v3.2.3, particularly §§15, 17.1–17.2 and 28, together with the relevant Erratum, Addendum and existing implementation review.
+
+Do not introduce a new methodology.
+
+### B1 — Fix Δ=5 purge conformance
+
+GLM identified this as the genuine Phase 4 protocol deviation.
+
+The frozen §15 rule requires one whole window per gap. At Δ=5, the review specifies 15 minutes total.
+
+Conform the implementation to that rule.
+
+If the current ≥15-minute-per-gap implementation is considered necessary, do not silently preserve or change it. Document the discrepancy, its effect on the sample count (including the reported 125 → 115 change), and prepare the explicit re-freeze/erratum decision required from the supervisor.
+
+Do not change frozen constants without recorded approval.
+
+Produce direct evidence showing the actual purge duration and affected sample counts.
+
+### B2 — Correct the per-day measured boundaries
+
+Update the feasibility script and freeze-file template to use the measured weekday durations:
+
+| Day | Duration | Incomplete remainder |
+|---|---:|---:|
+| Monday | 485.6 minutes | 5.6 minutes |
+| Tuesday | 487.0 minutes | 7.0 minutes |
+| Wednesday | 508.0 minutes | 13.0 minutes |
+| Thursday | 485.0 minutes | 5.0 minutes |
+| Friday | 483.0 minutes | 3.0 minutes |
+
+Integerise B2-4 separately for each day using the frozen protocol's existing method.
+
+Specific verification:
+- Wednesday has 33 complete windows.
+- Wednesday's B2-4 split is 15/3/4/8.
+- Friday's 483-minute expectation is 14/2/4/9.
+- Do not force Friday's expectation table onto every other weekday.
+
+Preserve the incomplete tails. Do not fabricate complete windows from partial remainders.
+
+Save the per-day calculations and their verification evidence.
+
+### B3 — Explain the test status change
+
+The recorded tests changed from 47/48 to 48/48.
+
+Inspect the original and current test suites and provide a written explanation of:
+- Exactly which test changed.
+- Whether the test was fixed or its scope was redefined.
+- Why the change was technically justified.
+- Whether the original failing test was the frozen Table 16-1 Δ=5 expectation row.
+- Whether narrowing the negative-artifact test scope weakened any relevant safeguard.
+
+Do not describe this as a simple successful test run without explaining the change.
+
+Retain the original test evidence if available and generate a complete current test log.
+
+### B4 — Deliver implementation evidence
+
+Provide:
+- Phase 4 implementation report.
+- Updated source files.
+- Updated feasibility tool.
+- Updated freeze-file template.
+- Relevant tests.
+- Full test output/log.
+- Δ=5 purge-conformance evidence.
+- Per-day boundary and integerisation evidence.
+- Written 47/48 → 48/48 disposition.
+
+Do not call the previously BLOCKED items resolved unless the supporting files demonstrate that they are resolved.
+
+# PART C — CONTINUE THE APPROVED PHASE 4 WORKFLOW
+
+Phase-A acquisition is approved and is not dependent on Phase 2 closure.
+
+Continue using the existing approved CIC-IDS2017 source if it is already available and its provenance is verified.
+
+### C1 — Phase-A dataset acquisition
+
+1. Identify the approved CIC-IDS2017 source.
+2. Reuse verified existing data wherever possible.
+3. Avoid unnecessary downloads and duplicate copies.
+4. Create a SHA-256 source-data manifest.
+5. Complete the dataset integrity and schema audit.
+6. Report missing, corrupted, duplicate or unexpected files.
+
+Do not alter source data.
+
+### C2 — Week-1 feasibility audit
+
+Run the feasibility audit on actual dataset timestamps.
+
+Use the measured weekday boundaries and per-day B2-4 integerisation.
+
+Verify chronological separation, purge rules, incomplete tails and split feasibility.
+
+Save all inputs, outputs and verification records.
+
+### C3 — Prepare the methodology freeze file
+
+Prepare the §28 step-1 freeze file.
+
+It must include:
+- D9.
+- D12.
+- The frozen Table 17-1 constants.
+- Actual Phase-A acquisition evidence.
+- Actual Week-1 feasibility results.
+- Per-day B2-4 allocation.
+- Purge conformance.
+- Any required limitations or unresolved decisions.
+
+Retrieve the constants from the authoritative frozen protocol. Do not invent them or substitute new values.
+
+If information is genuinely missing, mark it as unresolved and identify its source. Do not fill fields with assumptions.
+
+### C4 — Preserve the supervisor approval gate
+
+Prepare the complete R1 review package:
+- Implementation report.
+- Updated source files.
+- Full test log.
+- Freeze-file draft.
+- Purge-conformance evidence.
+- Per-day feasibility evidence.
+- Phase-A data manifest and dataset audit.
+- Week-1 feasibility report.
+
+The freeze file remains on HOLD until GLM explicitly approves it.
+
+Only after approval and commitment should the repository tag be created in the frozen protocol's prescribed order.
+
+# PART D — STRICT BAN ON PREMATURE TRAINING
+
+Do not train any Phase 4 detector during this task.
+
+The frozen protocol requires fresh CIC-IDS2017-only training after the freeze is approved.
+
+The eventual plan is:
+- C1–C3: three seeds each.
+- C4 Hulk-contamination: one run.
+- C5 destination-port: one run.
+- Total: 11 model fits and 17 score matrices, as specified by the frozen protocol.
+
+Phase 2 checkpoints are not reusable.
+
+Do not run GPU training, tune hyperparameters, change seeds, add class weights or ensemble models.
+
+# PART E — FINAL STATUS REPORT TO ME
+
+After implementing the tasks, produce one concise but evidence-backed report with these sections:
+
+1. Phase 2 C1–C6 — completed, blocked or unresolved, with file paths.
+2. Phase 2 — whether it is ready for GLM's R2 closure check.
+3. Phase 4 Δ=5 purge — exact implementation and evidence.
+4. Per-day boundaries — calculated B2-4 splits and incomplete tails.
+5. Test change — full explanation of 47/48 to 48/48.
+6. Phase-A acquisition — data source, manifest and audit status.
+7. Week-1 feasibility audit — results and outstanding blockers.
+8. Freeze file — draft status, D9/D12 and remaining HOLD items.
+9. R1 review package — list of actual files delivered.
+10. Training status — explicit confirmation that no Phase 4 detector training occurred before approval.
+
+## Execution discipline
+
+- Execute the work, do not merely describe a plan.
+- Use the existing project files and preserve historical artifacts.
+- Do not ask me to repeat information already supplied.
+- Do not create duplicate scripts, manifests or reports when correct ones already exist.
+- Do not claim success based only on a summary; retain actual command output and file evidence.
+- Do not fabricate hashes, metrics, paths, test results or approvals.
+- Do not change the frozen research methodology silently.
+- Report a genuine blocker with the exact file, missing input or conflicting rule.
+- Work through the tasks in the approved order, and make the resulting files available in the project workspace.
+
+Start by inspecting the existing project and identifying the exact files needed for these tasks. Then implement the work and provide the final status report.
+</USER_REQUEST>
+<ADDITIONAL_METADATA>
+The current local time is: 2026-11-24T14:07:12+05:30.
+
+The user's current state is as follows:
+Active Document: c:\Users\vamshi rao\.gemini\antigravity\scratch\Dissertation_Project\audit_workspace\phase2_reconciliation\PHASE2_EVIDENCE_RECONCILIATION_REPORT.md (LANGUAGE_UNSPECIFIED)
+Cursor is on line: 13
+Other open documents:
+- c:\Users\vamshi rao\.gemini\antigravity\scratch\Dissertation_Project\audit_deliverables\FINAL_AUDIT_CLOSURE.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\vamshi rao\.gemini\antigravity\scratch\Dissertation_Project\configs\dataset_2017.yaml (LANGUAGE_UNSPECIFIED)
+- c:\Users\vamshi rao\.gemini\antigravity\scratch\Dissertation_Project\PHASE1_VALIDATION_REPORT.md (LANGUAGE_UNSPECIFIED)
+- c:\Users\vamshi rao\.gemini\antigravity\scratch\Dissertation_Project\scripts\build_repository_inventory.py (LANGUAGE_UNSPECIFIED)
+- c:\Users\vamshi rao\.gemini\antigravity\scratch\Dissertation_Project\scripts\audit_feature_schema.py (LANGUAGE_UNSPECIFIED)
+</ADDITIONAL_METADATA>
